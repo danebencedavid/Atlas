@@ -1,0 +1,237 @@
+{
+  "schema": "atlas.daily-evidence/1",
+  "date": "2026-11-27",
+  "location": {
+    "name": "Debrecen",
+    "latitude": 47.5316,
+    "longitude": 21.6273,
+    "timezone": "Europe/Budapest"
+  },
+  "metrics": {
+    "temperature_mean_c": 3.2708333333333335,
+    "dew_point_mean_c": 2.983333333333334,
+    "precipitation_total_mm": 6.1,
+    "wind_speed_mean_ms": 3.1362500000000004,
+    "wind_gust_max_ms": 5.5,
+    "pressure_mean_hpa": 1017.8125,
+    "pressure_range_hpa": 10.0,
+    "cloud_cover_mean_pct": 100.0,
+    "shortwave_total_wh_m2": 246.0,
+    "sunshine_total_s": 0.0,
+    "frost_hours": 0.0,
+    "cooling_degree_days_c": 0.0,
+    "heating_degree_days_c": 14.729166666666666
+  },
+  "energy": {
+    "solar_index": 13.5,
+    "wind_index": 24.0,
+    "combined_score": 18.8,
+    "calm_wind_penalty": 0.0,
+    "cloud_penalty": 9.4,
+    "label": "wind-favored",
+    "solar_evidence": {
+      "status": "derived",
+      "dependencies": [
+        "shortwave_radiation",
+        "cloud_cover",
+        "climate_baseline"
+      ]
+    }
+  },
+  "physical_energy": {
+    "pv_evidence": {
+      "status": "derived",
+      "model": "pvlib plane-of-array irradiance; Faiman cell temperature; 0.96 conversion factor",
+      "tilt_degrees": 35,
+      "azimuth_degrees": 180,
+      "temperature_coefficient": -0.004
+    },
+    "pv_yield_kwh_per_kwp": 0.24,
+    "pv_capacity_factor_pct": 1.0,
+    "wind_full_load_hours": 0.33,
+    "wind_capacity_factor_pct": 1.4,
+    "mean_wind_power_density_w_m2": 27.4,
+    "peak_pv_time": "2026-11-27T09:00:00+00:00",
+    "peak_wind_time": "2026-11-27T21:00:00+00:00",
+    "notes": [
+      "PV yield models a south-facing 35-degree fixed array per installed kWp using plane-of-array irradiance and cell-temperature derating.",
+      "Wind output uses observed/modelled 100 m wind, moist-air density correction, and a generic 3/12/25 m/s cut-in/rated/cut-out power curve.",
+      "These are reference-system weather yields, not metered production or a forecast."
+    ]
+  },
+  "activity_lenses": {
+    "schema": "atlas.activity-lenses/1",
+    "methodology_version": "atlas.activity-lenses/2.0",
+    "path": "activity_lenses.json"
+  },
+  "regime": {
+    "label": "Cloudy stagnant period",
+    "briefing": "Cloudy stagnant period: temperature was +0.1 deg C versus normal, precipitation +5.1 mm, wind -1.9 m/s, and period solar radiation -828 Wh/m2.",
+    "daily_labels": [
+      "mixed"
+    ],
+    "signals": [
+      "weak wind",
+      "persistent cloud",
+      "suppressed solar radiation"
+    ]
+  },
+  "climatology": {
+    "standard_period": "1991-2020",
+    "standard_anomalies": [
+      {
+        "metric": "temperature_mean_c",
+        "label": "Temperature",
+        "value": 3.2708333333333335,
+        "baseline_mean": 3.173333333333333,
+        "anomaly": 0.09750000000000059,
+        "z_score": 0.021974128438690302,
+        "percentile": 56.666666666666664,
+        "unit": "deg C"
+      },
+      {
+        "metric": "precipitation_total_mm",
+        "label": "Precipitation",
+        "value": 6.1,
+        "baseline_mean": 0.97,
+        "anomaly": 5.13,
+        "z_score": 2.7520387315680095,
+        "percentile": 96.66666666666667,
+        "unit": "mm"
+      },
+      {
+        "metric": "wind_speed_mean_ms",
+        "label": "Wind",
+        "value": 3.1362500000000004,
+        "baseline_mean": 5.044666666666666,
+        "anomaly": -1.9084166666666658,
+        "z_score": -0.7850204950029701,
+        "percentile": 30.0,
+        "unit": "m/s"
+      },
+      {
+        "metric": "pressure_mean_hpa",
+        "label": "Pressure",
+        "value": 1017.8125,
+        "baseline_mean": 1018.5766666666665,
+        "anomaly": -0.7641666666664833,
+        "z_score": -0.08920719024626765,
+        "percentile": 40.0,
+        "unit": "hPa"
+      },
+      {
+        "metric": "cloud_cover_mean_pct",
+        "label": "Cloud",
+        "value": 100.0,
+        "baseline_mean": 73.1,
+        "anomaly": 26.900000000000006,
+        "z_score": 1.0352102399074374,
+        "percentile": 100.0,
+        "unit": "%"
+      },
+      {
+        "metric": "shortwave_total_wh_m2",
+        "label": "Solar radiation",
+        "value": 246.0,
+        "baseline_mean": 1073.9814815674001,
+        "anomaly": -827.9814815674001,
+        "z_score": -1.8720986363887624,
+        "percentile": 6.666666666666667,
+        "unit": "Wh/m2"
+      }
+    ],
+    "recent_anomalies": [
+      {
+        "metric": "temperature_mean_c",
+        "label": "Temperature",
+        "value": 3.2708333333333335,
+        "baseline_mean": 3.25,
+        "anomaly": 0.02083333333333348,
+        "z_score": 0.00880801658126106,
+        "percentile": 40.0,
+        "unit": "deg C"
+      },
+      {
+        "metric": "precipitation_total_mm",
+        "label": "Precipitation",
+        "value": 6.1,
+        "baseline_mean": 1.8,
+        "anomaly": 4.3,
+        "z_score": 2.1435788806328144,
+        "percentile": 100.0,
+        "unit": "mm"
+      },
+      {
+        "metric": "wind_speed_mean_ms",
+        "label": "Wind",
+        "value": 3.1362500000000004,
+        "baseline_mean": 4.861000000000001,
+        "anomaly": -1.7247500000000002,
+        "z_score": -0.7480686755244953,
+        "percentile": 30.0,
+        "unit": "m/s"
+      },
+      {
+        "metric": "pressure_mean_hpa",
+        "label": "Pressure",
+        "value": 1017.8125,
+        "baseline_mean": 1015.9300000000001,
+        "anomaly": 1.8824999999999363,
+        "z_score": 0.20654650296764474,
+        "percentile": 50.0,
+        "unit": "hPa"
+      },
+      {
+        "metric": "cloud_cover_mean_pct",
+        "label": "Cloud",
+        "value": 100.0,
+        "baseline_mean": 87.5,
+        "anomaly": 12.5,
+        "z_score": 0.951320206930098,
+        "percentile": 100.0,
+        "unit": "%"
+      },
+      {
+        "metric": "shortwave_total_wh_m2",
+        "label": "Solar radiation",
+        "value": 246.0,
+        "baseline_mean": 803.0555556198001,
+        "anomaly": -557.0555556198001,
+        "z_score": -1.546045648063438,
+        "percentile": 20.0,
+        "unit": "Wh/m2"
+      }
+    ],
+    "full_record_percentiles": {
+      "temperature_mean_c": 52.77777777777778,
+      "precipitation_total_mm": 97.22222222222221,
+      "wind_speed_mean_ms": 30.555555555555557,
+      "pressure_mean_hpa": 41.66666666666667,
+      "cloud_cover_mean_pct": 100.0,
+      "shortwave_total_wh_m2": 5.555555555555555
+    },
+    "notes": [
+      "Standard anomalies use 30 same-calendar ERA5 periods from 1991-2020.",
+      "Full-record percentiles use 36 same-calendar periods from 1990-2025.",
+      "The recent-climate comparison uses 10 periods and remains separate from the WMO standard-normal window."
+    ]
+  },
+  "data_quality": {
+    "ok": true,
+    "expected_hours": 72,
+    "observed_hours": 72,
+    "coverage": 1.0,
+    "missing_columns": [],
+    "sparse_columns": [],
+    "notes": [
+      "Data completeness check passed with 72/72 expected local-period hours."
+    ]
+  },
+  "quality_notes": [
+    "Data completeness check passed with 72/72 expected local-period hours.",
+    "The radar archive retains about 71 hours, so the oldest 42 frame(s) of this 144-frame window are structurally unavailable rather than missing.",
+    "Radar coverage 52/102 (51%) of the reachable window is below the 90% threshold.",
+    "The radar input did not meet its completeness threshold and is reported as incomplete rather than presented as whole.",
+    "Lightning archive was read successfully and recorded no strikes in range."
+  ]
+}
