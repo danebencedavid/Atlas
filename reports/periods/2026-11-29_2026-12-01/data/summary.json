@@ -1,0 +1,4797 @@
+{
+  "period_start": "2026-11-29",
+  "period_end": "2026-12-01",
+  "daily_date": "2026-12-01",
+  "current_metrics": {
+    "temperature_mean_c": -2.984722222222222,
+    "dew_point_mean_c": -7.933333333333333,
+    "precipitation_total_mm": 0.0,
+    "wind_speed_mean_ms": 3.894444444444445,
+    "wind_gust_max_ms": 11.7,
+    "pressure_mean_hpa": 1038.275,
+    "pressure_range_hpa": 6.900000000000091,
+    "cloud_cover_mean_pct": 20.36111111111111,
+    "shortwave_total_wh_m2": 4613.0,
+    "sunshine_total_s": 90981.04000000001,
+    "frost_hours": 62.0,
+    "cooling_degree_days_c": 0.0,
+    "heating_degree_days_c": 62.95416666666666
+  },
+  "daily_metrics": {
+    "temperature_mean_c": -4.7375,
+    "dew_point_mean_c": -9.541666666666666,
+    "precipitation_total_mm": 0.0,
+    "wind_speed_mean_ms": 1.8883333333333334,
+    "wind_gust_max_ms": 3.4,
+    "pressure_mean_hpa": 1039.6625000000001,
+    "pressure_range_hpa": 1.900000000000091,
+    "cloud_cover_mean_pct": 18.0,
+    "shortwave_total_wh_m2": 1626.0,
+    "sunshine_total_s": 30197.16,
+    "frost_hours": 24.0,
+    "cooling_degree_days_c": 0.0,
+    "heating_degree_days_c": 22.7375
+  },
+  "baseline_metrics": {
+    "temperature_mean_c": 1.8666666666666667,
+    "precipitation_total_mm": 6.33,
+    "wind_speed_mean_ms": 4.828666666666666,
+    "pressure_mean_hpa": 1018.3466666666667,
+    "cloud_cover_mean_pct": 72.86666666666666,
+    "shortwave_total_wh_m2": 3010.0000002408005,
+    "et0_total_mm": 1.3869999999999998,
+    "water_balance_mm": 4.9430000000000005
+  },
+  "energy": {
+    "solar_index": 100.0,
+    "wind_index": 59.1,
+    "combined_score": 79.5,
+    "calm_wind_penalty": 0.0,
+    "cloud_penalty": 0.0,
+    "label": "solar-favored",
+    "solar_evidence": {
+      "status": "derived",
+      "dependencies": [
+        "shortwave_radiation",
+        "cloud_cover",
+        "climate_baseline"
+      ]
+    }
+  },
+  "daily_energy": {
+    "solar_index": 100.0,
+    "wind_index": 0.0,
+    "combined_score": 50.0,
+    "calm_wind_penalty": 13.3,
+    "cloud_penalty": 0.0,
+    "label": "solar-favored",
+    "solar_evidence": {
+      "status": "derived",
+      "dependencies": [
+        "shortwave_radiation",
+        "cloud_cover",
+        "climate_baseline"
+      ]
+    }
+  },
+  "electricity": {
+    "available": true,
+    "average_load_mw": 6306.74375,
+    "peak_load_mw": 7535.5,
+    "solar_generation_mwh": 25975.25,
+    "wind_generation_mwh": 3246.65,
+    "renewable_share_mean_pct": 10.402430555555556,
+    "residual_load_mean_mw": 5900.8791666666675,
+    "average_price_eur_mwh": 238.7892361111111,
+    "peak_price_eur_mwh": 347.3,
+    "net_import_mean_mw": 4608.822916666667,
+    "label": "solar-led variable renewable output"
+  },
+  "model_profile": {
+    "valid_time": null,
+    "source": "Open-Meteo Historical Forecast pressure levels",
+    "diagnostics": {},
+    "notes": [
+      "Model profile was unavailable: Failed to fetch weather data after 4 attempts: HTTPSConnectionPool(host='historical-forecast-api.open-meteo.com', port=443): Read timed out. (read timeout=90)"
+    ]
+  },
+  "hungaromet_station": {
+    "station_id": 64711,
+    "station_name": "Debrecen Airport",
+    "records": 432,
+    "notes": [
+      "HungaroMet station 64711 (Debrecen Airport); 10-minute observations.",
+      "Station coverage: 432/432 expected records (100%)."
+    ]
+  },
+  "radar": {
+    "frames": 59,
+    "maximum_reflectivity_dbz": 24.0,
+    "notes": [
+      "HungaroMet 1 km composite radar sampled every 30 minutes; 118/144 frames available (82%).",
+      "The browser replay uses every 60 minutes and a 3 km display grid for practical loading.",
+      "Accumulation is a reflectivity-derived Z-R estimate and should be treated as a spatial precipitation proxy."
+    ]
+  },
+  "lightning": {
+    "events": 1,
+    "closest_event_km": 133.88761699907644,
+    "notes": [
+      "HungaroMet LINET events within 150 km of Debrecen.",
+      "Detected 1 lightning events in the reporting period."
+    ]
+  },
+  "satellite": {
+    "frames": 82,
+    "products": {
+      "AirmassRGB": 20,
+      "NaturalRGB": 12,
+      "NightRGB": 18,
+      "FogRGB": 12,
+      "InfraCloud": 20
+    },
+    "notes": [
+      "HungaroMet Meteosat Second Generation RGB and infrared products; frames sampled approximately every 180 minutes.",
+      "Satellite imagery is synchronized by nearest timestamp with radar and LINET timelines, not spatially overlaid."
+    ]
+  },
+  "frontal_passages": [],
+  "phenomena": [
+    {
+      "start_time": "2026-11-28T23:00:00+00:00",
+      "end_time": "2026-11-29T10:00:00+00:00",
+      "kind": "Frost",
+      "evidence": "Minimum temperature -3.6 C.",
+      "confidence": 0.92,
+      "source": "HungaroMet station 64711"
+    },
+    {
+      "start_time": "2026-11-29T17:00:00+00:00",
+      "end_time": "2026-12-01T23:00:00+00:00",
+      "kind": "Frost",
+      "evidence": "Minimum temperature -8.6 C.",
+      "confidence": 0.92,
+      "source": "HungaroMet station 64711"
+    },
+    {
+      "start_time": "2026-11-30T04:00:00+00:00",
+      "end_time": "2026-11-30T06:00:00+00:00",
+      "kind": "Fog",
+      "evidence": "Minimum visibility 110 m with maximum relative humidity 93%.",
+      "confidence": 0.92,
+      "source": "HungaroMet station 64711"
+    },
+    {
+      "start_time": "2026-12-01T00:00:00+00:00",
+      "end_time": "2026-12-01T01:00:00+00:00",
+      "kind": "Thunderstorm",
+      "evidence": "1 LINET event(s) with radar reflectivity reaching 16.0 dBZ.",
+      "confidence": 0.9,
+      "source": "HungaroMet LINET and composite radar"
+    },
+    {
+      "start_time": "2026-12-01T16:00:00+00:00",
+      "end_time": "2026-12-01T20:00:00+00:00",
+      "kind": "Fog",
+      "evidence": "Minimum visibility 127 m with maximum relative humidity 92%.",
+      "confidence": 0.92,
+      "source": "HungaroMet station 64711"
+    }
+  ],
+  "historical_analogs": [
+    {
+      "start_date": "2016-12-29",
+      "end_date": "2016-12-31",
+      "similarity": 94.7,
+      "distance": 0.331,
+      "character": "cool, dry, bright",
+      "metrics": {
+        "temperature_mean_c": -2.6333333333333373,
+        "precipitation_total_mm": 0.0,
+        "wind_speed_10m_mean_ms": 2.876666666666663,
+        "shortwave_total_mj_m2": 15.30000000000005,
+        "cloud_cover_mean_pct": 27.333333333333332,
+        "pressure_mean_hpa": 1036.4333333333334
+      }
+    },
+    {
+      "start_date": "2015-12-30",
+      "end_date": "2016-01-01",
+      "similarity": 94.0,
+      "distance": 0.351,
+      "character": "cool, dry, bright",
+      "metrics": {
+        "temperature_mean_c": -4.466666666666673,
+        "precipitation_total_mm": 0.0,
+        "wind_speed_10m_mean_ms": 2.783333333333331,
+        "shortwave_total_mj_m2": 16.11000000000004,
+        "cloud_cover_mean_pct": 17.666666666666668,
+        "pressure_mean_hpa": 1033.9000000000003
+      }
+    },
+    {
+      "start_date": "2020-01-06",
+      "end_date": "2020-01-08",
+      "similarity": 91.8,
+      "distance": 0.414,
+      "character": "cool, dry, bright",
+      "metrics": {
+        "temperature_mean_c": -3.700000000000005,
+        "precipitation_total_mm": 0.0,
+        "wind_speed_10m_mean_ms": 1.7966666666666615,
+        "shortwave_total_mj_m2": 17.200000000000053,
+        "cloud_cover_mean_pct": 4.666666666666667,
+        "pressure_mean_hpa": 1032.3999999999999
+      }
+    },
+    {
+      "start_date": "2024-12-26",
+      "end_date": "2024-12-28",
+      "similarity": 91.6,
+      "distance": 0.418,
+      "character": "cool, dry, bright",
+      "metrics": {
+        "temperature_mean_c": -0.10000000000001001,
+        "precipitation_total_mm": 0.0,
+        "wind_speed_10m_mean_ms": 2.243333333333328,
+        "shortwave_total_mj_m2": 15.17000000000004,
+        "cloud_cover_mean_pct": 32.0,
+        "pressure_mean_hpa": 1032.8666666666666
+      }
+    },
+    {
+      "start_date": "2013-12-01",
+      "end_date": "2013-12-03",
+      "similarity": 90.9,
+      "distance": 0.438,
+      "character": "cool, dry, bright",
+      "metrics": {
+        "temperature_mean_c": -0.5333333333333351,
+        "precipitation_total_mm": 0.0,
+        "wind_speed_10m_mean_ms": 2.083333333333332,
+        "shortwave_total_mj_m2": 16.19000000000002,
+        "cloud_cover_mean_pct": 19.666666666666668,
+        "pressure_mean_hpa": 1030.2333333333336
+      }
+    }
+  ],
+  "analog_notes": [
+    "Analogs are selected from 15 years of ERA5 daily data within +/-45 calendar days.",
+    "Similarity uses standardized temperature, precipitation, wind, radiation, cloud and pressure; it is descriptive rather than predictive."
+  ],
+  "synoptic": {
+    "frames": 12,
+    "notes": [
+      "Synoptic fields are model analyses from Open-Meteo Historical Forecast data.",
+      "Frames are sampled every 6 hours on a 1-degree Central European grid.",
+      "Vorticity, thermal advection and kinematic frontogenesis are finite-difference diagnostics derived on the reporting grid.",
+      "A true 2-PVU dynamical-tropopause surface is not exposed by the no-secret provider and is not approximated."
+    ]
+  },
+  "climatology": {
+    "standard_period": "1991-2020",
+    "full_record_start_year": 1990,
+    "standard_anomalies": [
+      {
+        "metric": "temperature_mean_c",
+        "label": "Temperature",
+        "value": -2.984722222222222,
+        "baseline_mean": 2.5677777777777777,
+        "anomaly": -5.5525,
+        "z_score": -1.683661309313275,
+        "percentile": 3.3333333333333335,
+        "unit": "deg C"
+      },
+      {
+        "metric": "precipitation_total_mm",
+        "label": "Precipitation",
+        "value": 0.0,
+        "baseline_mean": 3.93,
+        "anomaly": -3.93,
+        "z_score": -0.7242663783710507,
+        "percentile": 33.33333333333333,
+        "unit": "mm"
+      },
+      {
+        "metric": "wind_speed_mean_ms",
+        "label": "Wind",
+        "value": 3.894444444444445,
+        "baseline_mean": 4.641555555555556,
+        "anomaly": -0.7471111111111108,
+        "z_score": -0.4538986789110723,
+        "percentile": 33.33333333333333,
+        "unit": "m/s"
+      },
+      {
+        "metric": "pressure_mean_hpa",
+        "label": "Pressure",
+        "value": 1038.275,
+        "baseline_mean": 1019.9411111111111,
+        "anomaly": 18.333888888888964,
+        "z_score": 2.3384046696262684,
+        "percentile": 100.0,
+        "unit": "hPa"
+      },
+      {
+        "metric": "cloud_cover_mean_pct",
+        "label": "Cloud",
+        "value": 20.36111111111111,
+        "baseline_mean": 69.81111111111112,
+        "anomaly": -49.45,
+        "z_score": -2.212361542997421,
+        "percentile": 0.0,
+        "unit": "%"
+      },
+      {
+        "metric": "shortwave_total_wh_m2",
+        "label": "Solar radiation",
+        "value": 4613.0,
+        "baseline_mean": 3083.3333335800003,
+        "anomaly": 1529.6666664199997,
+        "z_score": 1.61050777064727,
+        "percentile": 100.0,
+        "unit": "Wh/m2"
+      }
+    ],
+    "recent_anomalies": [
+      {
+        "metric": "temperature_mean_c",
+        "label": "Temperature",
+        "value": -2.984722222222222,
+        "baseline_mean": 1.8666666666666667,
+        "anomaly": -4.851388888888889,
+        "z_score": -2.0424411334550028,
+        "percentile": 10.0,
+        "unit": "deg C"
+      },
+      {
+        "metric": "precipitation_total_mm",
+        "label": "Precipitation",
+        "value": 0.0,
+        "baseline_mean": 6.33,
+        "anomaly": -6.33,
+        "z_score": -0.5926922124512244,
+        "percentile": 30.0,
+        "unit": "mm"
+      },
+      {
+        "metric": "wind_speed_mean_ms",
+        "label": "Wind",
+        "value": 3.894444444444445,
+        "baseline_mean": 4.828666666666666,
+        "anomaly": -0.9342222222222212,
+        "z_score": -0.7423537932644222,
+        "percentile": 30.0,
+        "unit": "m/s"
+      },
+      {
+        "metric": "pressure_mean_hpa",
+        "label": "Pressure",
+        "value": 1038.275,
+        "baseline_mean": 1018.3466666666667,
+        "anomaly": 19.9283333333334,
+        "z_score": 2.2996911630574854,
+        "percentile": 100.0,
+        "unit": "hPa"
+      },
+      {
+        "metric": "cloud_cover_mean_pct",
+        "label": "Cloud",
+        "value": 20.36111111111111,
+        "baseline_mean": 72.86666666666666,
+        "anomaly": -52.505555555555546,
+        "z_score": -2.705114623872306,
+        "percentile": 0.0,
+        "unit": "%"
+      },
+      {
+        "metric": "shortwave_total_wh_m2",
+        "label": "Solar radiation",
+        "value": 4613.0,
+        "baseline_mean": 3010.0000002408005,
+        "anomaly": 1602.9999997591995,
+        "z_score": 1.7048913214666048,
+        "percentile": 100.0,
+        "unit": "Wh/m2"
+      }
+    ],
+    "full_record_percentiles": {
+      "temperature_mean_c": 2.7777777777777777,
+      "precipitation_total_mm": 30.555555555555557,
+      "wind_speed_mean_ms": 30.555555555555557,
+      "pressure_mean_hpa": 100.0,
+      "cloud_cover_mean_pct": 0.0,
+      "shortwave_total_wh_m2": 100.0
+    },
+    "notes": [
+      "Standard anomalies use 30 same-calendar ERA5 periods from 1991-2020.",
+      "Full-record percentiles use 36 same-calendar periods from 1990-2025.",
+      "The recent-climate comparison uses 10 periods and remains separate from the WMO standard-normal window."
+    ]
+  },
+  "land_surface": {
+    "metrics": {
+      "precipitation_90d_mm": 190.7,
+      "et0_90d_mm": 180.89000000000001,
+      "water_balance_7d_mm": 12.719999999999997,
+      "water_balance_30d_mm": 103.06,
+      "water_balance_90d_mm": 9.809999999999993,
+      "vpd_max_kpa": 3.85,
+      "soil_temperature_surface_c": -4.3,
+      "soil_moisture_surface": 0.369,
+      "soil_moisture_root_zone": 0.237
+    },
+    "water_balance_percentiles": {
+      "7": 73.33333333333333,
+      "30": 100.0,
+      "90": 46.666666666666664
+    },
+    "moisture_context": "Near-normal seasonal water balance",
+    "notes": [
+      "Rolling soil, VPD and ET0 fields use Open-Meteo Historical Weather best-match gridded data, not station measurements.",
+      "The 1991-2020 water-balance reference is fixed to ERA5; the rolling best-match series can use newer IFS and ERA5/ERA5-Land inputs.",
+      "Water balance is precipitation minus FAO-56 reference evapotranspiration and does not include runoff or irrigation.",
+      "Dry/wet context uses the 1991-2020 distribution of same-calendar water-balance windows."
+    ]
+  },
+  "physical_energy": {
+    "pv_yield_kwh_per_kwp": 9.1,
+    "pv_capacity_factor_pct": 12.6,
+    "wind_full_load_hours": 7.37,
+    "wind_capacity_factor_pct": 10.2,
+    "mean_wind_power_density_w_m2": 116.8,
+    "notes": [
+      "PV yield models a south-facing 35-degree fixed array per installed kWp using plane-of-array irradiance and cell-temperature derating.",
+      "Wind output uses observed/modelled 100 m wind, moist-air density correction, and a generic 3/12/25 m/s cut-in/rated/cut-out power curve.",
+      "These are reference-system weather yields, not metered production or a forecast."
+    ]
+  },
+  "weather_story": {
+    "title": "Weather Story Graph",
+    "briefing": "A deterministic chain from the large-scale regime through observed weather to land-surface and renewable-energy consequences.",
+    "nodes": [
+      {
+        "id": "regime",
+        "domain": "synoptic",
+        "domain_label": "Atmospheric setup",
+        "label": "Sunny high-pressure period",
+        "reading": "Sunny high-pressure period: temperature was -5.6 deg C versus normal, precipitation -3.9 mm, wind -0.7 m/s, and period solar radiation +1530 Wh/m2.",
+        "facts": [
+          {
+            "label": "Rule signals",
+            "value": "above-normal radiation, reduced cloudiness, limited rainfall"
+          },
+          {
+            "label": "Pressure",
+            "value": "1038.3 hPa"
+          },
+          {
+            "label": "Period",
+            "value": "3 local days"
+          }
+        ],
+        "source": "Atlas transparent regime rules",
+        "x": 0.06,
+        "y": 0.5
+      },
+      {
+        "id": "sky",
+        "domain": "observed",
+        "domain_label": "Surface weather",
+        "label": "Exceptionally clear and dry",
+        "reading": "Cloud, precipitation and radiation together describe how the air mass expressed itself at the surface.",
+        "facts": [
+          {
+            "label": "Mean cloud",
+            "value": "20.4 %"
+          },
+          {
+            "label": "Cloud rank",
+            "value": "0th percentile"
+          },
+          {
+            "label": "Precipitation",
+            "value": "0.0 mm"
+          }
+        ],
+        "source": "Open-Meteo surface fields and ERA5 climatology",
+        "x": 0.45,
+        "y": 0.1
+      },
+      {
+        "id": "thermal",
+        "domain": "observed",
+        "domain_label": "Thermal character",
+        "label": "Exceptional cold",
+        "reading": "The period mean is compared with the standard-normal calendar window and the full record.",
+        "facts": [
+          {
+            "label": "Mean temperature",
+            "value": "-3.0 C"
+          },
+          {
+            "label": "Standard anomaly",
+            "value": "-5.6 C"
+          },
+          {
+            "label": "Full-record rank",
+            "value": "3rd percentile"
+          }
+        ],
+        "source": "Open-Meteo surface analysis and 1991-2020 ERA5 normal",
+        "x": 0.45,
+        "y": 0.37
+      },
+      {
+        "id": "events",
+        "domain": "observed",
+        "domain_label": "Observed phenomena",
+        "label": "Regional convective activity",
+        "reading": "Lightning and radar establish convection inside the study radius; local precipitation is retained separately.",
+        "facts": [
+          {
+            "label": "Ledger entries",
+            "value": "5"
+          },
+          {
+            "label": "Lightning",
+            "value": "1 within 150 km"
+          },
+          {
+            "label": "Radar maximum",
+            "value": "24.0 dBZ"
+          }
+        ],
+        "source": "HungaroMet LINET, composite radar and the objective phenomena ledger",
+        "x": 0.88,
+        "y": 0.68
+      },
+      {
+        "id": "front",
+        "domain": "synoptic",
+        "domain_label": "Passage diagnosis",
+        "label": "No frontal-passage signature",
+        "reading": "The compound surface-change detector found no defensible frontal passage.",
+        "facts": [
+          {
+            "label": "Candidates",
+            "value": "0"
+          },
+          {
+            "label": "Requirement",
+            "value": "At least three compound signals"
+          },
+          {
+            "label": "Status",
+            "value": "No local passage marker"
+          }
+        ],
+        "source": "Atlas compound pressure, temperature, wind and precipitation detector",
+        "x": 0.45,
+        "y": 0.91
+      },
+      {
+        "id": "pv",
+        "domain": "impact",
+        "domain_label": "Energy impact",
+        "label": "Moderate PV weather yield",
+        "reading": "Plane-of-array irradiance and cell-temperature derating translate the weather into reference PV output.",
+        "facts": [
+          {
+            "label": "Reference yield",
+            "value": "9.10 kWh/kWp"
+          },
+          {
+            "label": "Capacity factor",
+            "value": "12.6 %"
+          },
+          {
+            "label": "Radiation anomaly",
+            "value": "+1530 Wh/m2"
+          }
+        ],
+        "source": "Atlas physically based fixed-array PV model",
+        "x": 0.88,
+        "y": 0.08
+      },
+      {
+        "id": "land",
+        "domain": "impact",
+        "domain_label": "Land-surface impact",
+        "label": "Near-normal water balance",
+        "reading": "Near-normal seasonal water balance",
+        "facts": [
+          {
+            "label": "7-day balance",
+            "value": "+12.7 mm"
+          },
+          {
+            "label": "30-day balance",
+            "value": "+103.1 mm"
+          },
+          {
+            "label": "Maximum VPD",
+            "value": "3.9 kPa"
+          }
+        ],
+        "source": "Open-Meteo land fields and FAO-56 reference evapotranspiration",
+        "x": 0.88,
+        "y": 0.34
+      },
+      {
+        "id": "boundary",
+        "domain": "observed",
+        "domain_label": "Boundary layer",
+        "label": "Boundary-layer evolution",
+        "reading": "Model-derived mixing depth and parcel diagnostics describe the lower atmosphere.",
+        "facts": [
+          {
+            "label": "PBL height",
+            "value": "Unavailable"
+          },
+          {
+            "label": "SB CAPE",
+            "value": "Unavailable"
+          },
+          {
+            "label": "Inversion episodes",
+            "value": "0"
+          }
+        ],
+        "source": "Open-Meteo historical-model pressure levels",
+        "x": 0.45,
+        "y": 0.64
+      },
+      {
+        "id": "wind",
+        "domain": "impact",
+        "domain_label": "Energy impact",
+        "label": "Limited wind weather yield",
+        "reading": "Density-corrected 100 m wind is translated through the generic reference-turbine power curve.",
+        "facts": [
+          {
+            "label": "Capacity factor",
+            "value": "10.2 %"
+          },
+          {
+            "label": "Full-load hours",
+            "value": "7.37 h"
+          },
+          {
+            "label": "Mean power density",
+            "value": "117 W/m2"
+          }
+        ],
+        "source": "Atlas physically based reference-turbine model",
+        "x": 0.88,
+        "y": 0.94
+      }
+    ],
+    "edges": [
+      {
+        "source": "regime",
+        "target": "sky",
+        "relationship": "organized the cloud and precipitation pattern"
+      },
+      {
+        "source": "regime",
+        "target": "thermal",
+        "relationship": "set the period-scale thermal character"
+      },
+      {
+        "source": "regime",
+        "target": "boundary",
+        "relationship": "conditioned lower-atmosphere mixing"
+      },
+      {
+        "source": "sky",
+        "target": "pv",
+        "relationship": "controlled the available irradiance"
+      },
+      {
+        "source": "sky",
+        "target": "land",
+        "relationship": "altered rainfall and surface drying"
+      },
+      {
+        "source": "thermal",
+        "target": "land",
+        "relationship": "modified atmospheric moisture demand"
+      },
+      {
+        "source": "regime",
+        "target": "front",
+        "relationship": "provided the passage-scale background"
+      },
+      {
+        "source": "front",
+        "target": "events",
+        "relationship": "was compared with the event chronology"
+      },
+      {
+        "source": "regime",
+        "target": "wind",
+        "relationship": "organized the wind-energy environment"
+      },
+      {
+        "source": "regime",
+        "target": "events",
+        "relationship": "was checked against the objective event ledger"
+      }
+    ]
+  },
+  "regime": {
+    "label": "Sunny high-pressure period",
+    "briefing": "Sunny high-pressure period: temperature was -5.6 deg C versus normal, precipitation -3.9 mm, wind -0.7 m/s, and period solar radiation +1530 Wh/m2.",
+    "daily_labels": [
+      "frost",
+      "frost",
+      "frost"
+    ],
+    "signals": [
+      "above-normal radiation",
+      "reduced cloudiness",
+      "limited rainfall"
+    ]
+  },
+  "daily_regime": {
+    "label": "Sunny high-pressure period",
+    "briefing": "Sunny high-pressure period: temperature was -6.9 deg C versus normal, precipitation -1.4 mm, wind -3.1 m/s, and period solar radiation +527 Wh/m2.",
+    "daily_labels": [
+      "frost"
+    ],
+    "signals": [
+      "above-normal radiation",
+      "reduced cloudiness",
+      "limited rainfall"
+    ]
+  },
+  "anomalies": [
+    {
+      "metric": "temperature_mean_c",
+      "label": "Temperature",
+      "value": -2.984722222222222,
+      "baseline_mean": 2.5677777777777777,
+      "anomaly": -5.5525,
+      "z_score": -1.683661309313275,
+      "percentile": 3.3333333333333335,
+      "unit": "deg C"
+    },
+    {
+      "metric": "precipitation_total_mm",
+      "label": "Precipitation",
+      "value": 0.0,
+      "baseline_mean": 3.93,
+      "anomaly": -3.93,
+      "z_score": -0.7242663783710507,
+      "percentile": 33.33333333333333,
+      "unit": "mm"
+    },
+    {
+      "metric": "wind_speed_mean_ms",
+      "label": "Wind",
+      "value": 3.894444444444445,
+      "baseline_mean": 4.641555555555556,
+      "anomaly": -0.7471111111111108,
+      "z_score": -0.4538986789110723,
+      "percentile": 33.33333333333333,
+      "unit": "m/s"
+    },
+    {
+      "metric": "pressure_mean_hpa",
+      "label": "Pressure",
+      "value": 1038.275,
+      "baseline_mean": 1019.9411111111111,
+      "anomaly": 18.333888888888964,
+      "z_score": 2.3384046696262684,
+      "percentile": 100.0,
+      "unit": "hPa"
+    },
+    {
+      "metric": "cloud_cover_mean_pct",
+      "label": "Cloud",
+      "value": 20.36111111111111,
+      "baseline_mean": 69.81111111111112,
+      "anomaly": -49.45,
+      "z_score": -2.212361542997421,
+      "percentile": 0.0,
+      "unit": "%"
+    },
+    {
+      "metric": "shortwave_total_wh_m2",
+      "label": "Solar radiation",
+      "value": 4613.0,
+      "baseline_mean": 3083.3333335800003,
+      "anomaly": 1529.6666664199997,
+      "z_score": 1.61050777064727,
+      "percentile": 100.0,
+      "unit": "Wh/m2"
+    }
+  ],
+  "quality_notes": [
+    "Data completeness check passed with 72/72 expected local-period hours.",
+    "The radar archive retains about 71 hours, so the oldest 28 frame(s) of this 144-frame window are structurally unavailable rather than missing.",
+    "Radar coverage 59/116 (51%) of the reachable window is below the 90% threshold.",
+    "The radar input did not meet its completeness threshold and is reported as incomplete rather than presented as whole."
+  ],
+  "activity_lenses": {
+    "commute_windows": [
+      "06:00-10:00",
+      "15:00-19:00"
+    ],
+    "date": "2026-12-01",
+    "disclaimer": "These lenses describe completed historical weather conditions using transparent Atlas convenience heuristics. They are not forecasts, warnings, medical guidance, or personal safety advice.",
+    "evidence_quality": {
+      "coverage": 1.0,
+      "duplicate_slots": [],
+      "expected_hours": 24,
+      "minimum_lens_coverage": 0.9,
+      "missing_slots": [],
+      "off_grid_timestamps": [],
+      "present_hours": 24
+    },
+    "hourly_evidence": [
+      {
+        "cloud_cover": 2.0,
+        "diffuse_radiation": 0.0,
+        "direct_radiation": 0.0,
+        "et0_fao_evapotranspiration": 0.0,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 80.0,
+        "shortwave_radiation": 0.0,
+        "sunshine_duration": 0.0,
+        "temperature_2m": -5.5,
+        "time": "2026-11-30T23:00:00+00:00",
+        "wind_gusts_10m": 1.0,
+        "wind_speed_10m": 0.53
+      },
+      {
+        "cloud_cover": 4.0,
+        "diffuse_radiation": 0.0,
+        "direct_radiation": 0.0,
+        "et0_fao_evapotranspiration": 0.0,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 74.0,
+        "shortwave_radiation": 0.0,
+        "sunshine_duration": 0.0,
+        "temperature_2m": -6.1,
+        "time": "2026-12-01T00:00:00+00:00",
+        "wind_gusts_10m": 1.6,
+        "wind_speed_10m": 0.74
+      },
+      {
+        "cloud_cover": 2.0,
+        "diffuse_radiation": 0.0,
+        "direct_radiation": 0.0,
+        "et0_fao_evapotranspiration": 0.0,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 72.0,
+        "shortwave_radiation": 0.0,
+        "sunshine_duration": 0.0,
+        "temperature_2m": -6.3,
+        "time": "2026-12-01T01:00:00+00:00",
+        "wind_gusts_10m": 1.7,
+        "wind_speed_10m": 1.12
+      },
+      {
+        "cloud_cover": 2.0,
+        "diffuse_radiation": 0.0,
+        "direct_radiation": 0.0,
+        "et0_fao_evapotranspiration": 0.0,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 70.0,
+        "shortwave_radiation": 0.0,
+        "sunshine_duration": 0.0,
+        "temperature_2m": -6.4,
+        "time": "2026-12-01T02:00:00+00:00",
+        "wind_gusts_10m": 2.1,
+        "wind_speed_10m": 1.3
+      },
+      {
+        "cloud_cover": 1.0,
+        "diffuse_radiation": 0.0,
+        "direct_radiation": 0.0,
+        "et0_fao_evapotranspiration": 0.0,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 70.0,
+        "shortwave_radiation": 0.0,
+        "sunshine_duration": 0.0,
+        "temperature_2m": -6.6,
+        "time": "2026-12-01T03:00:00+00:00",
+        "wind_gusts_10m": 2.2,
+        "wind_speed_10m": 1.3
+      },
+      {
+        "cloud_cover": 2.0,
+        "diffuse_radiation": 0.0,
+        "direct_radiation": 0.0,
+        "et0_fao_evapotranspiration": 0.0,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 72.0,
+        "shortwave_radiation": 0.0,
+        "sunshine_duration": 0.0,
+        "temperature_2m": -6.9,
+        "time": "2026-12-01T04:00:00+00:00",
+        "wind_gusts_10m": 2.2,
+        "wind_speed_10m": 1.3
+      },
+      {
+        "cloud_cover": 6.0,
+        "diffuse_radiation": 0.0,
+        "direct_radiation": 0.0,
+        "et0_fao_evapotranspiration": 0.0,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 72.0,
+        "shortwave_radiation": 0.0,
+        "sunshine_duration": 0.0,
+        "temperature_2m": -7.1,
+        "time": "2026-12-01T05:00:00+00:00",
+        "wind_gusts_10m": 2.0,
+        "wind_speed_10m": 1.3
+      },
+      {
+        "cloud_cover": 17.0,
+        "diffuse_radiation": 0.0,
+        "direct_radiation": 0.0,
+        "et0_fao_evapotranspiration": 0.0,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 85.0,
+        "shortwave_radiation": 0.0,
+        "sunshine_duration": 0.0,
+        "temperature_2m": -8.1,
+        "time": "2026-12-01T06:00:00+00:00",
+        "wind_gusts_10m": 2.8,
+        "wind_speed_10m": 1.53
+      },
+      {
+        "cloud_cover": 14.0,
+        "diffuse_radiation": 18.0,
+        "direct_radiation": 19.0,
+        "et0_fao_evapotranspiration": 0.01,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 79.0,
+        "shortwave_radiation": 37.0,
+        "sunshine_duration": 3217.07,
+        "temperature_2m": -7.0,
+        "time": "2026-12-01T07:00:00+00:00",
+        "wind_gusts_10m": 3.2,
+        "wind_speed_10m": 1.75
+      },
+      {
+        "cloud_cover": 2.0,
+        "diffuse_radiation": 50.0,
+        "direct_radiation": 100.0,
+        "et0_fao_evapotranspiration": 0.03,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 64.0,
+        "shortwave_radiation": 150.0,
+        "sunshine_duration": 3600.0,
+        "temperature_2m": -4.1,
+        "time": "2026-12-01T08:00:00+00:00",
+        "wind_gusts_10m": 3.2,
+        "wind_speed_10m": 0.82
+      },
+      {
+        "cloud_cover": 26.0,
+        "diffuse_radiation": 60.0,
+        "direct_radiation": 198.0,
+        "et0_fao_evapotranspiration": 0.07,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 48.0,
+        "shortwave_radiation": 258.0,
+        "sunshine_duration": 3600.0,
+        "temperature_2m": -1.8,
+        "time": "2026-12-01T09:00:00+00:00",
+        "wind_gusts_10m": 3.0,
+        "wind_speed_10m": 0.64
+      },
+      {
+        "cloud_cover": 98.0,
+        "diffuse_radiation": 73.0,
+        "direct_radiation": 246.0,
+        "et0_fao_evapotranspiration": 0.09,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 42.0,
+        "shortwave_radiation": 319.0,
+        "sunshine_duration": 3600.0,
+        "temperature_2m": -0.7,
+        "time": "2026-12-01T10:00:00+00:00",
+        "wind_gusts_10m": 3.1,
+        "wind_speed_10m": 0.55
+      },
+      {
+        "cloud_cover": 98.0,
+        "diffuse_radiation": 125.0,
+        "direct_radiation": 173.0,
+        "et0_fao_evapotranspiration": 0.09,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 39.0,
+        "shortwave_radiation": 298.0,
+        "sunshine_duration": 3600.0,
+        "temperature_2m": -0.2,
+        "time": "2026-12-01T11:00:00+00:00",
+        "wind_gusts_10m": 3.4,
+        "wind_speed_10m": 0.84
+      },
+      {
+        "cloud_cover": 97.0,
+        "diffuse_radiation": 145.0,
+        "direct_radiation": 94.0,
+        "et0_fao_evapotranspiration": 0.08,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 53.0,
+        "shortwave_radiation": 239.0,
+        "sunshine_duration": 3600.0,
+        "temperature_2m": -0.2,
+        "time": "2026-12-01T12:00:00+00:00",
+        "wind_gusts_10m": 3.4,
+        "wind_speed_10m": 0.99
+      },
+      {
+        "cloud_cover": 40.0,
+        "diffuse_radiation": 98.0,
+        "direct_radiation": 101.0,
+        "et0_fao_evapotranspiration": 0.06,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 52.0,
+        "shortwave_radiation": 199.0,
+        "sunshine_duration": 3600.0,
+        "temperature_2m": -0.4,
+        "time": "2026-12-01T13:00:00+00:00",
+        "wind_gusts_10m": 3.3,
+        "wind_speed_10m": 0.88
+      },
+      {
+        "cloud_cover": 16.0,
+        "diffuse_radiation": 52.0,
+        "direct_radiation": 57.0,
+        "et0_fao_evapotranspiration": 0.03,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 57.0,
+        "shortwave_radiation": 109.0,
+        "sunshine_duration": 3600.0,
+        "temperature_2m": -1.5,
+        "time": "2026-12-01T14:00:00+00:00",
+        "wind_gusts_10m": 2.7,
+        "wind_speed_10m": 1.07
+      },
+      {
+        "cloud_cover": 5.0,
+        "diffuse_radiation": 10.0,
+        "direct_radiation": 7.0,
+        "et0_fao_evapotranspiration": 0.01,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 69.0,
+        "shortwave_radiation": 17.0,
+        "sunshine_duration": 1780.09,
+        "temperature_2m": -3.4,
+        "time": "2026-12-01T15:00:00+00:00",
+        "wind_gusts_10m": 2.9,
+        "wind_speed_10m": 1.73
+      },
+      {
+        "cloud_cover": 0.0,
+        "diffuse_radiation": 0.0,
+        "direct_radiation": 0.0,
+        "et0_fao_evapotranspiration": 0.0,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 77.0,
+        "shortwave_radiation": 0.0,
+        "sunshine_duration": 0.0,
+        "temperature_2m": -4.1,
+        "time": "2026-12-01T16:00:00+00:00",
+        "wind_gusts_10m": 3.0,
+        "wind_speed_10m": 1.76
+      },
+      {
+        "cloud_cover": 0.0,
+        "diffuse_radiation": 0.0,
+        "direct_radiation": 0.0,
+        "et0_fao_evapotranspiration": 0.0,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 84.0,
+        "shortwave_radiation": 0.0,
+        "sunshine_duration": 0.0,
+        "temperature_2m": -4.7,
+        "time": "2026-12-01T17:00:00+00:00",
+        "wind_gusts_10m": 2.9,
+        "wind_speed_10m": 1.56
+      },
+      {
+        "cloud_cover": 0.0,
+        "diffuse_radiation": 0.0,
+        "direct_radiation": 0.0,
+        "et0_fao_evapotranspiration": 0.0,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 88.0,
+        "shortwave_radiation": 0.0,
+        "sunshine_duration": 0.0,
+        "temperature_2m": -5.7,
+        "time": "2026-12-01T18:00:00+00:00",
+        "wind_gusts_10m": 2.5,
+        "wind_speed_10m": 1.1
+      },
+      {
+        "cloud_cover": 0.0,
+        "diffuse_radiation": 0.0,
+        "direct_radiation": 0.0,
+        "et0_fao_evapotranspiration": 0.0,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 90.0,
+        "shortwave_radiation": 0.0,
+        "sunshine_duration": 0.0,
+        "temperature_2m": -6.1,
+        "time": "2026-12-01T19:00:00+00:00",
+        "wind_gusts_10m": 1.7,
+        "wind_speed_10m": 0.97
+      },
+      {
+        "cloud_cover": 0.0,
+        "diffuse_radiation": 0.0,
+        "direct_radiation": 0.0,
+        "et0_fao_evapotranspiration": 0.0,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 90.0,
+        "shortwave_radiation": 0.0,
+        "sunshine_duration": 0.0,
+        "temperature_2m": -6.6,
+        "time": "2026-12-01T20:00:00+00:00",
+        "wind_gusts_10m": 1.6,
+        "wind_speed_10m": 1.0
+      },
+      {
+        "cloud_cover": 0.0,
+        "diffuse_radiation": 0.0,
+        "direct_radiation": 0.0,
+        "et0_fao_evapotranspiration": 0.0,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 90.0,
+        "shortwave_radiation": 0.0,
+        "sunshine_duration": 0.0,
+        "temperature_2m": -6.9,
+        "time": "2026-12-01T21:00:00+00:00",
+        "wind_gusts_10m": 2.0,
+        "wind_speed_10m": 1.2
+      },
+      {
+        "cloud_cover": 0.0,
+        "diffuse_radiation": 0.0,
+        "direct_radiation": 0.0,
+        "et0_fao_evapotranspiration": 0.0,
+        "precipitation": 0.0,
+        "relative_humidity_2m": 90.0,
+        "shortwave_radiation": 0.0,
+        "sunshine_duration": 0.0,
+        "temperature_2m": -7.3,
+        "time": "2026-12-01T22:00:00+00:00",
+        "wind_gusts_10m": 2.1,
+        "wind_speed_10m": 1.11
+      }
+    ],
+    "input_quality": {
+      "cloud_cover": {
+        "coverage": 1.0,
+        "invalid_slots": [],
+        "kind": "source-value",
+        "missing_slots": [],
+        "valid_slots": 24
+      },
+      "diffuse_radiation": {
+        "coverage": 1.0,
+        "invalid_slots": [],
+        "kind": "source-value",
+        "missing_slots": [],
+        "valid_slots": 24
+      },
+      "direct_radiation": {
+        "coverage": 1.0,
+        "invalid_slots": [],
+        "kind": "source-value",
+        "missing_slots": [],
+        "valid_slots": 24
+      },
+      "et0_fao_evapotranspiration": {
+        "coverage": 1.0,
+        "invalid_slots": [],
+        "kind": "source-value",
+        "missing_slots": [],
+        "valid_slots": 24
+      },
+      "precipitation": {
+        "coverage": 1.0,
+        "invalid_slots": [],
+        "kind": "source-value",
+        "missing_slots": [],
+        "valid_slots": 24
+      },
+      "relative_humidity_2m": {
+        "coverage": 1.0,
+        "invalid_slots": [],
+        "kind": "source-value",
+        "missing_slots": [],
+        "valid_slots": 24
+      },
+      "shortwave_radiation": {
+        "coverage": 1.0,
+        "invalid_slots": [],
+        "kind": "source-value",
+        "missing_slots": [],
+        "valid_slots": 24
+      },
+      "sunshine_duration": {
+        "coverage": 1.0,
+        "invalid_slots": [],
+        "kind": "source-value",
+        "missing_slots": [],
+        "valid_slots": 24
+      },
+      "temperature_2m": {
+        "coverage": 1.0,
+        "invalid_slots": [],
+        "kind": "source-value",
+        "missing_slots": [],
+        "valid_slots": 24
+      },
+      "wind_gusts_10m": {
+        "coverage": 1.0,
+        "invalid_slots": [],
+        "kind": "source-value",
+        "missing_slots": [],
+        "valid_slots": 24
+      },
+      "wind_speed_10m": {
+        "coverage": 1.0,
+        "invalid_slots": [],
+        "kind": "source-value",
+        "missing_slots": [],
+        "valid_slots": 24
+      }
+    },
+    "lenses": [
+      {
+        "coverage": 1.0,
+        "daily_context": {
+          "precipitation_total_mm": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "precipitation"
+            ],
+            "unit": "mm",
+            "value": 0.0
+          },
+          "temperature_max_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -0.2
+          },
+          "temperature_min_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -8.1
+          },
+          "wet_hours": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "precipitation"
+            ],
+            "unit": "hours",
+            "value": 0.0
+          },
+          "wind_gust_max_ms": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "wind_gusts_10m"
+            ],
+            "unit": "m/s",
+            "value": 3.4
+          }
+        },
+        "evidence": {
+          "precipitation_total_mm": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "precipitation"
+            ],
+            "unit": "mm",
+            "value": 0.0
+          },
+          "sunshine_hours": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "sunshine_duration"
+            ],
+            "unit": "hours",
+            "value": 8.388
+          },
+          "temperature_max_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -0.2
+          },
+          "temperature_min_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -7.0
+          },
+          "wind_gust_max_ms": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "wind_gusts_10m"
+            ],
+            "unit": "m/s",
+            "value": 3.4
+          },
+          "wind_speed_mean_ms": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "wind_speed_10m"
+            ],
+            "unit": "m/s",
+            "value": 1.141
+          }
+        },
+        "expected_hours": 12,
+        "favorable_windows": [],
+        "hour_counts": {
+          "difficult": 2,
+          "favorable": 0,
+          "mixed": 10,
+          "unknown": 0
+        },
+        "hourly_results": [
+          {
+            "rating": "difficult",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "cycling-cold"
+              },
+              {
+                "ceiling": 54,
+                "condition": "-15 to < -5 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 54,
+            "severity_ceiling": 54,
+            "time": "2026-12-01T07:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "cycling-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T08:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "cycling-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T09:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "cycling-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T10:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "cycling-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T11:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "cycling-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T12:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "cycling-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T13:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "cycling-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T14:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "cycling-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T15:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "cycling-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T16:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "cycling-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T17:00:00+00:00"
+          },
+          {
+            "rating": "difficult",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "cycling-cold"
+              },
+              {
+                "ceiling": 54,
+                "condition": "-15 to < -5 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 54,
+            "severity_ceiling": 54,
+            "time": "2026-12-01T18:00:00+00:00"
+          }
+        ],
+        "id": "cycling",
+        "label": "Cycling conditions",
+        "limiting_factors": [
+          {
+            "ceiling": null,
+            "condition": "< 0 C",
+            "deduction": 25,
+            "explanation": "Freezing temperature reduced cycling comfort.",
+            "fact": "temperature_min_c",
+            "hours": 12,
+            "maximum_value": -0.2,
+            "minimum_value": -7.0,
+            "rule": "cycling-cold",
+            "severity": "major",
+            "unit": "C",
+            "value": -7.0
+          },
+          {
+            "ceiling": 54,
+            "condition": "-15 to < -5 C",
+            "deduction": 0,
+            "explanation": "This condition limits the affected hour to 54/100.",
+            "fact": "temperature_min_c",
+            "hours": 2,
+            "maximum_value": -5.7,
+            "minimum_value": -7.0,
+            "rule": "severe-cold",
+            "severity": "major",
+            "unit": "C",
+            "value": -7.0
+          },
+          {
+            "ceiling": 79,
+            "condition": "-5 to < 0 C",
+            "deduction": 0,
+            "explanation": "This condition limits the affected hour to 79/100.",
+            "fact": "temperature_min_c",
+            "hours": 10,
+            "maximum_value": -0.2,
+            "minimum_value": -4.7,
+            "rule": "severe-cold",
+            "severity": "moderate",
+            "unit": "C",
+            "value": -4.1
+          }
+        ],
+        "local_window": "08:00-20:00",
+        "missing_or_sparse_facts": [],
+        "rating": "mixed",
+        "rating_limits": [],
+        "scope": "activity-hours",
+        "score": 71,
+        "score_before_window_limits": 71,
+        "severity_ceiling": 100,
+        "status": "available",
+        "summary": "0/12 favorable hours; 10 mixed, 2 difficult and 0 unknown hours in 08:00-20:00 local time.",
+        "valid_hours": 12,
+        "window": "daytime"
+      },
+      {
+        "coverage": 1.0,
+        "daily_context": {
+          "precipitation_total_mm": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "precipitation"
+            ],
+            "unit": "mm",
+            "value": 0.0
+          },
+          "temperature_max_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -0.2
+          },
+          "temperature_min_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -8.1
+          },
+          "wet_hours": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "precipitation"
+            ],
+            "unit": "hours",
+            "value": 0.0
+          },
+          "wind_gust_max_ms": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "wind_gusts_10m"
+            ],
+            "unit": "m/s",
+            "value": 3.4
+          }
+        },
+        "evidence": {
+          "precipitation_total_mm": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "precipitation"
+            ],
+            "unit": "mm",
+            "value": 0.0
+          },
+          "sunshine_hours": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "sunshine_duration"
+            ],
+            "unit": "hours",
+            "value": 8.388
+          },
+          "temperature_max_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -0.2
+          },
+          "temperature_min_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -7.0
+          },
+          "wind_gust_max_ms": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "wind_gusts_10m"
+            ],
+            "unit": "m/s",
+            "value": 3.4
+          },
+          "wind_speed_mean_ms": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "wind_speed_10m"
+            ],
+            "unit": "m/s",
+            "value": 1.141
+          }
+        },
+        "expected_hours": 12,
+        "favorable_windows": [],
+        "hour_counts": {
+          "difficult": 2,
+          "favorable": 0,
+          "mixed": 10,
+          "unknown": 0
+        },
+        "hourly_results": [
+          {
+            "rating": "difficult",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< -5 C",
+                "deduction": 25,
+                "rule": "walking-cold"
+              },
+              {
+                "ceiling": 54,
+                "condition": "-15 to < -5 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 54,
+            "severity_ceiling": 54,
+            "time": "2026-12-01T07:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "-5 to 2 C",
+                "deduction": 10,
+                "rule": "walking-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T08:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "-5 to 2 C",
+                "deduction": 10,
+                "rule": "walking-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T09:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "-5 to 2 C",
+                "deduction": 10,
+                "rule": "walking-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T10:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "-5 to 2 C",
+                "deduction": 10,
+                "rule": "walking-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T11:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "-5 to 2 C",
+                "deduction": 10,
+                "rule": "walking-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T12:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "-5 to 2 C",
+                "deduction": 10,
+                "rule": "walking-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T13:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "-5 to 2 C",
+                "deduction": 10,
+                "rule": "walking-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T14:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "-5 to 2 C",
+                "deduction": 10,
+                "rule": "walking-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T15:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "-5 to 2 C",
+                "deduction": 10,
+                "rule": "walking-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T16:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "-5 to 2 C",
+                "deduction": 10,
+                "rule": "walking-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T17:00:00+00:00"
+          },
+          {
+            "rating": "difficult",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< -5 C",
+                "deduction": 25,
+                "rule": "walking-cold"
+              },
+              {
+                "ceiling": 54,
+                "condition": "-15 to < -5 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 54,
+            "severity_ceiling": 54,
+            "time": "2026-12-01T18:00:00+00:00"
+          }
+        ],
+        "id": "walking",
+        "label": "Walking conditions",
+        "limiting_factors": [
+          {
+            "ceiling": null,
+            "condition": "< -5 C",
+            "deduction": 25,
+            "explanation": "Very low temperature reduced walking comfort.",
+            "fact": "temperature_min_c",
+            "hours": 2,
+            "maximum_value": -5.7,
+            "minimum_value": -7.0,
+            "rule": "walking-cold",
+            "severity": "major",
+            "unit": "C",
+            "value": -7.0
+          },
+          {
+            "ceiling": 54,
+            "condition": "-15 to < -5 C",
+            "deduction": 0,
+            "explanation": "This condition limits the affected hour to 54/100.",
+            "fact": "temperature_min_c",
+            "hours": 2,
+            "maximum_value": -5.7,
+            "minimum_value": -7.0,
+            "rule": "severe-cold",
+            "severity": "major",
+            "unit": "C",
+            "value": -7.0
+          },
+          {
+            "ceiling": null,
+            "condition": "-5 to 2 C",
+            "deduction": 10,
+            "explanation": "Low temperature reduced walking comfort.",
+            "fact": "temperature_min_c",
+            "hours": 10,
+            "maximum_value": -0.2,
+            "minimum_value": -4.7,
+            "rule": "walking-cold",
+            "severity": "minor",
+            "unit": "C",
+            "value": -4.1
+          },
+          {
+            "ceiling": 79,
+            "condition": "-5 to < 0 C",
+            "deduction": 0,
+            "explanation": "This condition limits the affected hour to 79/100.",
+            "fact": "temperature_min_c",
+            "hours": 10,
+            "maximum_value": -0.2,
+            "minimum_value": -4.7,
+            "rule": "severe-cold",
+            "severity": "moderate",
+            "unit": "C",
+            "value": -4.1
+          }
+        ],
+        "local_window": "08:00-20:00",
+        "missing_or_sparse_facts": [],
+        "rating": "mixed",
+        "rating_limits": [],
+        "scope": "activity-hours",
+        "score": 74,
+        "score_before_window_limits": 74,
+        "severity_ceiling": 100,
+        "status": "available",
+        "summary": "0/12 favorable hours; 10 mixed, 2 difficult and 0 unknown hours in 08:00-20:00 local time.",
+        "valid_hours": 12,
+        "window": "daytime"
+      },
+      {
+        "combination": "minimum-of-journeys",
+        "coverage": 1.0,
+        "daily_context": {
+          "precipitation_total_mm": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "precipitation"
+            ],
+            "unit": "mm",
+            "value": 0.0
+          },
+          "temperature_max_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -0.2
+          },
+          "temperature_min_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -8.1
+          },
+          "wet_hours": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "precipitation"
+            ],
+            "unit": "hours",
+            "value": 0.0
+          },
+          "wind_gust_max_ms": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "wind_gusts_10m"
+            ],
+            "unit": "m/s",
+            "value": 3.4
+          }
+        },
+        "evidence": {
+          "precipitation_total_mm": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "precipitation"
+            ],
+            "unit": "mm",
+            "value": 0.0
+          },
+          "temperature_max_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -4.1
+          },
+          "temperature_min_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -8.1
+          },
+          "wind_gust_max_ms": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "wind_gusts_10m"
+            ],
+            "unit": "m/s",
+            "value": 3.2
+          },
+          "wind_speed_mean_ms": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "wind_speed_10m"
+            ],
+            "unit": "m/s",
+            "value": 1.35
+          }
+        },
+        "expected_hours": 4,
+        "favorable_windows": [],
+        "hour_counts": {
+          "difficult": 3,
+          "favorable": 0,
+          "mixed": 1,
+          "unknown": 0
+        },
+        "hourly_results": [
+          {
+            "rating": "difficult",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 18,
+                "rule": "commute-cold"
+              },
+              {
+                "ceiling": 54,
+                "condition": "-15 to < -5 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 54,
+            "severity_ceiling": 54,
+            "time": "2026-12-01T05:00:00+00:00"
+          },
+          {
+            "rating": "difficult",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 18,
+                "rule": "commute-cold"
+              },
+              {
+                "ceiling": 54,
+                "condition": "-15 to < -5 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 54,
+            "severity_ceiling": 54,
+            "time": "2026-12-01T06:00:00+00:00"
+          },
+          {
+            "rating": "difficult",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 18,
+                "rule": "commute-cold"
+              },
+              {
+                "ceiling": 54,
+                "condition": "-15 to < -5 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 54,
+            "severity_ceiling": 54,
+            "time": "2026-12-01T07:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 18,
+                "rule": "commute-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T08:00:00+00:00"
+          }
+        ],
+        "id": "outdoor_commute",
+        "journeys": [
+          {
+            "coverage": 1.0,
+            "evidence": {
+              "precipitation_total_mm": {
+                "coverage": 1.0,
+                "kind": "derived",
+                "reason": null,
+                "sources": [
+                  "precipitation"
+                ],
+                "unit": "mm",
+                "value": 0.0
+              },
+              "temperature_max_c": {
+                "coverage": 1.0,
+                "kind": "derived",
+                "reason": null,
+                "sources": [
+                  "temperature_2m"
+                ],
+                "unit": "C",
+                "value": -4.1
+              },
+              "temperature_min_c": {
+                "coverage": 1.0,
+                "kind": "derived",
+                "reason": null,
+                "sources": [
+                  "temperature_2m"
+                ],
+                "unit": "C",
+                "value": -8.1
+              },
+              "wind_gust_max_ms": {
+                "coverage": 1.0,
+                "kind": "derived",
+                "reason": null,
+                "sources": [
+                  "wind_gusts_10m"
+                ],
+                "unit": "m/s",
+                "value": 3.2
+              },
+              "wind_speed_mean_ms": {
+                "coverage": 1.0,
+                "kind": "derived",
+                "reason": null,
+                "sources": [
+                  "wind_speed_10m"
+                ],
+                "unit": "m/s",
+                "value": 1.35
+              }
+            },
+            "expected_hours": 4,
+            "favorable_windows": [],
+            "hour_counts": {
+              "difficult": 3,
+              "favorable": 0,
+              "mixed": 1,
+              "unknown": 0
+            },
+            "hourly_results": [
+              {
+                "rating": "difficult",
+                "rules": [
+                  {
+                    "ceiling": null,
+                    "condition": "< 0 C",
+                    "deduction": 18,
+                    "rule": "commute-cold"
+                  },
+                  {
+                    "ceiling": 54,
+                    "condition": "-15 to < -5 C",
+                    "deduction": 0,
+                    "rule": "severe-cold"
+                  }
+                ],
+                "score": 54,
+                "severity_ceiling": 54,
+                "time": "2026-12-01T05:00:00+00:00"
+              },
+              {
+                "rating": "difficult",
+                "rules": [
+                  {
+                    "ceiling": null,
+                    "condition": "< 0 C",
+                    "deduction": 18,
+                    "rule": "commute-cold"
+                  },
+                  {
+                    "ceiling": 54,
+                    "condition": "-15 to < -5 C",
+                    "deduction": 0,
+                    "rule": "severe-cold"
+                  }
+                ],
+                "score": 54,
+                "severity_ceiling": 54,
+                "time": "2026-12-01T06:00:00+00:00"
+              },
+              {
+                "rating": "difficult",
+                "rules": [
+                  {
+                    "ceiling": null,
+                    "condition": "< 0 C",
+                    "deduction": 18,
+                    "rule": "commute-cold"
+                  },
+                  {
+                    "ceiling": 54,
+                    "condition": "-15 to < -5 C",
+                    "deduction": 0,
+                    "rule": "severe-cold"
+                  }
+                ],
+                "score": 54,
+                "severity_ceiling": 54,
+                "time": "2026-12-01T07:00:00+00:00"
+              },
+              {
+                "rating": "mixed",
+                "rules": [
+                  {
+                    "ceiling": null,
+                    "condition": "< 0 C",
+                    "deduction": 18,
+                    "rule": "commute-cold"
+                  },
+                  {
+                    "ceiling": 79,
+                    "condition": "-5 to < 0 C",
+                    "deduction": 0,
+                    "rule": "severe-cold"
+                  }
+                ],
+                "score": 79,
+                "severity_ceiling": 79,
+                "time": "2026-12-01T08:00:00+00:00"
+              }
+            ],
+            "id": "outdoor_commute",
+            "label": "Outdoor commute conditions",
+            "limiting_factors": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 18,
+                "explanation": "A commute window was below freezing.",
+                "fact": "temperature_min_c",
+                "hours": 4,
+                "maximum_value": -4.1,
+                "minimum_value": -8.1,
+                "rule": "commute-cold",
+                "severity": "moderate",
+                "unit": "C",
+                "value": -7.1
+              },
+              {
+                "ceiling": 54,
+                "condition": "-15 to < -5 C",
+                "deduction": 0,
+                "explanation": "This condition limits the affected hour to 54/100.",
+                "fact": "temperature_min_c",
+                "hours": 3,
+                "maximum_value": -7.0,
+                "minimum_value": -8.1,
+                "rule": "severe-cold",
+                "severity": "major",
+                "unit": "C",
+                "value": -7.1
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "explanation": "This condition limits the affected hour to 79/100.",
+                "fact": "temperature_min_c",
+                "hours": 1,
+                "maximum_value": -4.1,
+                "minimum_value": -4.1,
+                "rule": "severe-cold",
+                "severity": "moderate",
+                "unit": "C",
+                "value": -4.1
+              }
+            ],
+            "local_window": "06:00-10:00",
+            "missing_or_sparse_facts": [],
+            "rating": "difficult",
+            "rating_limits": [
+              {
+                "ceiling": 54,
+                "explanation": "Severe conditions affected at least 25% of the evaluated hours.",
+                "hours": 3,
+                "rule": "persistent-severity"
+              }
+            ],
+            "scope": "activity-hours",
+            "score": 54,
+            "score_before_window_limits": 60,
+            "severity_ceiling": 54,
+            "status": "available",
+            "summary": "0/4 favorable hours; 1 mixed, 3 difficult and 0 unknown hours in 06:00-10:00 local time.",
+            "valid_hours": 4,
+            "window": "morning"
+          },
+          {
+            "coverage": 1.0,
+            "evidence": {
+              "precipitation_total_mm": {
+                "coverage": 1.0,
+                "kind": "derived",
+                "reason": null,
+                "sources": [
+                  "precipitation"
+                ],
+                "unit": "mm",
+                "value": 0.0
+              },
+              "temperature_max_c": {
+                "coverage": 1.0,
+                "kind": "derived",
+                "reason": null,
+                "sources": [
+                  "temperature_2m"
+                ],
+                "unit": "C",
+                "value": -1.5
+              },
+              "temperature_min_c": {
+                "coverage": 1.0,
+                "kind": "derived",
+                "reason": null,
+                "sources": [
+                  "temperature_2m"
+                ],
+                "unit": "C",
+                "value": -4.7
+              },
+              "wind_gust_max_ms": {
+                "coverage": 1.0,
+                "kind": "derived",
+                "reason": null,
+                "sources": [
+                  "wind_gusts_10m"
+                ],
+                "unit": "m/s",
+                "value": 3.0
+              },
+              "wind_speed_mean_ms": {
+                "coverage": 1.0,
+                "kind": "derived",
+                "reason": null,
+                "sources": [
+                  "wind_speed_10m"
+                ],
+                "unit": "m/s",
+                "value": 1.53
+              }
+            },
+            "expected_hours": 4,
+            "favorable_windows": [],
+            "hour_counts": {
+              "difficult": 0,
+              "favorable": 0,
+              "mixed": 4,
+              "unknown": 0
+            },
+            "hourly_results": [
+              {
+                "rating": "mixed",
+                "rules": [
+                  {
+                    "ceiling": null,
+                    "condition": "< 0 C",
+                    "deduction": 18,
+                    "rule": "commute-cold"
+                  },
+                  {
+                    "ceiling": 79,
+                    "condition": "-5 to < 0 C",
+                    "deduction": 0,
+                    "rule": "severe-cold"
+                  }
+                ],
+                "score": 79,
+                "severity_ceiling": 79,
+                "time": "2026-12-01T14:00:00+00:00"
+              },
+              {
+                "rating": "mixed",
+                "rules": [
+                  {
+                    "ceiling": null,
+                    "condition": "< 0 C",
+                    "deduction": 18,
+                    "rule": "commute-cold"
+                  },
+                  {
+                    "ceiling": 79,
+                    "condition": "-5 to < 0 C",
+                    "deduction": 0,
+                    "rule": "severe-cold"
+                  }
+                ],
+                "score": 79,
+                "severity_ceiling": 79,
+                "time": "2026-12-01T15:00:00+00:00"
+              },
+              {
+                "rating": "mixed",
+                "rules": [
+                  {
+                    "ceiling": null,
+                    "condition": "< 0 C",
+                    "deduction": 18,
+                    "rule": "commute-cold"
+                  },
+                  {
+                    "ceiling": 79,
+                    "condition": "-5 to < 0 C",
+                    "deduction": 0,
+                    "rule": "severe-cold"
+                  }
+                ],
+                "score": 79,
+                "severity_ceiling": 79,
+                "time": "2026-12-01T16:00:00+00:00"
+              },
+              {
+                "rating": "mixed",
+                "rules": [
+                  {
+                    "ceiling": null,
+                    "condition": "< 0 C",
+                    "deduction": 18,
+                    "rule": "commute-cold"
+                  },
+                  {
+                    "ceiling": 79,
+                    "condition": "-5 to < 0 C",
+                    "deduction": 0,
+                    "rule": "severe-cold"
+                  }
+                ],
+                "score": 79,
+                "severity_ceiling": 79,
+                "time": "2026-12-01T17:00:00+00:00"
+              }
+            ],
+            "id": "outdoor_commute",
+            "label": "Outdoor commute conditions",
+            "limiting_factors": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 18,
+                "explanation": "A commute window was below freezing.",
+                "fact": "temperature_min_c",
+                "hours": 4,
+                "maximum_value": -1.5,
+                "minimum_value": -4.7,
+                "rule": "commute-cold",
+                "severity": "moderate",
+                "unit": "C",
+                "value": -1.5
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "explanation": "This condition limits the affected hour to 79/100.",
+                "fact": "temperature_min_c",
+                "hours": 4,
+                "maximum_value": -1.5,
+                "minimum_value": -4.7,
+                "rule": "severe-cold",
+                "severity": "moderate",
+                "unit": "C",
+                "value": -1.5
+              }
+            ],
+            "local_window": "15:00-19:00",
+            "missing_or_sparse_facts": [],
+            "rating": "mixed",
+            "rating_limits": [],
+            "scope": "activity-hours",
+            "score": 79,
+            "score_before_window_limits": 79,
+            "severity_ceiling": 100,
+            "status": "available",
+            "summary": "0/4 favorable hours; 4 mixed, 0 difficult and 0 unknown hours in 15:00-19:00 local time.",
+            "valid_hours": 4,
+            "window": "evening"
+          }
+        ],
+        "label": "Outdoor commute conditions",
+        "limiting_factors": [
+          {
+            "ceiling": null,
+            "condition": "< 0 C",
+            "deduction": 18,
+            "explanation": "A commute window was below freezing.",
+            "fact": "temperature_min_c",
+            "hours": 4,
+            "maximum_value": -4.1,
+            "minimum_value": -8.1,
+            "rule": "commute-cold",
+            "severity": "moderate",
+            "unit": "C",
+            "value": -7.1
+          },
+          {
+            "ceiling": 54,
+            "condition": "-15 to < -5 C",
+            "deduction": 0,
+            "explanation": "This condition limits the affected hour to 54/100.",
+            "fact": "temperature_min_c",
+            "hours": 3,
+            "maximum_value": -7.0,
+            "minimum_value": -8.1,
+            "rule": "severe-cold",
+            "severity": "major",
+            "unit": "C",
+            "value": -7.1
+          },
+          {
+            "ceiling": 79,
+            "condition": "-5 to < 0 C",
+            "deduction": 0,
+            "explanation": "This condition limits the affected hour to 79/100.",
+            "fact": "temperature_min_c",
+            "hours": 1,
+            "maximum_value": -4.1,
+            "minimum_value": -4.1,
+            "rule": "severe-cold",
+            "severity": "moderate",
+            "unit": "C",
+            "value": -4.1
+          }
+        ],
+        "local_window": "06:00-10:00",
+        "missing_or_sparse_facts": [],
+        "rating": "difficult",
+        "rating_limits": [
+          {
+            "ceiling": 54,
+            "explanation": "Severe conditions affected at least 25% of the evaluated hours.",
+            "hours": 3,
+            "rule": "persistent-severity"
+          }
+        ],
+        "scope": "activity-hours",
+        "score": 54,
+        "score_before_window_limits": 60,
+        "severity_ceiling": 54,
+        "status": "available",
+        "summary": "Morning and evening are evaluated separately; the overall result uses the less favorable journey.",
+        "valid_hours": 4,
+        "window": "commute"
+      },
+      {
+        "coverage": 1.0,
+        "daily_context": {
+          "precipitation_total_mm": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "precipitation"
+            ],
+            "unit": "mm",
+            "value": 0.0
+          },
+          "temperature_max_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -0.2
+          },
+          "temperature_min_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -8.1
+          },
+          "wet_hours": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "precipitation"
+            ],
+            "unit": "hours",
+            "value": 0.0
+          },
+          "wind_gust_max_ms": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "wind_gusts_10m"
+            ],
+            "unit": "m/s",
+            "value": 3.4
+          }
+        },
+        "evidence": {
+          "evapotranspiration_total_mm": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "et0_fao_evapotranspiration"
+            ],
+            "unit": "mm",
+            "value": 0.47
+          },
+          "precipitation_total_mm": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "precipitation"
+            ],
+            "unit": "mm",
+            "value": 0.0
+          },
+          "sunshine_hours": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "sunshine_duration"
+            ],
+            "unit": "hours",
+            "value": 8.388
+          },
+          "temperature_max_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -0.2
+          },
+          "temperature_min_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -7.0
+          },
+          "wind_gust_max_ms": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "wind_gusts_10m"
+            ],
+            "unit": "m/s",
+            "value": 3.4
+          },
+          "wind_speed_mean_ms": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "wind_speed_10m"
+            ],
+            "unit": "m/s",
+            "value": 1.103
+          }
+        },
+        "expected_hours": 10,
+        "favorable_windows": [],
+        "hour_counts": {
+          "difficult": 1,
+          "favorable": 0,
+          "mixed": 9,
+          "unknown": 0
+        },
+        "hourly_results": [
+          {
+            "rating": "difficult",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "gardening-frost"
+              },
+              {
+                "ceiling": 54,
+                "condition": "-15 to < -5 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 54,
+            "severity_ceiling": 54,
+            "time": "2026-12-01T07:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "gardening-frost"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T08:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "gardening-frost"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T09:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "gardening-frost"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T10:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "gardening-frost"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T11:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "gardening-frost"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T12:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "gardening-frost"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T13:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "gardening-frost"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T14:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "gardening-frost"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T15:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 0 C",
+                "deduction": 25,
+                "rule": "gardening-frost"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 75,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T16:00:00+00:00"
+          }
+        ],
+        "id": "gardening",
+        "label": "Hands-on gardening conditions",
+        "limiting_factors": [
+          {
+            "ceiling": null,
+            "condition": "< 0 C",
+            "deduction": 25,
+            "explanation": "Freezing temperature constrained garden work and plant handling.",
+            "fact": "temperature_min_c",
+            "hours": 10,
+            "maximum_value": -0.2,
+            "minimum_value": -7.0,
+            "rule": "gardening-frost",
+            "severity": "major",
+            "unit": "C",
+            "value": -7.0
+          },
+          {
+            "ceiling": 54,
+            "condition": "-15 to < -5 C",
+            "deduction": 0,
+            "explanation": "This condition limits the affected hour to 54/100.",
+            "fact": "temperature_min_c",
+            "hours": 1,
+            "maximum_value": -7.0,
+            "minimum_value": -7.0,
+            "rule": "severe-cold",
+            "severity": "major",
+            "unit": "C",
+            "value": -7.0
+          },
+          {
+            "ceiling": 79,
+            "condition": "-5 to < 0 C",
+            "deduction": 0,
+            "explanation": "This condition limits the affected hour to 79/100.",
+            "fact": "temperature_min_c",
+            "hours": 9,
+            "maximum_value": -0.2,
+            "minimum_value": -4.1,
+            "rule": "severe-cold",
+            "severity": "moderate",
+            "unit": "C",
+            "value": -4.1
+          }
+        ],
+        "local_window": "08:00-18:00",
+        "missing_or_sparse_facts": [],
+        "rating": "mixed",
+        "rating_limits": [],
+        "scope": "activity-hours",
+        "score": 72,
+        "score_before_window_limits": 72,
+        "severity_ceiling": 100,
+        "status": "available",
+        "summary": "0/10 favorable hours; 9 mixed, 1 difficult and 0 unknown hours in 08:00-18:00 local time.",
+        "valid_hours": 10,
+        "window": "daytime"
+      },
+      {
+        "evidence": {
+          "cloud_cover_mean_pct": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "cloud_cover"
+            ],
+            "unit": "%",
+            "value": 18.0
+          },
+          "pv_yield_kwh_per_kwp": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "daily_physical_energy.pv_yield_kwh_per_kwp",
+              "shortwave_radiation",
+              "direct_radiation",
+              "diffuse_radiation",
+              "temperature_2m",
+              "wind_speed_10m"
+            ],
+            "unit": "kWh/kWp",
+            "value": 3.24
+          },
+          "seasonal_radiation_pct": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "shortwave_radiation",
+              "solar_reference"
+            ],
+            "unit": "% of seasonal normal",
+            "value": 147.968
+          },
+          "shortwave_total_wh_m2": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "shortwave_radiation"
+            ],
+            "unit": "Wh/m2",
+            "value": 1626.0
+          }
+        },
+        "id": "solar_energy",
+        "label": "Solar conditions relative to season",
+        "limiting_factors": [],
+        "missing_or_sparse_facts": [],
+        "pv_estimate": {
+          "coverage": 1.0,
+          "kind": "derived",
+          "label": "Estimated reference-system PV yield",
+          "reason": null,
+          "requires_climate_baseline": false,
+          "sources": [
+            "daily_physical_energy.pv_yield_kwh_per_kwp",
+            "shortwave_radiation",
+            "direct_radiation",
+            "diffuse_radiation",
+            "temperature_2m",
+            "wind_speed_10m"
+          ],
+          "status": "available",
+          "unit": "kWh/kWp",
+          "value": 3.24
+        },
+        "rating": "favorable",
+        "scope": "all-day",
+        "score": 100,
+        "severity_ceiling": 100,
+        "status": "available",
+        "summary": "Daily radiation was 148.0% of the same-calendar seasonal normal; this is not an energy yield."
+      },
+      {
+        "coverage": 1.0,
+        "daily_context": {
+          "precipitation_total_mm": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "precipitation"
+            ],
+            "unit": "mm",
+            "value": 0.0
+          },
+          "temperature_max_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -0.2
+          },
+          "temperature_min_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -8.1
+          },
+          "wet_hours": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "precipitation"
+            ],
+            "unit": "hours",
+            "value": 0.0
+          },
+          "wind_gust_max_ms": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "wind_gusts_10m"
+            ],
+            "unit": "m/s",
+            "value": 3.4
+          }
+        },
+        "evidence": {
+          "hot_humid_hours": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m",
+              "relative_humidity_2m"
+            ],
+            "unit": "hours",
+            "value": 0.0
+          },
+          "humid_heat_temperature_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m",
+              "relative_humidity_2m"
+            ],
+            "unit": "C",
+            "value": 0.0
+          },
+          "relative_humidity_mean_pct": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "relative_humidity_2m"
+            ],
+            "unit": "%",
+            "value": 62.667
+          },
+          "sunshine_hours": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "sunshine_duration"
+            ],
+            "unit": "hours",
+            "value": 8.388
+          },
+          "temperature_max_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -0.2
+          },
+          "temperature_min_c": {
+            "coverage": 1.0,
+            "kind": "derived",
+            "reason": null,
+            "sources": [
+              "temperature_2m"
+            ],
+            "unit": "C",
+            "value": -7.0
+          }
+        },
+        "expected_hours": 12,
+        "favorable_windows": [],
+        "hour_counts": {
+          "difficult": 2,
+          "favorable": 0,
+          "mixed": 10,
+          "unknown": 0
+        },
+        "hourly_results": [
+          {
+            "rating": "difficult",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 5 C",
+                "deduction": 15,
+                "rule": "comfort-cold"
+              },
+              {
+                "ceiling": 54,
+                "condition": "-15 to < -5 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 54,
+            "severity_ceiling": 54,
+            "time": "2026-12-01T07:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 5 C",
+                "deduction": 15,
+                "rule": "comfort-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T08:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 5 C",
+                "deduction": 15,
+                "rule": "comfort-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T09:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 5 C",
+                "deduction": 15,
+                "rule": "comfort-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T10:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 5 C",
+                "deduction": 15,
+                "rule": "comfort-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T11:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 5 C",
+                "deduction": 15,
+                "rule": "comfort-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T12:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 5 C",
+                "deduction": 15,
+                "rule": "comfort-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T13:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 5 C",
+                "deduction": 15,
+                "rule": "comfort-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T14:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 5 C",
+                "deduction": 15,
+                "rule": "comfort-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T15:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 5 C",
+                "deduction": 15,
+                "rule": "comfort-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T16:00:00+00:00"
+          },
+          {
+            "rating": "mixed",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 5 C",
+                "deduction": 15,
+                "rule": "comfort-cold"
+              },
+              {
+                "ceiling": 79,
+                "condition": "-5 to < 0 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 79,
+            "severity_ceiling": 79,
+            "time": "2026-12-01T17:00:00+00:00"
+          },
+          {
+            "rating": "difficult",
+            "rules": [
+              {
+                "ceiling": null,
+                "condition": "< 5 C",
+                "deduction": 15,
+                "rule": "comfort-cold"
+              },
+              {
+                "ceiling": 54,
+                "condition": "-15 to < -5 C",
+                "deduction": 0,
+                "rule": "severe-cold"
+              }
+            ],
+            "score": 54,
+            "severity_ceiling": 54,
+            "time": "2026-12-01T18:00:00+00:00"
+          }
+        ],
+        "id": "outdoor_comfort",
+        "label": "Outdoor temperature comfort",
+        "limiting_factors": [
+          {
+            "ceiling": null,
+            "condition": "< 5 C",
+            "deduction": 15,
+            "explanation": "Low temperature reduced this hour's comfort.",
+            "fact": "temperature_min_c",
+            "hours": 12,
+            "maximum_value": -0.2,
+            "minimum_value": -7.0,
+            "rule": "comfort-cold",
+            "severity": "moderate",
+            "unit": "C",
+            "value": -7.0
+          },
+          {
+            "ceiling": 54,
+            "condition": "-15 to < -5 C",
+            "deduction": 0,
+            "explanation": "This condition limits the affected hour to 54/100.",
+            "fact": "temperature_min_c",
+            "hours": 2,
+            "maximum_value": -5.7,
+            "minimum_value": -7.0,
+            "rule": "severe-cold",
+            "severity": "major",
+            "unit": "C",
+            "value": -7.0
+          },
+          {
+            "ceiling": 79,
+            "condition": "-5 to < 0 C",
+            "deduction": 0,
+            "explanation": "This condition limits the affected hour to 79/100.",
+            "fact": "temperature_min_c",
+            "hours": 10,
+            "maximum_value": -0.2,
+            "minimum_value": -4.7,
+            "rule": "severe-cold",
+            "severity": "moderate",
+            "unit": "C",
+            "value": -4.1
+          }
+        ],
+        "local_window": "08:00-20:00",
+        "missing_or_sparse_facts": [],
+        "rating": "mixed",
+        "rating_limits": [],
+        "scope": "activity-hours",
+        "score": 74,
+        "score_before_window_limits": 74,
+        "severity_ceiling": 100,
+        "status": "available",
+        "summary": "0/12 favorable hours; 10 mixed, 2 difficult and 0 unknown hours in 08:00-20:00 local time.",
+        "valid_hours": 12,
+        "window": "daytime"
+      }
+    ],
+    "methodology": {
+      "base_score": 100,
+      "calculation": "For each usable activity hour start at 100, subtract one matching band per rule, floor at zero and apply the smallest severity ceiling. Divide the sum by expected hours and round down. Unknown hours add no credit. At least 25% severe hours caps the window at 54; any hour capped at 29 caps the window at 79. Commute uses the worse of two journeys. Solar uses the separately stated season-relative radiation ratio.",
+      "calibration_status": "provisional transparent heuristics; scenario-tested, not physiological validation",
+      "coverage_policy": "Require at least 90% jointly valid expected slots per activity window; solar and PV daily totals require 100%. Withhold only affected results; never substitute missing or fallback evidence.",
+      "lenses": [
+        {
+          "id": "cycling",
+          "label": "Cycling conditions",
+          "rules": [
+            {
+              "bands": [
+                {
+                  "ceiling": null,
+                  "condition": ">= 18 m/s",
+                  "deduction": 40,
+                  "explanation": "Strong hourly gusts substantially reduced cycling convenience.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": null,
+                  "condition": "12-18 m/s",
+                  "deduction": 24,
+                  "explanation": "Hourly gusts made cycling more demanding.",
+                  "severity": "moderate"
+                },
+                {
+                  "ceiling": null,
+                  "condition": "8-12 m/s",
+                  "deduction": 10,
+                  "explanation": "Noticeable gusts reduced this hour's convenience.",
+                  "severity": "minor"
+                }
+              ],
+              "fact": "wind_gust_max_ms",
+              "id": "cycling-gusts"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": null,
+                  "condition": ">= 35 C",
+                  "deduction": 30,
+                  "explanation": "Very high temperature reduced outdoor exertion comfort.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": null,
+                  "condition": "30-35 C",
+                  "deduction": 15,
+                  "explanation": "High temperature reduced outdoor exertion comfort.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_max_c",
+              "id": "cycling-heat"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": null,
+                  "condition": "< 0 C",
+                  "deduction": 25,
+                  "explanation": "Freezing temperature reduced cycling comfort.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": null,
+                  "condition": "0-5 C",
+                  "deduction": 12,
+                  "explanation": "Low temperature reduced cycling comfort.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_min_c",
+              "id": "cycling-cold"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 5 mm/hour",
+                  "deduction": 65,
+                  "explanation": "Heavy hourly rain strongly constrained activity.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "2 to < 5 mm/hour",
+                  "deduction": 45,
+                  "explanation": "Hourly rain constrained activity.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "0.5 to < 2 mm/hour",
+                  "deduction": 30,
+                  "explanation": "Rain reduced this hour's convenience.",
+                  "severity": "moderate"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "0.1 to < 0.5 mm/hour",
+                  "deduction": 20,
+                  "explanation": "Light rain reduced this hour's convenience.",
+                  "severity": "minor"
+                }
+              ],
+              "fact": "precipitation_total_mm",
+              "id": "cycling-rain"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 15 m/s",
+                  "deduction": 40,
+                  "explanation": "Very strong sustained wind constrained this hour.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "10 to < 15 m/s",
+                  "deduction": 25,
+                  "explanation": "Strong sustained wind constrained this hour.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "6 to < 10 m/s",
+                  "deduction": 10,
+                  "explanation": "Persistent wind reduced this hour's convenience.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "wind_speed_mean_ms",
+              "id": "cycling-sustained-wind"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": "< -15 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 29/100.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "-15 to < -5 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 54/100.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "-5 to < 0 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 79/100.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_min_c",
+              "id": "severe-cold"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 35 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 29/100.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "30 to < 35 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 79/100.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_max_c",
+              "id": "severe-heat"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 18 m/s",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 29/100.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "12 to < 18 m/s",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 54/100.",
+                  "severity": "major"
+                }
+              ],
+              "fact": "wind_gust_max_ms",
+              "id": "gust-limit"
+            }
+          ],
+          "scope": "activity-hours",
+          "windows": [
+            "08:00-20:00"
+          ]
+        },
+        {
+          "id": "walking",
+          "label": "Walking conditions",
+          "rules": [
+            {
+              "bands": [
+                {
+                  "ceiling": null,
+                  "condition": ">= 20 m/s",
+                  "deduction": 30,
+                  "explanation": "Very strong gusts reduced walking comfort.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": null,
+                  "condition": "14-20 m/s",
+                  "deduction": 15,
+                  "explanation": "Strong gusts reduced walking comfort.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "wind_gust_max_ms",
+              "id": "walking-gusts"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": null,
+                  "condition": ">= 35 C",
+                  "deduction": 30,
+                  "explanation": "Very high temperature reduced walking comfort.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": null,
+                  "condition": "31-35 C",
+                  "deduction": 15,
+                  "explanation": "High temperature reduced walking comfort.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_max_c",
+              "id": "walking-heat"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": null,
+                  "condition": "< -5 C",
+                  "deduction": 25,
+                  "explanation": "Very low temperature reduced walking comfort.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": null,
+                  "condition": "-5 to 2 C",
+                  "deduction": 10,
+                  "explanation": "Low temperature reduced walking comfort.",
+                  "severity": "minor"
+                }
+              ],
+              "fact": "temperature_min_c",
+              "id": "walking-cold"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 5 mm/hour",
+                  "deduction": 65,
+                  "explanation": "Heavy hourly rain strongly constrained activity.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "2 to < 5 mm/hour",
+                  "deduction": 45,
+                  "explanation": "Hourly rain constrained activity.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "0.5 to < 2 mm/hour",
+                  "deduction": 30,
+                  "explanation": "Rain reduced this hour's convenience.",
+                  "severity": "moderate"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "0.1 to < 0.5 mm/hour",
+                  "deduction": 20,
+                  "explanation": "Light rain reduced this hour's convenience.",
+                  "severity": "minor"
+                }
+              ],
+              "fact": "precipitation_total_mm",
+              "id": "walking-rain"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 20 m/s",
+                  "deduction": 40,
+                  "explanation": "Very strong sustained wind constrained this hour.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "15 to < 20 m/s",
+                  "deduction": 25,
+                  "explanation": "Strong sustained wind constrained this hour.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "10 to < 15 m/s",
+                  "deduction": 10,
+                  "explanation": "Persistent wind reduced this hour's convenience.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "wind_speed_mean_ms",
+              "id": "walking-sustained-wind"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": "< -15 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 29/100.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "-15 to < -5 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 54/100.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "-5 to < 0 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 79/100.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_min_c",
+              "id": "severe-cold"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 35 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 29/100.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "30 to < 35 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 79/100.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_max_c",
+              "id": "severe-heat"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 24 m/s",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 29/100.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "14 to < 24 m/s",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 54/100.",
+                  "severity": "major"
+                }
+              ],
+              "fact": "wind_gust_max_ms",
+              "id": "gust-limit"
+            }
+          ],
+          "scope": "activity-hours",
+          "windows": [
+            "08:00-20:00"
+          ]
+        },
+        {
+          "id": "outdoor_commute",
+          "label": "Outdoor commute conditions",
+          "rules": [
+            {
+              "bands": [
+                {
+                  "ceiling": null,
+                  "condition": ">= 16 m/s",
+                  "deduction": 30,
+                  "explanation": "Strong gusts affected the morning or afternoon commute window.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": null,
+                  "condition": "10-16 m/s",
+                  "deduction": 14,
+                  "explanation": "Noticeable gusts affected a commute window.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "wind_gust_max_ms",
+              "id": "commute-gusts"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": null,
+                  "condition": ">= 32 C",
+                  "deduction": 20,
+                  "explanation": "A commute window was very warm.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_max_c",
+              "id": "commute-heat"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": null,
+                  "condition": "< 0 C",
+                  "deduction": 18,
+                  "explanation": "A commute window was below freezing.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_min_c",
+              "id": "commute-cold"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 5 mm/hour",
+                  "deduction": 65,
+                  "explanation": "Heavy hourly rain strongly constrained activity.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "2 to < 5 mm/hour",
+                  "deduction": 45,
+                  "explanation": "Hourly rain constrained activity.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "0.5 to < 2 mm/hour",
+                  "deduction": 30,
+                  "explanation": "Rain reduced this hour's convenience.",
+                  "severity": "moderate"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "0.1 to < 0.5 mm/hour",
+                  "deduction": 20,
+                  "explanation": "Light rain reduced this hour's convenience.",
+                  "severity": "minor"
+                }
+              ],
+              "fact": "precipitation_total_mm",
+              "id": "outdoor_commute-rain"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 17 m/s",
+                  "deduction": 40,
+                  "explanation": "Very strong sustained wind constrained this hour.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "12 to < 17 m/s",
+                  "deduction": 25,
+                  "explanation": "Strong sustained wind constrained this hour.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "8 to < 12 m/s",
+                  "deduction": 10,
+                  "explanation": "Persistent wind reduced this hour's convenience.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "wind_speed_mean_ms",
+              "id": "outdoor_commute-sustained-wind"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": "< -15 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 29/100.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "-15 to < -5 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 54/100.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "-5 to < 0 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 79/100.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_min_c",
+              "id": "severe-cold"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 35 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 29/100.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "30 to < 35 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 79/100.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_max_c",
+              "id": "severe-heat"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 20 m/s",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 29/100.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "14 to < 20 m/s",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 54/100.",
+                  "severity": "major"
+                }
+              ],
+              "fact": "wind_gust_max_ms",
+              "id": "gust-limit"
+            }
+          ],
+          "scope": "activity-hours",
+          "windows": [
+            "06:00-10:00",
+            "15:00-19:00"
+          ]
+        },
+        {
+          "id": "gardening",
+          "label": "Hands-on gardening conditions",
+          "rules": [
+            {
+              "bands": [
+                {
+                  "ceiling": null,
+                  "condition": ">= 16 m/s",
+                  "deduction": 30,
+                  "explanation": "Strong gusts made hands-on garden work difficult.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": null,
+                  "condition": "10-16 m/s",
+                  "deduction": 15,
+                  "explanation": "Gusty conditions reduced gardening convenience.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "wind_gust_max_ms",
+              "id": "gardening-gusts"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": null,
+                  "condition": ">= 33 C",
+                  "deduction": 25,
+                  "explanation": "Very warm conditions reduced gardening comfort.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": null,
+                  "condition": "29-33 C",
+                  "deduction": 12,
+                  "explanation": "Warm conditions reduced gardening comfort.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_max_c",
+              "id": "gardening-heat"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": null,
+                  "condition": "< 0 C",
+                  "deduction": 25,
+                  "explanation": "Freezing temperature constrained garden work and plant handling.",
+                  "severity": "major"
+                }
+              ],
+              "fact": "temperature_min_c",
+              "id": "gardening-frost"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 5 mm/hour",
+                  "deduction": 65,
+                  "explanation": "Heavy hourly rain strongly constrained activity.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "2 to < 5 mm/hour",
+                  "deduction": 45,
+                  "explanation": "Hourly rain constrained activity.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "0.5 to < 2 mm/hour",
+                  "deduction": 30,
+                  "explanation": "Rain reduced this hour's convenience.",
+                  "severity": "moderate"
+                },
+                {
+                  "ceiling": null,
+                  "condition": "0.1 to < 0.5 mm/hour",
+                  "deduction": 10,
+                  "explanation": "Light rain affected this hour; gardening tolerates light rain without assuming workable soil.",
+                  "severity": "minor"
+                }
+              ],
+              "fact": "precipitation_total_mm",
+              "id": "gardening-rain"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 17 m/s",
+                  "deduction": 40,
+                  "explanation": "Very strong sustained wind constrained this hour.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "12 to < 17 m/s",
+                  "deduction": 25,
+                  "explanation": "Strong sustained wind constrained this hour.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "8 to < 12 m/s",
+                  "deduction": 10,
+                  "explanation": "Persistent wind reduced this hour's convenience.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "wind_speed_mean_ms",
+              "id": "gardening-sustained-wind"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": "< -15 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 29/100.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "-15 to < -5 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 54/100.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "-5 to < 0 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 79/100.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_min_c",
+              "id": "severe-cold"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 35 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 29/100.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "30 to < 35 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 79/100.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_max_c",
+              "id": "severe-heat"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 20 m/s",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 29/100.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "14 to < 20 m/s",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 54/100.",
+                  "severity": "major"
+                }
+              ],
+              "fact": "wind_gust_max_ms",
+              "id": "gust-limit"
+            }
+          ],
+          "scope": "activity-hours",
+          "windows": [
+            "08:00-18:00"
+          ]
+        },
+        {
+          "id": "solar_energy",
+          "label": "Solar conditions relative to season",
+          "rules": [],
+          "scope": "all-day",
+          "windows": [
+            "Full local day"
+          ]
+        },
+        {
+          "id": "outdoor_comfort",
+          "label": "Outdoor temperature comfort",
+          "rules": [
+            {
+              "bands": [
+                {
+                  "ceiling": null,
+                  "condition": ">= 35 C",
+                  "deduction": 45,
+                  "explanation": "Very high temperature reduced this hour's comfort.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": null,
+                  "condition": "30-35 C",
+                  "deduction": 25,
+                  "explanation": "High temperature reduced this hour's comfort.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_max_c",
+              "id": "comfort-heat"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": null,
+                  "condition": "< 5 C",
+                  "deduction": 15,
+                  "explanation": "Low temperature reduced this hour's comfort.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_min_c",
+              "id": "comfort-cold"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": null,
+                  "condition": ">= 28 C and >= 60% RH",
+                  "deduction": 12,
+                  "explanation": "Warm and humid conditions reduced this hour's comfort.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "hot_humid_hours",
+              "id": "comfort-humid-heat"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": "< -15 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 29/100.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 54,
+                  "condition": "-15 to < -5 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 54/100.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "-5 to < 0 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 79/100.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_min_c",
+              "id": "severe-cold"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 29,
+                  "condition": ">= 35 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 29/100.",
+                  "severity": "extreme"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "30 to < 35 C",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 79/100.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "temperature_max_c",
+              "id": "severe-heat"
+            },
+            {
+              "bands": [
+                {
+                  "ceiling": 54,
+                  "condition": ">= 32 C and >= 60% RH",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 54/100.",
+                  "severity": "major"
+                },
+                {
+                  "ceiling": 79,
+                  "condition": "28 to < 32 C and >= 60% RH",
+                  "deduction": 0,
+                  "explanation": "This condition limits the affected hour to 79/100.",
+                  "severity": "moderate"
+                }
+              ],
+              "fact": "humid_heat_temperature_c",
+              "id": "humid-heat-limit"
+            }
+          ],
+          "scope": "activity-hours",
+          "windows": [
+            "08:00-20:00"
+          ]
+        }
+      ],
+      "minimum_required_fact_coverage": 0.9,
+      "rating_bands": [
+        {
+          "condition": "80-100",
+          "rating": "favorable"
+        },
+        {
+          "condition": "55-79",
+          "rating": "mixed"
+        },
+        {
+          "condition": "0-54",
+          "rating": "difficult"
+        }
+      ],
+      "score_floor": 0,
+      "solar_calculation": "100 * complete daily radiation / valid same-calendar mean radiation. Save the uncapped ratio; the displayed score is its floor clipped to 0-100. No cloud penalty. PV yield is separate and requires complete model inputs, not a climate baseline.",
+      "version": "atlas.activity-lenses/2.0"
+    },
+    "methodology_version": "atlas.activity-lenses/2.0",
+    "pv_model": {
+      "azimuth_degrees": 180,
+      "model": "pvlib plane-of-array irradiance; Faiman cell temperature; 0.96 conversion factor",
+      "status": "derived",
+      "temperature_coefficient": -0.004,
+      "tilt_degrees": 35
+    },
+    "schema": "atlas.activity-lenses/1",
+    "scope": "completed-historical-day",
+    "solar_reference": {
+      "date": "2026-12-01",
+      "expected_years": 30,
+      "mean_wh_m2": 1098.8888889768,
+      "minimum_years": 24,
+      "product": "ERA5 daily same-calendar radiation",
+      "provider": "Open-Meteo",
+      "samples": [
+        {
+          "date": "1991-12-01",
+          "radiation_wh_m2": 1566.6666667920001,
+          "status": "valid"
+        },
+        {
+          "date": "1992-12-01",
+          "radiation_wh_m2": 1613.888889018,
+          "status": "valid"
+        },
+        {
+          "date": "1993-12-01",
+          "radiation_wh_m2": 1150.000000092,
+          "status": "valid"
+        },
+        {
+          "date": "1994-12-01",
+          "radiation_wh_m2": 1263.8888889900002,
+          "status": "valid"
+        },
+        {
+          "date": "1995-12-01",
+          "radiation_wh_m2": 672.222222276,
+          "status": "valid"
+        },
+        {
+          "date": "1996-12-01",
+          "radiation_wh_m2": 352.777777806,
+          "status": "valid"
+        },
+        {
+          "date": "1997-12-01",
+          "radiation_wh_m2": 875.00000007,
+          "status": "valid"
+        },
+        {
+          "date": "1998-12-01",
+          "radiation_wh_m2": 1305.5555556600002,
+          "status": "valid"
+        },
+        {
+          "date": "1999-12-01",
+          "radiation_wh_m2": 788.888888952,
+          "status": "valid"
+        },
+        {
+          "date": "2000-12-01",
+          "radiation_wh_m2": 1250.0000001,
+          "status": "valid"
+        },
+        {
+          "date": "2001-12-01",
+          "radiation_wh_m2": 1683.333333468,
+          "status": "valid"
+        },
+        {
+          "date": "2002-12-01",
+          "radiation_wh_m2": 438.88888892400007,
+          "status": "valid"
+        },
+        {
+          "date": "2003-12-01",
+          "radiation_wh_m2": 1266.666666768,
+          "status": "valid"
+        },
+        {
+          "date": "2004-12-01",
+          "radiation_wh_m2": 1222.2222223200001,
+          "status": "valid"
+        },
+        {
+          "date": "2005-12-01",
+          "radiation_wh_m2": 786.1111111740001,
+          "status": "valid"
+        },
+        {
+          "date": "2006-12-01",
+          "radiation_wh_m2": 688.8888889440001,
+          "status": "valid"
+        },
+        {
+          "date": "2007-12-01",
+          "radiation_wh_m2": 991.666666746,
+          "status": "valid"
+        },
+        {
+          "date": "2008-12-01",
+          "radiation_wh_m2": 1541.6666667900001,
+          "status": "valid"
+        },
+        {
+          "date": "2009-12-01",
+          "radiation_wh_m2": 1513.8888890100002,
+          "status": "valid"
+        },
+        {
+          "date": "2010-12-01",
+          "radiation_wh_m2": 366.66666669600005,
+          "status": "valid"
+        },
+        {
+          "date": "2011-12-01",
+          "radiation_wh_m2": 822.222222288,
+          "status": "valid"
+        },
+        {
+          "date": "2012-12-01",
+          "radiation_wh_m2": 1022.2222223040002,
+          "status": "valid"
+        },
+        {
+          "date": "2013-12-01",
+          "radiation_wh_m2": 1677.7777779120001,
+          "status": "valid"
+        },
+        {
+          "date": "2014-12-01",
+          "radiation_wh_m2": 677.7777778320001,
+          "status": "valid"
+        },
+        {
+          "date": "2015-12-01",
+          "radiation_wh_m2": 1063.888888974,
+          "status": "valid"
+        },
+        {
+          "date": "2016-12-01",
+          "radiation_wh_m2": 1022.2222223040002,
+          "status": "valid"
+        },
+        {
+          "date": "2017-12-01",
+          "radiation_wh_m2": 955.555555632,
+          "status": "valid"
+        },
+        {
+          "date": "2018-12-01",
+          "radiation_wh_m2": 1077.777777864,
+          "status": "valid"
+        },
+        {
+          "date": "2019-12-01",
+          "radiation_wh_m2": 1700.0000001360002,
+          "status": "valid"
+        },
+        {
+          "date": "2020-12-01",
+          "radiation_wh_m2": 1608.3333334620002,
+          "status": "valid"
+        }
+      ],
+      "status": "derived",
+      "valid_years": 30
+    },
+    "source": {
+      "kind": "gridded historical weather estimate",
+      "product": "Historical Weather API, best match (model/reanalysis)",
+      "provider": "Open-Meteo",
+      "resolution": "hourly"
+    },
+    "timezone": "Europe/Budapest"
+  }
+}
