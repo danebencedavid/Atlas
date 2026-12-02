@@ -1,6 +1,6 @@
 {
   "blocked": [],
-  "cutoff_exclusive": "2026-11-01",
+  "cutoff_exclusive": "2026-12-01",
   "eligible": [
     {
       "bytes": 398409,
@@ -379,6 +379,186 @@
       "id": "2026-10-28_2026-10-30",
       "path": "data/land_surface_hourly.csv",
       "sha256": "59e46ed935d2eef4049a6c6c3ecba7e935c0cc53c79034e19bd22d76b97b9d55"
+    },
+    {
+      "bytes": 394184,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/land_surface_hourly.csv.gz",
+      "id": "2026-10-30_2026-11-01",
+      "path": "data/land_surface_hourly.csv",
+      "sha256": "08ec2809a67da23c30bf608a973f9ae038bfda5a80a73bb0ae2ca314d137899d"
+    },
+    {
+      "bytes": 394065,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/land_surface_hourly.csv.gz",
+      "id": "2026-10-31_2026-11-02",
+      "path": "data/land_surface_hourly.csv",
+      "sha256": "a3209a93f5805097e70e61935af7c6ee38f61e6cd14e777ac3bc3d4d99596f77"
+    },
+    {
+      "bytes": 393614,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/land_surface_hourly.csv.gz",
+      "id": "2026-11-03_2026-11-05",
+      "path": "data/land_surface_hourly.csv",
+      "sha256": "614714fff87eff864deae0e6cf509804f1ce686bfc020172643784fec87db668"
+    },
+    {
+      "bytes": 393170,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/land_surface_hourly.csv.gz",
+      "id": "2026-11-06_2026-11-08",
+      "path": "data/land_surface_hourly.csv",
+      "sha256": "f72ec94d92d98b732bb5fd87b1d52dc11d9b748079a9728d1cde67c5cf3347c3"
+    },
+    {
+      "bytes": 392656,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/land_surface_hourly.csv.gz",
+      "id": "2026-11-09_2026-11-11",
+      "path": "data/land_surface_hourly.csv",
+      "sha256": "3e8de9f35bf24bb4df3cbe20b302c3944f77ecdaacb17fc7ef0bd12ec0d1b426"
+    },
+    {
+      "bytes": 392232,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/land_surface_hourly.csv.gz",
+      "id": "2026-11-12_2026-11-14",
+      "path": "data/land_surface_hourly.csv",
+      "sha256": "88060387f8d525880683d021f516d7a0cef0a236294f58425e07c70a33d3f6ea"
+    },
+    {
+      "bytes": 391704,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/land_surface_hourly.csv.gz",
+      "id": "2026-11-15_2026-11-17",
+      "path": "data/land_surface_hourly.csv",
+      "sha256": "519648671807a16297aa80e6a9ce24b1b37a0e3a3070b6d553335a2e11c8a5be"
+    },
+    {
+      "bytes": 141478,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/summary.json.gz",
+      "id": "2026-11-15_2026-11-17",
+      "path": "data/summary.json",
+      "sha256": "1f67d0e4045bff3d65fe4a839839dc10f996aa0b8b8892d88529c35b526717de"
+    },
+    {
+      "bytes": 391290,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/land_surface_hourly.csv.gz",
+      "id": "2026-11-18_2026-11-20",
+      "path": "data/land_surface_hourly.csv",
+      "sha256": "2cd8c90796b99dbc48ec6d7b035a1abf844400bd66275cc469e50922c935c556"
+    },
+    {
+      "bytes": 164906,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/lightning_events.csv.gz",
+      "id": "2026-11-18_2026-11-20",
+      "path": "data/lightning_events.csv",
+      "sha256": "8c73f1da8d71bbf1ed8346bcd8897baa5e25347d9ec258c0ee625aa076431d9a"
+    },
+    {
+      "bytes": 391068,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/land_surface_hourly.csv.gz",
+      "id": "2026-11-20_2026-11-22",
+      "path": "data/land_surface_hourly.csv",
+      "sha256": "22bc1f27bbda9b60ce4ece4ed08cb940da8f6f0c3a9727491d03424c4cdaa0da"
+    },
+    {
+      "bytes": 133444,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/summary.json.gz",
+      "id": "2026-11-20_2026-11-22",
+      "path": "data/summary.json",
+      "sha256": "f401765f51fc9316a1a9637e4c7e6a15e50ea8a686860cd85b582eecf1e6e0f7"
+    },
+    {
+      "bytes": 390952,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/land_surface_hourly.csv.gz",
+      "id": "2026-11-21_2026-11-23",
+      "path": "data/land_surface_hourly.csv",
+      "sha256": "3b0e292e200f38e9e7bcd550e0c3a850d0051dff075320e134970dc17b2f35ab"
+    },
+    {
+      "bytes": 140072,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/summary.json.gz",
+      "id": "2026-11-21_2026-11-23",
+      "path": "data/summary.json",
+      "sha256": "73639819b732b04bb4da2dcf6873f338cf8f47b2160a64f49eea737b72fc7349"
+    },
+    {
+      "bytes": 390622,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/land_surface_hourly.csv.gz",
+      "id": "2026-11-24_2026-11-26",
+      "path": "data/land_surface_hourly.csv",
+      "sha256": "8891af0dcbb94b5a13428fbf58584ee104239c5fe5db37443b1a179bc600b03e"
+    },
+    {
+      "bytes": 140247,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/summary.json.gz",
+      "id": "2026-11-24_2026-11-26",
+      "path": "data/summary.json",
+      "sha256": "c87b713846a9520e51028795372fb1e67c0c87cfc819258222c11519cd554063"
+    },
+    {
+      "bytes": 390144,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/land_surface_hourly.csv.gz",
+      "id": "2026-11-27_2026-11-29",
+      "path": "data/land_surface_hourly.csv",
+      "sha256": "f0a67a9bd94e1e0a3bc4b9ee9de259cf9cc71e0f5e1840770388fe7c56396bed"
+    },
+    {
+      "bytes": 143091,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/summary.json.gz",
+      "id": "2026-11-27_2026-11-29",
+      "path": "data/summary.json",
+      "sha256": "5aa2cd4219d15a79c3d57dfed82394ad7e0bdc5350efe288116ab64dfddfca39"
+    },
+    {
+      "bytes": 389983,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/land_surface_hourly.csv.gz",
+      "id": "2026-11-28_2026-11-30",
+      "path": "data/land_surface_hourly.csv",
+      "sha256": "7c21ccf4b801ff75b37c1e877d84f3548576e99c1836de848fb4dbf98f6aaab8"
+    },
+    {
+      "bytes": 142606,
+      "cold_verification": "cold/2026-11.json",
+      "collection": "periods",
+      "core_copy": "bundle/data/summary.json.gz",
+      "id": "2026-11-28_2026-11-30",
+      "path": "data/summary.json",
+      "sha256": "600832461e4aee69d7f873f8017ade19bed96170bc840bd7cfc92e0037913cee"
     }
   ],
   "execution": {
@@ -397,7 +577,7 @@
   "schema": "atlas.archive-retention-plan/1",
   "totals": {
     "blocked_editions_or_resources": 0,
-    "eligible_bytes": 17486584,
-    "eligible_resources": 42
+    "eligible_bytes": 23588112,
+    "eligible_resources": 62
   }
 }
