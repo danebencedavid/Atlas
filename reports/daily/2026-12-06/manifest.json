@@ -1,0 +1,207 @@
+{
+  "budget": {
+    "core_bytes": 196061,
+    "figure_bytes": 10364,
+    "limit_bytes": 262144,
+    "media_bytes": 1377689,
+    "status": "within"
+  },
+  "datasets": [
+    {
+      "bytes": 108394,
+      "media_type": "application/json",
+      "path": "data/activity_lenses.json",
+      "retention": "core",
+      "sha256": "452b2fce2202686a9e4f7452dbf19533a97c7b99fe14b17caa0a677feeb28bf3"
+    },
+    {
+      "bytes": 2296,
+      "media_type": "text/csv",
+      "path": "data/daily_climate_full_record.csv",
+      "retention": "core",
+      "sha256": "349da751b46657dc910ce842887448a54239241dd98a3f5feee27766b9cd8697"
+    },
+    {
+      "bytes": 1934,
+      "media_type": "text/csv",
+      "path": "data/daily_climate_standard.csv",
+      "retention": "core",
+      "sha256": "6d2cdb4064dc58403fc183210ff064a0be4752820ace3b3fb0313b82ba7a1055"
+    },
+    {
+      "bytes": 4079,
+      "media_type": "text/csv",
+      "path": "data/daily_hourly.csv",
+      "retention": "core",
+      "sha256": "42eb8b0aa35fc6ba3e331aef547bbd3568265789f800cf2268b21d667e784548"
+    },
+    {
+      "bytes": 3142,
+      "media_type": "text/csv",
+      "path": "data/daily_physical_energy.csv",
+      "retention": "core",
+      "sha256": "bc0625a4a0f51e2d6aaea6d4f4b2ce89ed50077cd0ac892859a560ef903ba45c"
+    },
+    {
+      "bytes": 9934,
+      "media_type": "text/csv",
+      "path": "data/daily_station_observations.csv",
+      "retention": "core",
+      "sha256": "9cc191a530b0ca39e9d738c8c0de63572e8d62eb4a5f949f074f36d98c2ca66e"
+    },
+    {
+      "bytes": 7771,
+      "media_type": "application/json",
+      "path": "data/daily_summary.json",
+      "retention": "core",
+      "sha256": "061bfa6f58b63acb96f43afd81df91290d5d882816b64d4ec0c5c34b114ffa75"
+    },
+    {
+      "bytes": 25430,
+      "media_type": "text/csv",
+      "path": "data/seven_day_context_hourly.csv",
+      "retention": "core",
+      "sha256": "12607e4e08d9ee8ad6e94e36637497e0bd04299a25e0bf4574998e070eddb97c"
+    }
+  ],
+  "evidence": {
+    "dataset_count": 8,
+    "status": "self-contained"
+  },
+  "figures": [
+    {
+      "bytes": 2410,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "daily_climate_reference",
+      "path": "bundle/figures/daily_climate_reference.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "4ad9fe69c967b4f0e0dfadf8e374c5ba9bc9cf2750ee8022bea5f29a958994c8",
+      "source_bytes": 12625,
+      "source_path": "assets/daily_climate_reference.html",
+      "source_sha256": "708fb6ad4cdc2e746bee400d7130597ea713d8f97faa0b1de9214dd8769412ff",
+      "spec_bytes": 9922,
+      "spec_sha256": "e4cf19ed1aace6c0c7ffdb5782557bc78247c101ded1cc4c62e23def79798383"
+    },
+    {
+      "bytes": 2907,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "daily_meteogram",
+      "path": "bundle/figures/daily_meteogram.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "ac2eaef755494aa6459af1aeaa4e2f2387aab34faceee17dea27709819209d23",
+      "source_bytes": 20918,
+      "source_path": "assets/daily_meteogram.html",
+      "source_sha256": "f3be1b8739b9c046583d75ba51a61719edf161feae85a90bc0815e768689c14e",
+      "spec_bytes": 18215,
+      "spec_sha256": "4ab99fb211752164dd68a2864e82259826542ac04c92fc958622fc11e8c44943"
+    },
+    {
+      "bytes": 2801,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "daily_physical_energy",
+      "path": "bundle/figures/daily_physical_energy.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "6df862fcdc1a0670254883778bc71c87abdd6e247bdc6ce8617a736c3b97dfd6",
+      "source_bytes": 17792,
+      "source_path": "assets/daily_physical_energy.html",
+      "source_sha256": "374c6fdd6ed3e13fd0ad6bf9d5e1be6829890705f99f51fa288330917857d679",
+      "spec_bytes": 15089,
+      "spec_sha256": "130df2a977fa752a839e2f3b481454ffd822c060696967e64fda1dd311884363"
+    },
+    {
+      "bytes": 2246,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "seven_day_context",
+      "path": "bundle/figures/seven_day_context.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "3c31c350b3b40e6e541799cc390c57e3c856a5eb7c2ba15316d52700618b40b6",
+      "source_bytes": 13285,
+      "source_path": "assets/seven_day_context.html",
+      "source_sha256": "fa80647d55768d3038fa678aa590aefa33b8677a1f6e050e1802528540985f7c",
+      "spec_bytes": 10582,
+      "spec_sha256": "e05dbb5a75bac3de26bcf4d6e36a18fbd5e78e3acca1d53dd18baca4b8f1a6ee"
+    }
+  ],
+  "generator": "atlas.archive-bundle/4",
+  "id": "2026-12-06",
+  "immutability": {
+    "frozen": true,
+    "source_file_count": 19,
+    "source_tree_sha256": "a904da59773156cd4dd646805a1f32af7b792f25aecab24ba612ae16fbddc056"
+  },
+  "integrity": {
+    "content_sha256": "6d1f3ad3edc1550463226023fbd507dcdeb74d9f10af0a10c569ab05bf85944a"
+  },
+  "kind": "daily",
+  "legacy": {
+    "cold_candidates": [],
+    "rendered_asset_bytes": 64620,
+    "rendered_asset_count": 4,
+    "shared_figure_source_bytes": 64620,
+    "source_tree_bytes": 2081485
+  },
+  "location": {
+    "latitude": 47.5316,
+    "longitude": 21.6273,
+    "name": "Debrecen"
+  },
+  "media": [
+    {
+      "bytes": 1377689,
+      "media_type": "image/png",
+      "path": "assets/share-flow-portrait.png",
+      "retention": "legacy-hot",
+      "sha256": "a0b51c6bb92b496a261e40202d21f578ae5ffdcbf30edc8229deaabf7b3363ea"
+    }
+  ],
+  "narrative": {
+    "bytes": 16081,
+    "path": "narrative.json",
+    "sha256": "31d42ae3d6f1af2a20128fe1f932c3d048aabb04ffea0e474ddd4bb5dd3ad0ca"
+  },
+  "renderer": "atlas-archive/v1",
+  "routes": [
+    {
+      "path": "context.html",
+      "title": "Climate Context | Atlas"
+    },
+    {
+      "path": "energy.html",
+      "title": "Daily Energy | Atlas"
+    },
+    {
+      "path": "events.html",
+      "title": "Daily Events | Atlas"
+    },
+    {
+      "path": "index.html",
+      "title": "Daily Overview | Atlas"
+    },
+    {
+      "path": "methods.html",
+      "title": "About | Atlas"
+    },
+    {
+      "path": "weather.html",
+      "title": "Daily Weather | Atlas"
+    }
+  ],
+  "schema": "atlas.edition/2",
+  "window": {
+    "end": "2026-12-06",
+    "start": "2026-12-06",
+    "timezone": "Europe/Budapest"
+  }
+}
