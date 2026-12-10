@@ -1,10 +1,10 @@
 {
   "withheld": [
     {
-      "attempted_at": "2026-12-09T00:09:07+00:00",
-      "period_start": "2026-12-06",
-      "period_end": "2026-12-08",
-      "reason": "Station coverage 294/432 (68%) is below the 95% threshold. 1 local day(s) are below the 95% station threshold: 2026-12-08: 6/144 (4%).",
+      "attempted_at": "2026-12-10T01:32:32+00:00",
+      "period_start": "2026-12-07",
+      "period_end": "2026-12-09",
+      "reason": "Station coverage 293/432 (68%) is below the 95% threshold. 1 local day(s) are below the 95% station threshold: 2026-12-09: 5/144 (3%).",
       "shortfall_hours": 23.17
     }
   ],
@@ -98,6 +98,19 @@
       "report_url": "https://danebencedavid.github.io/Atlas/archive/daily/2026-12-07/",
       "data_url": "https://danebencedavid.github.io/Atlas/archive/daily/2026-12-07/data/daily_station_observations.csv",
       "workflow_url": "https://github.com/danebencedavid/Atlas/actions/runs/48176131505",
+      "shortfall_hours": 23.17
+    },
+    {
+      "attempted_at": "2026-12-09T00:09:07+00:00",
+      "period_start": "2026-12-06",
+      "period_end": "2026-12-08",
+      "reason": "Station coverage 294/432 (68%) is below the 95% threshold. 1 local day(s) are below the 95% station threshold: 2026-12-08: 6/144 (4%).",
+      "recovered_at": "2026-12-10T01:33:19+00:00",
+      "station_observed": 144,
+      "station_expected": 144,
+      "report_url": "https://danebencedavid.github.io/Atlas/archive/daily/2026-12-08/",
+      "data_url": "https://danebencedavid.github.io/Atlas/archive/daily/2026-12-08/data/daily_station_observations.csv",
+      "workflow_url": "https://github.com/danebencedavid/Atlas/actions/runs/48448993993",
       "shortfall_hours": 23.17
     }
   ]
