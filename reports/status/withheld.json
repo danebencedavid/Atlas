@@ -1,5 +1,13 @@
 {
-  "withheld": [],
+  "withheld": [
+    {
+      "attempted_at": "2026-12-11T04:26:37+00:00",
+      "period_start": "2026-12-08",
+      "period_end": "2026-12-10",
+      "reason": "Station coverage 293/432 (68%) is below the 95% threshold. 1 local day(s) are below the 95% station threshold: 2026-12-10: 6/144 (4%).",
+      "shortfall_hours": 23.17
+    }
+  ],
   "recovered": [
     {
       "attempted_at": "2026-08-28T08:37:17+00:00",
