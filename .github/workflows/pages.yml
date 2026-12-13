@@ -22,6 +22,11 @@ on:
     # schedule events are substantially more common.
     - cron: "17 11 * * *"
   workflow_dispatch:
+    inputs:
+      recovery:
+        description: Check freshness and follow the automatic archive cadence
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -34,15 +39,33 @@ concurrency:
 
 jobs:
   cadence:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     outputs:
       archive_analysis: ${{ steps.check.outputs.archive_analysis }}
+      build: ${{ steps.plan.outputs.build }}
     steps:
+      - name: Check out publication checks
+        uses: actions/checkout@v7
+        with:
+          sparse-checkout: src/atlas/publication.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+
+      - name: Recheck the live edition after entering the Pages queue
+        id: plan
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" && "${{ inputs.recovery }}" != "true" ]]; then
+            echo "build=true" >> "$GITHUB_OUTPUT"
+          else
+            python3 src/atlas/publication.py plan
+          fi
+
       - name: Check heavy-analysis archive cadence
         id: check
         shell: bash
         run: |
-          if [[ "${{ github.event_name }}" != "schedule" ]]; then
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" && "${{ inputs.recovery }}" != "true" ]]; then
             echo "archive_analysis=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
@@ -77,7 +100,7 @@ jobs:
     # Pushes validate source only. Refetching on the same UTC day can produce a
     # different capture for an already-frozen edition; only authoritative
     # scheduled/manual runs are allowed to publish weather data.
-    if: github.event_name != 'push'
+    if: github.event_name != 'push' && needs.cadence.outputs.build == 'true'
     needs: cadence
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -130,10 +153,11 @@ jobs:
         shell: bash
         run: |
           if [[ "${{ needs.cadence.outputs.archive_analysis }}" == "true" ]]; then
-            atlas --refresh
+            atlas --refresh --require-latest
           else
-            atlas --refresh --skip-analysis-archive
+            atlas --refresh --require-latest --skip-analysis-archive
           fi
+          python3 src/atlas/publication.py verify-site
 
       - name: Report a withheld build
         # A refusal to publish is correct but invisible: the deployment keeps
@@ -228,6 +252,13 @@ jobs:
     needs: build
     timeout-minutes: 90
     steps:
+      - name: Check out publication checks
+        uses: actions/checkout@v7
+        with:
+          sparse-checkout: src/atlas/publication.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/github-script@v9
@@ -352,3 +383,6 @@ jobs:
               )
               await sleep(60000)
             }
+
+      - name: Verify the public daily report, analysis, archive and homepage
+        run: python3 src/atlas/publication.py verify-live

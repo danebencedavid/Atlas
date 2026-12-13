@@ -161,6 +161,14 @@ tests/            Offline unit and report-generation tests
 site/             Generated static publication
 ```
 
-GitHub Actions verifies source changes and runs the scheduled publication
-pipeline. A successful publication build refreshes the live GitHub Pages site
-and preserves the appropriate report editions in the archive.
+GitHub Actions targets yesterday in Europe/Budapest. The daily build is scheduled
+for 11:17 UTC. A watchdog runs every two hours and checks the public report,
+72-hour analysis, daily archive and homepage from 10:00 UTC until local midnight.
+It dispatches a recovery build if an edition is missing or stale. Changing the
+watchdog workflow on main also triggers a check. Actual start times depend on GitHub.
+
+Production uses `atlas --refresh --require-latest`. When the required observations
+are incomplete, the previous edition stays online until a subsequent check succeeds.
+Actions verifies the generated pages before upload and checks the live pages
+after deployment. Local builds without `--require-latest` can still fall back to
+an older complete period.

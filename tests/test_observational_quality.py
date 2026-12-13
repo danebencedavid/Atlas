@@ -245,6 +245,12 @@ def test_pipeline_lags_to_the_latest_complete_station_day(tmp_path, monkeypatch)
     monkeypatch.setattr(cli, "fetch_station_observations", station_for)
     monkeypatch.setattr(cli, "fetch_climate_archive", stop_after_selection)
 
+    with pytest.raises(RuntimeError, match="Station coverage"):
+        cli.run_pipeline(today=date(2026, 10, 6), refresh=True, require_latest=True)
+    assert station_ends == [date(2026, 10, 5)]
+    assert cli.read_withheld(config)[0].period_end == "2026-10-05"
+    station_ends.clear()
+
     with pytest.raises(SelectedPeriod) as selected:
         cli.run_pipeline(today=date(2026, 10, 6), refresh=True)
 

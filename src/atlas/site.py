@@ -3261,6 +3261,22 @@ def _page_document(
         else ""
     )
     notice_line += _recovery_notice_html(recovery_notices)
+    if publication_period and family in {"home", "public", "analysis"} and not edition_notice:
+        # A withheld build leaves yesterday's HTML in place. Assess its date at
+        # read time, only on the live site, never on a saved or archived copy.
+        end = datetime.fromisoformat(publication_period.split(" to ")[-1]).date()
+        due = end + timedelta(days=1)
+        notice_line += f"""
+      <div class="edition-notice" id="edition-pending" role="note" hidden>
+        Reports cover observations through {end}. The next edition will appear automatically after validation.
+      </div>
+      <script>
+        if (location.protocol === 'https:' && !location.pathname.includes('/archive/')) {{
+          const localDay = new Intl.DateTimeFormat('sv-SE', {{timeZone: 'Europe/Budapest'}}).format(new Date());
+          if (localDay > '{due}') document.getElementById('edition-pending').hidden = false;
+        }}
+      </script>
+"""
     report_family = {
         "home": "Project",
         "public": "Daily report",
@@ -6025,6 +6041,7 @@ def build_site(
             "home",
             edition_notice,
             None,
+            publication_period=daily_date,
             recovery_notices=recovery_notices,
         ),
         encoding="utf-8",

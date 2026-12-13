@@ -1,10 +1,14 @@
 name: Recover Missing Daily Archive
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/archive-watchdog.yml
   schedule:
-    # The primary run is due at 11:17 UTC. Allow two hours for provider refresh,
-    # archive validation and ordinary Actions scheduling delay before intervening.
-    - cron: "17 13 * * *"
+    # Spread checks across the full day. Delayed cron events may land in
+    # a different publication window, so the script checks actual wall time.
+    - cron: "41 */2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -18,39 +22,39 @@ concurrency:
 jobs:
   recover-if-needed:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
-      - name: Check today's authoritative archive run
+      - name: Check out publication checks
+        uses: actions/checkout@v7
+        with:
+          sparse-checkout: src/atlas/publication.py
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+
+      - name: Check yesterday's edition on GitHub Pages
+        id: plan
+        run: python3 src/atlas/publication.py plan
+
+      - name: Recover missing or stale publications
+        if: steps.plan.outputs.build == 'true'
         uses: actions/github-script@v9
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           script: |
             const workflowId = 'pages.yml'
-            const now = new Date()
-            const windowStart = new Date(now)
-            windowStart.setUTCHours(10, 30, 0, 0)
-
             const response = await github.rest.actions.listWorkflowRuns({
               owner: context.repo.owner,
               repo: context.repo.repo,
               workflow_id: workflowId,
+              branch: context.payload.repository.default_branch,
               per_page: 50,
             })
             const authoritative = response.data.workflow_runs
               .filter(run => ['schedule', 'workflow_dispatch'].includes(run.event))
-              .filter(run => new Date(run.created_at) >= windowStart)
-              .sort((left, right) => new Date(right.created_at) - new Date(left.created_at))
 
-            const activeOrSuccessful = authoritative.find(run =>
-              ['queued', 'in_progress', 'waiting', 'pending'].includes(run.status) ||
-              (run.status === 'completed' && run.conclusion === 'success')
-            )
-            if (activeOrSuccessful) {
-              core.summary.addHeading('Daily archive is covered')
-              core.summary.addRaw(
-                `Run #${activeOrSuccessful.run_number} is ` +
-                `${activeOrSuccessful.status}/${activeOrSuccessful.conclusion || 'active'}.`,
-              )
-              await core.summary.write()
+            const active = authoritative.find(run => run.status !== 'completed')
+            if (active) {
+              core.info(`Publication run #${active.run_number} is ${active.status}.`)
               return
             }
 
@@ -59,11 +63,8 @@ jobs:
               repo: context.repo.repo,
               workflow_id: workflowId,
               ref: context.payload.repository.default_branch,
+              inputs: { recovery: 'true' },
             })
             core.summary.addHeading('Recovery build dispatched')
-            core.summary.addRaw(
-              authoritative.length
-                ? 'Today\'s authoritative run failed; a manual recovery was dispatched.'
-                : 'No authoritative run appeared today; a manual recovery was dispatched.',
-            )
+            core.summary.addRaw('The live site is missing yesterday’s complete edition.')
             await core.summary.write()

@@ -91,6 +91,7 @@ def run_pipeline(
     today: date | None = None,
     refresh: bool = False,
     archive_analysis: bool = True,
+    require_latest: bool = False,
 ) -> Path:
     config = load_config(config_path)
     # Read this before fetching or rendering anything. A corrupt status record is
@@ -108,7 +109,8 @@ def run_pipeline(
         )
         current: pd.DataFrame | None = None
         quality: DataQualityReport | None = None
-        for lag in range(config.operations.max_period_lag_days + 1):
+        max_lag = 0 if require_latest else config.operations.max_period_lag_days
+        for lag in range(max_lag + 1):
             candidate_start = start - timedelta(days=lag)
             candidate_end = end - timedelta(days=lag)
             try:
@@ -192,7 +194,7 @@ def run_pipeline(
             break
         if current is None or quality is None:
             raise RuntimeError(
-                f"No complete weather archive found within {config.operations.max_period_lag_days} days. "
+                f"No complete weather archive found within {max_lag} days. "
                 f"Checks: {' | '.join(quality_notes)}"
             )
     else:
@@ -864,11 +866,18 @@ def main() -> None:
     parser.add_argument("--today", help="Override today's date for last-complete-period calculation, YYYY-MM-DD.")
     parser.add_argument("--refresh", action="store_true", help="Refetch API data instead of using cached raw responses.")
     parser.add_argument(
+        "--require-latest",
+        action="store_true",
+        help="Require yesterday's local edition and reject fallback to older periods.",
+    )
+    parser.add_argument(
         "--skip-analysis-archive",
         action="store_true",
         help="Build the live 72-hour analysis without committing a heavy analysis archive.",
     )
     args = parser.parse_args()
+    if args.require_latest and (args.period_start or args.today or args.demo):
+        parser.error("--require-latest cannot be combined with a date override or demo")
 
     if args.demo:
         from atlas.demo import run_demo_pipeline
@@ -886,6 +895,7 @@ def main() -> None:
         today=parse_date(args.today),
         refresh=args.refresh,
         archive_analysis=not args.skip_analysis_archive,
+        require_latest=args.require_latest,
     )
     print(f"Built Atlas site: {output}")
 
