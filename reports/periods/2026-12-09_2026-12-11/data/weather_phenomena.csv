@@ -1,0 +1,14 @@
+start_time,end_time,kind,evidence,confidence,source
+2026-12-08 23:00:00+00:00,2026-12-09 10:00:00+00:00,Frost,Minimum temperature -6.7 C.,0.92,HungaroMet station 64711
+2026-12-08 23:00:00+00:00,2026-12-09 09:00:00+00:00,Low visibility,Minimum visibility 2446 m in saturated or near-saturated air.,0.87,HungaroMet station 64711
+2026-12-09 04:00:00+00:00,2026-12-09 07:00:00+00:00,Nocturnal low-level inversion,925 hPa temperature exceeded 1000 hPa temperature by as much as 1.8 C during local night.,0.66,Open-Meteo historical-model pressure levels
+2026-12-09 14:00:00+00:00,2026-12-09 19:00:00+00:00,Frost,Minimum temperature -0.8 C.,0.92,HungaroMet station 64711
+2026-12-09 15:00:00+00:00,2026-12-10 21:00:00+00:00,Low visibility,Minimum visibility 1114 m in saturated or near-saturated air.,0.87,HungaroMet station 64711
+2026-12-09 18:00:00+00:00,2026-12-10 07:00:00+00:00,Snow,Model snowfall total 4.7 cm with mean 2 m temperature 0.2 C.,0.62,Open-Meteo gridded surface analysis
+2026-12-10 00:00:00+00:00,2026-12-10 05:00:00+00:00,Frost,Minimum temperature 0.0 C.,0.92,HungaroMet station 64711
+2026-12-10 21:00:00+00:00,2026-12-10 22:00:00+00:00,Fog,Minimum visibility 822 m with maximum relative humidity 96%.,0.92,HungaroMet station 64711
+2026-12-10 22:00:00+00:00,2026-12-11 02:00:00+00:00,Low visibility,Minimum visibility 1636 m in saturated or near-saturated air.,0.87,HungaroMet station 64711
+2026-12-11 01:00:00+00:00,2026-12-11 02:00:00+00:00,Probable frontal trough or wind-shift line,"Probable frontal trough or wind-shift line: pressure changed -2.6 hPa, temperature +0.5 C, wind shifted 4 degrees, and 3-hour precipitation was 0.0 mm.",0.71,Objective compound surface-change detector
+2026-12-11 07:00:00+00:00,2026-12-11 09:00:00+00:00,Low visibility,Minimum visibility 4294 m in saturated or near-saturated air.,0.87,HungaroMet station 64711
+2026-12-11 16:00:00+00:00,2026-12-11 17:00:00+00:00,Probable cold-front passage,"Probable cold-front passage: pressure changed +2.5 hPa, temperature -2.1 C, wind shifted 91 degrees, and 3-hour precipitation was 0.0 mm.",0.79,Objective compound surface-change detector
+2026-12-11 22:00:00+00:00,2026-12-11 23:00:00+00:00,Frost,Minimum temperature -0.1 C.,0.92,HungaroMet station 64711
