@@ -11,10 +11,11 @@ from __future__ import annotations
 
 import io
 import zipfile
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import pandas as pd
+import pytest
 
 from atlas.config import AtlasConfig, HungaroMetConfig, OutputConfig
 from atlas.hungaromet import fetch_station_observations
@@ -100,3 +101,36 @@ def test_refresh_still_bypasses_the_cache(tmp_path, monkeypatch):
     fetch_station_observations(config, date(2026, 8, 1), date(2026, 8, 2))
     fetch_station_observations(config, date(2026, 8, 1), date(2026, 8, 2), refresh=True)
     assert len(downloads) == 2
+
+
+@pytest.mark.parametrize("problem", [None, "gap", "duplicate", "other station", "unavailable"])
+def test_now_feed_only_appends_a_complete_matching_tail(tmp_path, monkeypatch, problem):
+    day = datetime.now(timezone.utc).date() - timedelta(days=1)
+    start = pd.Timestamp(day, tz="Europe/Budapest").tz_convert("UTC")
+    stop = pd.Timestamp(day + timedelta(days=1), tz="Europe/Budapest").tz_convert("UTC")
+    times = list(pd.date_range(start, stop, freq="10min", inclusive="left"))
+
+    def request(url):
+        supplemental = "/now/" in url
+        stamps = times[-4:] + [stop] if supplemental else times[:-3]
+        station = 64711
+        if supplemental:
+            if problem == "gap":
+                stamps.pop(2)
+            if problem == "duplicate":
+                stamps[2] = stamps[1]
+            if problem == "other station":
+                station = 64712
+            if problem == "unavailable":
+                raise RuntimeError("offline")
+        rows = [f"{station};{t:%Y%m%d%H%M};{20 if supplemental else 10}" for t in stamps]
+        data = io.BytesIO()
+        with zipfile.ZipFile(data, "w") as archive:
+            archive.writestr("station.csv", "\n".join(["StationNumber;Time;t", *rows]))
+        return data.getvalue()
+
+    monkeypatch.setattr("atlas.hungaromet._request_bytes", request)
+    result = fetch_station_observations(_config(tmp_path), day, day)
+    assert result.frame.time.tolist() == (times if problem is None else times[:-3])
+    assert result.frame.temperature_c.tolist() == [10] * (len(times) - 3) + ([20] * 3 if problem is None else [])
+    assert any("now feed" in note for note in result.notes)

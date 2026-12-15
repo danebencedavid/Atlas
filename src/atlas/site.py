@@ -3,6 +3,7 @@ from __future__ import annotations
 import hashlib
 import html
 import json
+import math
 import os
 import re
 import shutil
@@ -2658,6 +2659,71 @@ def _analysis_url(config: AtlasConfig) -> str:
     return f"{_site_origin(config)}/analysis/index.html"
 
 
+WEATHER_TOOLS_CSS = (Path(__file__).with_name("assets") / "weather-tools.css").read_text(encoding="utf-8")
+
+# One directory supplies both the cross-page links and the local Explore routes.
+WEATHER_TOOLS = (
+    ("calendar", "Weather Calendar", "Browse daily weather measurements by month.",
+     "M3 5h18v16H3z M7 3v4M17 3v4M3 10h18M7 14h2M12 14h2M7 17h2"),
+    ("frost", "Frost Calendar", "Find days with lows below 0°C.",
+     "M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 4l3 3 3-3M9 20l3-3 3 3"
+     "M4 10l4-.3L7 6M17 18l-1-3.7 4-.3M4 14l4 .3L7 18M17 6l-1 3.7 4 .3"),
+    ("history", "On This Day", "Compare a date across earlier years.",
+     "M3 4v6h6M3.5 10a9 9 0 1 1 1 7M12 7v5l4 2"),
+    ("season", "Season Tracker", "Compare the season so far with the climate normal.",
+     "M3 18h18M1 21h22M6 15a6 6 0 0 1 12 0M12 3v3M3.5 6.5l2 2M20.5 6.5l-2 2M1 14h2M21 14h2"),
+    ("yearbook", "Weather Yearbook", "Browse annual records and download the PDF.",
+     "M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"),
+    ("streaks", "Weather Streaks", "Compare current streaks with past records.",
+     "M3 18v-4M9 18V9M15 18V5M21 18V2"),
+)
+
+
+def _report_topbar(page_name: str, report_family: str, prefix: str, *, explore: bool = False) -> str:
+    root = html.escape(prefix)
+    target = "" if explore else f"{root}explore.html"
+    links = "".join(
+        f'<a href="{target}#{view}" data-explore-view="{view}">'
+        f'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="{icon}"/></svg>'
+        f'<span><strong>{label}</strong><small>{description}</small></span></a>'
+        for view, label, description, icon in WEATHER_TOOLS
+    )
+    return f"""
+      <header class="report-topbar">
+        <button class="menu-button" id="menu-button" type="button" aria-label="Open navigation" aria-controls="site-navigation" aria-expanded="false">&#9776;</button>
+        <div class="breadcrumbs"><span class="optional">Atlas</span><span class="optional">/</span><span>{html.escape(report_family)}</span><span>/</span><strong>{html.escape(page_name)}</strong></div>
+        <button type="button" class="weather-icon" id="weather-launch" aria-label="Open weather tools"
+                title="Weather tools" aria-haspopup="dialog" aria-controls="weather-tools">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>
+        </button>
+      </header>
+      <dialog id="weather-tools" aria-labelledby="weather-title">
+        <div class="weather-bar">
+          <a class="brand" href="{root}index.html">Atlas</a>
+          <button type="button" class="weather-icon" aria-label="Close weather tools" autofocus>
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg>
+          </button>
+        </div>
+        <div class="weather-directory">
+          <div class="eyebrow">Atlas / Debrecen, Hungary</div>
+          <h2 id="weather-title">Weather tools</h2>
+          <nav aria-label="Weather tools">{links}</nav>
+        </div>
+      </dialog>
+      <script data-weather-tools>
+        (() => {{
+          const dialog = document.getElementById('weather-tools');
+          document.getElementById('weather-launch').addEventListener('click', () => {{
+            dialog.showModal();
+            dialog.scrollTop = 0;
+          }});
+          dialog.addEventListener('click', event => {{
+            if (event.target.closest('button, a')) dialog.close();
+          }});
+        }})();
+      </script>"""
+
+
 def _navigation(active: str, family: str, share_id: str | None = None) -> str:
     nested = family == "analysis"
     archive = family == "archive"
@@ -2694,6 +2760,7 @@ def _navigation(active: str, family: str, share_id: str | None = None) -> str:
         "summary": "Archive",
         "records": "Archive",
         "home": "Atlas project",
+        "explore": "Weather tools",
     }[family]
     page_navigation = (
         f'<span class="nav-label">{family_label}</span>'
@@ -3250,7 +3317,7 @@ def _page_document(
 ) -> str:
     # Generated tables use column headers throughout. Adding scope centrally keeps
     # screen-reader associations intact as new scientific panels are introduced.
-    content = re.sub(r"<th(?![^>]*\bscope=)([^>]*)>", r'<th scope="col"\1>', content)
+    content = re.sub(r"<th\b(?![^>]*\bscope=)([^>]*)>", r'<th scope="col"\1>', content)
     outline = ""
     if family == "analysis":
         content, outline = _analysis_outline(content)
@@ -3284,6 +3351,7 @@ def _page_document(
         "archive": "Archive",
         "summary": "History",
         "records": "History",
+        "explore": "Weather tools",
     }[family]
     # A card always depicts one report period, so the control belongs only on the daily
     # report and the 72-hour analysis. The landing, summary, record and archive pages
@@ -3343,6 +3411,7 @@ def _page_document(
   <meta name="description" content="{html.escape(description)}">
   <link rel="dns-prefetch" href="//cdn.plot.ly">
 {_social_meta(config, active, family, title, description)}  <style>{SHARED_CSS}{DATA_FIRST_CSS}</style>
+  <style data-weather-tools>{WEATHER_TOOLS_CSS}</style>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -3350,10 +3419,7 @@ def _page_document(
     <header class="site-header" id="site-navigation">{_navigation(active, family, share_id)}</header>
     <div class="sidebar-scrim" id="sidebar-scrim" aria-hidden="true"></div>
     <div class="workspace">
-      <header class="report-topbar">
-        <button class="menu-button" id="menu-button" type="button" aria-label="Open navigation" aria-controls="site-navigation" aria-expanded="false">&#9776;</button>
-        <div class="breadcrumbs"><span class="optional">Atlas</span><span class="optional">/</span><span>{html.escape(report_family)}</span><span>/</span><strong>{html.escape(page_name)}</strong></div>
-      </header>
+      {_report_topbar(page_name, report_family, "../" if family in ("analysis", "archive") else "", explore=family == "explore")}
 {notice_line}      <main id="main-content" tabindex="-1"><div class="{shell_class}">{publication}{page_content}</div></main>
       <footer><div class="footer-wrap">Last updated {updated}. Debrecen weather with Hungary-wide electricity context.
         <span class="attribution">{SOURCE_ATTRIBUTION_HTML}</span>
@@ -4192,7 +4258,7 @@ def _enhance_archived_document(document: str) -> str:
         document,
         count=1,
     )
-    document = re.sub(r"<th(?![^>]*\bscope=)([^>]*)>", r'<th scope="col"\1>', document)
+    document = re.sub(r"<th\b(?![^>]*\bscope=)([^>]*)>", r'<th scope="col"\1>', document)
 
     def iframe_hints(match: re.Match[str]) -> str:
         tag = match.group(0)
@@ -4274,7 +4340,24 @@ def _restyle_archived_document(
         archive_href,
         root_prefix,
     )
+    family_label = {
+        "public": "Saved daily report",
+        "analysis": "Saved 72-hour analysis",
+        "weekly": "Saved weekly report",
+    }[family]
+    live_root = archive_href.removesuffix("index.html") + "../"
+    topbar = _report_topbar(page_name, family_label, live_root)
+    # Refresh the directory in the published copy, including pre-directory editions.
+    document = re.sub(r"<style data-weather-tools>.*?</style>", "", document, count=1, flags=re.DOTALL)
+    document = document.replace("</head>", f"<style data-weather-tools>{WEATHER_TOOLS_CSS}</style></head>", 1)
     if 'class="app-shell"' in document:
+        document = re.sub(
+            r'<header class="report-topbar">.*?</header>(?:\s*<dialog id="weather-tools".*?</script>)?',
+            lambda _: topbar,
+            document,
+            count=1,
+            flags=re.DOTALL,
+        )
         document = re.sub(
             r'<header class="site-header"[^>]*>.*?</header>',
             f'<header class="site-header" id="site-navigation">{navigation}</header>',
@@ -4292,20 +4375,12 @@ def _restyle_archived_document(
         return _enhance_archived_document(document)
     if "<body>" not in document:
         return _enhance_archived_document(document)
-    family_label = {
-        "public": "Daily report",
-        "analysis": "72-hour analysis",
-        "weekly": "Weekly report",
-    }[family]
     shell_start = f"""
   <div class="app-shell" data-atlas-restyled="true">
     <header class="site-header" id="site-navigation">{navigation}</header>
     <div class="sidebar-scrim" id="sidebar-scrim" aria-hidden="true"></div>
     <div class="workspace">
-      <header class="report-topbar">
-        <button class="menu-button" id="menu-button" type="button" aria-label="Open navigation" aria-controls="site-navigation" aria-expanded="false">&#9776;</button>
-        <div class="breadcrumbs"><span class="optional">Atlas</span><span class="optional">/</span><span>Archive</span><span>/</span><span>{html.escape(family_label)}</span><span>/</span><strong>{html.escape(page_name)}</strong></div>
-      </header>
+      {topbar}
 """
     current_styles = f"<style>{SHARED_CSS}{DATA_FIRST_CSS}{ARCHIVE_COMPAT_CSS}</style>"
     document = document.replace("</head>", f"{current_styles}\n</head>", 1)
@@ -4760,7 +4835,7 @@ def _live_sitemap_pages(site_dir: Path) -> list[str]:
     for filename, _ in PUBLIC_PAGES:
         if (site_dir / filename).is_file():
             pages.append(filename)
-    for filename in ("summary.html", "records.html"):
+    for filename in ("summary.html", "records.html", "explore.html"):
         if (site_dir / filename).is_file():
             pages.append(filename)
     if (site_dir / "analysis" / "index.html").is_file():
@@ -5064,7 +5139,7 @@ def archive_site(
         return archive_dir / "index.html"
     planned: dict[Path, Path] = {}
     for source in site_dir.iterdir():
-        if source.name in {".gitkeep", "archive", "event-atlas.html"}:
+        if source.name in {".gitkeep", "archive", "event-atlas.html", "explore.html"} or re.fullmatch(r"yearbook-\d{4}\.pdf", source.name):
             continue
         if source.is_dir():
             for child in source.rglob("*"):
@@ -5304,6 +5379,36 @@ def _almanac_pages(config: AtlasConfig, almanac: Almanac) -> tuple[str, str]:
     return summary_content, records_content
 
 
+def _on_this_day(daily_date: str, climate: ClimateReference) -> str:
+    """Keep the same-calendar context inside each newly frozen report."""
+    table = climate.full_record_table
+    fields = ["baseline_year", "temperature_mean_c"]
+    if not set(fields).issubset(table.columns):
+        return ""
+    day = datetime.fromisoformat(daily_date)
+    sample = []
+    for year, value in table[fields].dropna().itertuples(index=False, name=None):
+        if int(year) >= day.year or not math.isfinite(value):
+            continue
+        try:
+            day.replace(year=int(year))
+        except ValueError:
+            # The existing climate comparison can use a February 28 proxy.
+            continue
+        sample.append((float(value), int(year)))
+    if not sample:
+        return ""
+    cold, warm = min(sample), max(sample)
+    return f"""
+<section class="content-section" aria-labelledby="on-this-day">
+  <h2 id="on-this-day">On this day · {day.day} {day:%B}</h2>
+  <p>Across {len(sample)} earlier years in ERA5, the coldest daily mean was
+  <strong>{cold[0]:.1f}°C in {cold[1]}</strong> and the warmest was
+  <strong>{warm[0]:.1f}°C in {warm[1]}</strong>. These are gridded estimates for Debrecen.</p>
+</section>
+"""
+
+
 def build_site(
     config: AtlasConfig,
     period_start: str,
@@ -5353,7 +5458,7 @@ def build_site(
     if analysis_dir.exists():
         shutil.rmtree(analysis_dir)
     analysis_dir.mkdir(parents=True, exist_ok=True)
-    for stale in ["storms.html", "upper-air.html", "climate.html"]:
+    for stale in ["storms.html", "upper-air.html", "climate.html", "replay.html"]:
         stale_path = site_dir / stale
         if stale_path.exists():
             stale_path.unlink()
@@ -5738,6 +5843,7 @@ def build_site(
         activity_lenses,
         activity_lens_href,
     )
+    public_overview += _on_this_day(daily_date, daily_climate_reference)
     public_overview += _plot_section(
         "Yesterday Hour By Hour",
         public_figures["daily_meteogram"],

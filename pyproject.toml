@@ -17,6 +17,7 @@ dependencies = [
   "pvlib>=0.11",
   "PyYAML>=6.0",
   "requests>=2.31",
+  "reportlab>=4.0",
   "scipy>=1.11",
 ]
 
@@ -31,7 +32,7 @@ atlas-cold = "atlas.cold_archive:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-atlas = ["assets/*.png"]
+atlas = ["assets/*.png", "assets/*.js", "assets/*.css"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

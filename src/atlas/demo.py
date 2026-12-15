@@ -35,6 +35,7 @@ from atlas.regimes import classify_period
 from atlas.satellite import SatelliteArchive, SatelliteFrame
 from atlas.serialization import json_ready
 from atlas.site import build_report_archive, build_site
+from atlas.explore import publish_explore
 from atlas.synoptic import SynopticArchive
 from atlas.trajectory import TrajectoryField, compute_air_mass_origin
 from atlas.verification import verify_against_station
@@ -580,7 +581,8 @@ def run_demo_pipeline(
     }
     regime = classify_period(current, climate.standard_anomalies)
     daily_regime = classify_period(daily, daily_climate.standard_anomalies)
-    almanac = build_almanac(_daily_climate_archive(range(1990, end.year)), config)
+    demo_history = _daily_climate_archive(range(1990, end.year))
+    almanac = build_almanac(demo_history, config)
 
     station = _station(current)
     verification = verify_against_station(current, station)
@@ -803,5 +805,6 @@ def run_demo_pipeline(
         quality_notes=[DEMO_NOTICE],
         edition_notice=DEMO_NOTICE,
     )
+    publish_explore(config, end, station, demo_history, demo=True)
     build_report_archive(config, site_index.parent, config.outputs.reports_dir)
     return site_index

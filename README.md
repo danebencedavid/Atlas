@@ -33,6 +33,17 @@ A deeper reconstruction of the latest three complete days. It follows the
 weather from the larger atmospheric setup through surface observations, radar,
 satellite, storms, the upper atmosphere, land conditions, and energy impacts.
 
+### Explore Debrecen
+
+Select the grid icon at the top right to open **Weather tools**.
+The weather calendar includes a frost
+view, the lowest reading and its time, and streaks that end at gaps in the record.
+**On this day** compares a selected date with earlier years of ERA5 data. The
+season tracker compares the same part of each meteorological season. Each yearbook
+includes a downloadable PDF with a daily heat map.
+
+See [Explore methods](docs/explore.md) for coverage and source details.
+
 ### [Report archive](https://danebencedavid.github.io/Atlas/archive/)
 
 Browse preserved editions and search the Weather Event Index for past fog,
@@ -163,12 +174,15 @@ site/             Generated static publication
 
 GitHub Actions targets yesterday in Europe/Budapest. The daily build is scheduled
 for 11:17 UTC. A watchdog runs every two hours and checks the public report,
-72-hour analysis, daily archive and homepage from 10:00 UTC until local midnight.
+72-hour analysis, daily archive and homepage from 02:00 UTC until local midnight.
 It dispatches a recovery build if an edition is missing or stale. Changing the
 watchdog workflow on main also triggers a check. Actual start times depend on GitHub.
 
 Production uses `atlas --refresh --require-latest`. When the required observations
 are incomplete, the previous edition stays online until a subsequent check succeeds.
+Before the daily HungaroMet export updates, Atlas can append readings from the
+same station's `now` feed if it contains every remaining ten-minute slot through
+the end of yesterday. The coverage and freshness checks still apply.
 Actions verifies the generated pages before upload and checks the live pages
 after deployment. Local builds without `--require-latest` can still fall back to
 an older complete period.

@@ -23,6 +23,10 @@ STATION_URL = (
     "https://odp.met.hu/climate/observations_hungary/10_minutes/recent/"
     "HABP_10M_{station_id}_akt.zip"
 )
+STATION_NOW_URL = (
+    "https://odp.met.hu/climate/observations_hungary/10_minutes/now/"
+    "HABP_10M_{station_id}_now.zip"
+)
 RADAR_INDEX_URL = "https://odp.met.hu/weather/radar/composite/nc/refl2D/"
 LIGHTNING_URL = "https://odp.met.hu/weather/lightning/alHa/alHa{day}_0000.txt.zip"
 
@@ -160,9 +164,8 @@ def fetch_station_observations(
     # period. The URL is one rolling "recent" file with no year in it, so keying on
     # start.year filed the same resource under several names holding different
     # vintages, and the period asked for silently chose which vintage came back.
-    cache = _rolling_cache_path(
-        config, f"station_{station.station_id}_recent", datetime.now(timezone.utc).date()
-    )
+    retrieved = datetime.now(timezone.utc).date()
+    cache = _rolling_cache_path(config, f"station_{station.station_id}_recent", retrieved)
     url = STATION_URL.format(station_id=station.station_id)
     try:
         frame = _parse_station_csv(_zip_text(_cached_bytes(url, cache, refresh)))
@@ -170,12 +173,30 @@ def fetch_station_observations(
         frame = frame[(frame["time"] >= utc_start) & (frame["time"] < utc_end)].copy()
         if frame.empty:
             raise ValueError("The station archive contained no rows for the reporting period.")
+        notes = [f"HungaroMet station {station.station_id} ({station.station_name}); 10-minute observations."]
+        # Before the daily export rolls over, the same station's now file can
+        # supply its missing suffix. Never replace or interpolate archive rows.
+        next_slot = frame["time"].max() + pd.Timedelta(minutes=10)
+        if next_slot < utc_end and (retrieved - end).days in (0, 1):
+            now_cache = _rolling_cache_path(config, f"station_{station.station_id}_now", retrieved)
+            now_url = STATION_NOW_URL.format(station_id=station.station_id)
+            try:
+                recent = _parse_station_csv(_zip_text(_cached_bytes(now_url, now_cache, refresh)))
+                tail = recent[(recent["time"] >= next_slot) & (recent["time"] < utc_end)]
+                slots = pd.date_range(next_slot, utc_end, freq="10min", inclusive="left")
+                if (
+                    "station_id" not in tail
+                    or not tail["station_id"].eq(station.station_id).all()
+                    or tail["time"].tolist() != slots.tolist()
+                ):
+                    raise ValueError("Incomplete or mismatched ten-minute station sequence.")
+                frame = pd.concat([frame, tail], ignore_index=True)
+                notes.append(f"HungaroMet now feed supplied the last {len(tail)} observations.")
+            except Exception as exc:
+                notes.append(f"HungaroMet now feed was not used: {exc}")
         expected = int((utc_end - utc_start).total_seconds() / 600)
         coverage = len(frame) / expected if expected else 0.0
-        notes = [
-            f"HungaroMet station {station.station_id} ({station.station_name}); 10-minute observations.",
-            f"Station coverage: {len(frame)}/{expected} expected records ({coverage:.0%}).",
-        ]
+        notes.append(f"Station coverage: {len(frame)}/{expected} expected records ({coverage:.0%}).")
         return StationObservations(frame, station.station_id, station.station_name, notes)
     except Exception as exc:
         if station.required:

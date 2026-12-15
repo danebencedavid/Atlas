@@ -33,9 +33,15 @@ def test_current_site_skips_build_but_any_stale_page_triggers_recovery(pages):
     assert publication.needs_build(NOW, pages.__getitem__)
 
 
-@pytest.mark.parametrize("hour", [2, 5, 9, 23])
-def test_delayed_events_before_export_do_not_fetch_or_publish(hour):
+@pytest.mark.parametrize("hour", [0, 1, 23])
+def test_outside_publication_window_does_not_fetch_or_publish(hour):
     assert not publication.needs_build(NOW.replace(hour=hour), lambda _: pytest.fail("fetched"))
+
+
+@pytest.mark.parametrize("hour", [2, 5, 9])
+def test_early_recovery_checks_for_stale_editions(hour, pages):
+    assert publication.needs_build(NOW.replace(hour=hour), lambda _: "")
+    assert not publication.needs_build(NOW.replace(hour=hour), pages.__getitem__)
 
 
 def test_local_calendar_rollover_in_winter_and_summer():

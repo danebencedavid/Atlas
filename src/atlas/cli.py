@@ -31,6 +31,7 @@ from atlas.build_status import record_withheld
 from atlas.config import load_config
 from atlas.dates import last_complete_period
 from atlas.electricity import fetch_energy_charts, summarize_electricity
+from atlas.explore import publish_explore
 from atlas.energy import compute_energy_index, compute_physical_energy
 from atlas.fronts import detect_fronts
 from atlas.hungaromet import (
@@ -835,6 +836,7 @@ def run_pipeline(
     )
     if archive_analysis:
         archive_site(site_index.parent, archive_dir, preserve_existing=True)
+    publish_explore(config, end, station, climate_archive, persist=require_latest)
     try:
         build_report_archive(config, site_index.parent, config.outputs.reports_dir)
     except PublishedArchiveBudgetError as exc:

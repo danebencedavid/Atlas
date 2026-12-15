@@ -1,0 +1,88 @@
+/* Shared by the live pages and the published copies of saved reports. */
+.weather-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 40px;
+  height: 40px;
+  margin-left: auto;
+  padding: 0;
+  color: var(--ink-soft);
+  background: transparent;
+  border: 0;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.weather-icon:hover { background: var(--hover); color: var(--ink); }
+.weather-icon svg, .weather-directory svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+html:has(#weather-tools[open]) { overflow: hidden; }
+#weather-tools {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  overscroll-behavior: contain;
+}
+.weather-bar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: center;
+  height: var(--topbar);
+  padding: 0 18px 0 8px;
+  background: var(--canvas);
+  border-bottom: 1px solid var(--line);
+}
+.weather-directory {
+  width: min(100%, 900px);
+  margin: auto;
+  padding: clamp(36px, 10vh, 108px) 48px 48px;
+}
+#weather-title {
+  margin: 8px 0 30px;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -.025em;
+}
+.weather-directory nav {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+}
+.weather-directory a {
+  display: flex;
+  gap: 18px;
+  padding: 29px 24px;
+  border-bottom: 1px solid var(--line);
+  text-decoration: none;
+  color: var(--ink);
+}
+.weather-directory a:nth-child(even) { border-left: 1px solid var(--line); }
+.weather-directory a:hover, .weather-directory a:focus-visible { background: var(--rail); }
+.weather-directory a[aria-current] { background: var(--blue-soft); }
+.weather-directory svg { flex: none; width: 25px; height: 25px; color: var(--blue); }
+.weather-directory strong { display: block; font-size: 16px; font-weight: 600; }
+.weather-directory small { display: block; margin-top: 4px; font-size: 13px; color: var(--muted); }
+@media (max-width: 720px) {
+  .weather-bar { padding-right: 14px; }
+  .weather-directory { padding: 26px 20px; }
+  #weather-title { margin-bottom: 20px; font-size: 28px; }
+  .weather-directory nav { grid-template-columns: 1fr; }
+  .weather-directory a { padding: 16px 4px; gap: 14px; }
+  .weather-directory a:nth-child(even) { border-left: 0; }
+}

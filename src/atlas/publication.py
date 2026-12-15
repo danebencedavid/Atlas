@@ -55,11 +55,12 @@ def stale_page(target: date, read: Callable[[str], str]) -> str | None:
 
 def needs_build(now: datetime, read: Callable[[str], str]) -> bool:
     # Both cron events can arrive many hours late, even after local midnight.
-    # Wait for the usual 09:50 UTC station export before starting expensive work.
+    # Allow early recovery once yesterday is closed and the station's now
+    # feed covers the night. The build still validates every required input.
     target = target_day(now)
     utc = now.astimezone(timezone.utc)
-    if utc.hour < 10 or now.astimezone(BUDAPEST).date() != utc.date():
-        print(f"Waiting for the station export for {target}.")
+    if utc.hour < 2 or now.astimezone(BUDAPEST).date() != utc.date():
+        print(f"Waiting for the publication window for {target}.")
         return False
     reason = stale_page(target, read)
     print(reason or f"Atlas is already current through {target}.")
