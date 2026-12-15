@@ -1,0 +1,1454 @@
+{
+  "budget": {
+    "core_bytes": 1162132,
+    "figure_bytes": 402129,
+    "limit_bytes": 2097152,
+    "media_bytes": 12820165,
+    "status": "within"
+  },
+  "datasets": [
+    {
+      "bytes": 110242,
+      "media_type": "application/json",
+      "path": "data/activity_lenses.json",
+      "retention": "core",
+      "sha256": "5b067b99266bad3e9fb401d17adf1dc0ef6f21c7e010769394fa02a2df8d9fb6"
+    },
+    {
+      "bytes": 19412,
+      "media_type": "application/json",
+      "path": "data/air_mass_origin.json",
+      "retention": "core",
+      "sha256": "c0e349580fa224e9e2da7680698f264050218782892487a1a09b53433fbab9e7"
+    },
+    {
+      "bytes": 763,
+      "media_type": "text/csv",
+      "path": "data/anomalies.csv",
+      "retention": "core",
+      "sha256": "cc9312b33b80742656e79a3e058bfc5a26b0c1dbcf20bc43742bff03e15c4fdd"
+    },
+    {
+      "bytes": 1202,
+      "media_type": "text/csv",
+      "path": "data/baseline_metrics.csv",
+      "retention": "core",
+      "sha256": "ea0b63c81ffe0ae0d7d4cbd6800f09bff8437baeaa868cbb6b0b41a6834fc5dd"
+    },
+    {
+      "bytes": 25492,
+      "media_type": "application/json",
+      "path": "data/climate_almanac.json",
+      "retention": "core",
+      "sha256": "1e7455c3d43dd17893a5fcab29a57968c7ed231f72faf954a82ec2e1f1d04518"
+    },
+    {
+      "bytes": 11054,
+      "media_type": "text/csv",
+      "path": "data/current_hourly.csv",
+      "retention": "core",
+      "sha256": "28e25b86a65bd74629bdaec9c83a1685485143a8c9ac4fabb84dcf814a024450"
+    },
+    {
+      "bytes": 3406,
+      "media_type": "text/csv",
+      "path": "data/daily_physical_energy.csv",
+      "retention": "core",
+      "sha256": "3032358fc02e55989ce018140ee14488d58aefb157150717305526cbdcf976d4"
+    },
+    {
+      "bytes": 56811,
+      "media_type": "text/csv",
+      "path": "data/electricity.csv",
+      "retention": "core",
+      "sha256": "bbdcf2bb5f54c7b530de39b535539d584b8f44e7a62f6311a102bf1573e88e66"
+    },
+    {
+      "bytes": 382,
+      "media_type": "text/csv",
+      "path": "data/frontal_passages.csv",
+      "retention": "core",
+      "sha256": "2000fc125e01c129e2eee9c24cf55349fff9ea28968a4d730cbd8512670e9cfe"
+    },
+    {
+      "bytes": 4352,
+      "media_type": "text/csv",
+      "path": "data/full_record_metrics.csv",
+      "retention": "core",
+      "sha256": "2b8603c8b6aee31c3c661cc14c98677493ae66f3e13b41a529b4717123232e9b"
+    },
+    {
+      "bytes": 1561,
+      "media_type": "text/csv",
+      "path": "data/historical_analogs.csv",
+      "retention": "core",
+      "sha256": "3bc0f37b49e9b8097c5fc43c713aca934f248c334b1d763ca85f4b166b47286a"
+    },
+    {
+      "bytes": 30290,
+      "media_type": "text/csv",
+      "path": "data/hungaromet_station_observations.csv",
+      "retention": "core",
+      "sha256": "5d271259fea7d01e6772568b90a66d2a850e83bfeeceee16f1842d3a60defe2d"
+    },
+    {
+      "bytes": 12339,
+      "media_type": "text/csv",
+      "path": "data/land_surface_daily.csv",
+      "retention": "core",
+      "sha256": "52e53a04cf1f8a25ef18394c9a8dbf236e7b88b1bad1cafe537b77c2c3497c1a"
+    },
+    {
+      "bytes": 78965,
+      "compression": "gzip",
+      "media_type": "text/csv",
+      "path": "bundle/data/land_surface_hourly.csv.gz",
+      "retention": "core",
+      "sha256": "a89dc306feb07c11074160c92f3560e26f9c858d062edf58ecd22b0c3490b34e",
+      "source_bytes": 388602,
+      "source_media_type": "text/csv",
+      "source_path": "data/land_surface_hourly.csv",
+      "source_sha256": "01acfafc43e8936eaeae64e5b6e568f9be6a132468e475290791d1dde5999bd3"
+    },
+    {
+      "bytes": 88,
+      "media_type": "text/csv",
+      "path": "data/lightning_events.csv",
+      "retention": "core",
+      "sha256": "7899c132a5b2d9b443af6da5673ae63a7711726c85877887a3d0117f1da6f4a0"
+    },
+    {
+      "bytes": 1072,
+      "media_type": "text/csv",
+      "path": "data/model_profile.csv",
+      "retention": "core",
+      "sha256": "ec92162cf0ebb02fb0c9c686dfb856aab90f97717fa20f3cbd60f429ea1d9620"
+    },
+    {
+      "bytes": 69280,
+      "media_type": "text/csv",
+      "path": "data/model_profile_series.csv",
+      "retention": "core",
+      "sha256": "97f2ef73405689b270c66bd7f261b67890b8dbd9f3301496b4dbb3236e23de85"
+    },
+    {
+      "bytes": 4095,
+      "media_type": "text/csv",
+      "path": "data/model_profile_surface_series.csv",
+      "retention": "core",
+      "sha256": "3a457627abd1098e4a1e2557f0d2fb8d17cb178ae845dd896677d32604afbbb1"
+    },
+    {
+      "bytes": 954,
+      "media_type": "text/csv",
+      "path": "data/period_metrics.csv",
+      "retention": "core",
+      "sha256": "9f12fcad4849dd322c08e1bcf814bfe54e4ac7f8dc4884f649300a7ebaefdbbf"
+    },
+    {
+      "bytes": 9856,
+      "media_type": "text/csv",
+      "path": "data/physical_energy.csv",
+      "retention": "core",
+      "sha256": "73048b05048308e8e195c7887920bcdac904b3eaf618e78eae816215b8f27ed6"
+    },
+    {
+      "bytes": 77994,
+      "media_type": "application/x-numpy-archive",
+      "path": "data/radar_accumulation.npz",
+      "retention": "core",
+      "sha256": "b392a4159c50b18877b812adf2bb74c7ed6dabdf3186ce4bb4eafa26c2faf36c"
+    },
+    {
+      "bytes": 6414,
+      "media_type": "text/csv",
+      "path": "data/radar_timeline.csv",
+      "retention": "core",
+      "sha256": "8717a71101d2eb8f1882b2e80429d8374b0ab31e5e254a7457b44560be69435e"
+    },
+    {
+      "bytes": 732,
+      "media_type": "text/csv",
+      "path": "data/recent_anomalies.csv",
+      "retention": "core",
+      "sha256": "63781899d7551b76a46b44d4090789ddf089895434cbf7649c431d512b87d99e"
+    },
+    {
+      "bytes": 7117,
+      "media_type": "text/csv",
+      "path": "data/satellite_manifest.csv",
+      "retention": "core",
+      "sha256": "765887f157195b9fc37035fb8e5fe380e7a76416a57506329ae31797708aaf7e"
+    },
+    {
+      "bytes": 25227,
+      "media_type": "text/csv",
+      "path": "data/seven_day_context_hourly.csv",
+      "retention": "core",
+      "sha256": "dde2dee25a3daac8dccaace38f34f184f9b08dc19e857c912cd3779bccbbf50b"
+    },
+    {
+      "bytes": 3684,
+      "media_type": "text/csv",
+      "path": "data/standard_normal_metrics.csv",
+      "retention": "core",
+      "sha256": "ff4751982cf2094ff62b76d7a30a4389ccc93bfbbccea9449130d39a650546e2"
+    },
+    {
+      "bytes": 14032,
+      "compression": "gzip",
+      "media_type": "application/json",
+      "path": "bundle/data/summary.json.gz",
+      "retention": "core",
+      "sha256": "acc12ee13baed734072be1cdff25225a12bc3378a53038606918bafb55ebb14d",
+      "source_bytes": 146429,
+      "source_media_type": "application/json",
+      "source_path": "data/summary.json",
+      "source_sha256": "5f7e741015e726783d76ab7c9516663f2065d3af2ca1e8e41c29601b2a43742f"
+    },
+    {
+      "bytes": 64309,
+      "media_type": "application/x-numpy-archive",
+      "path": "data/synoptic_fields.npz",
+      "retention": "core",
+      "sha256": "8b94ca10b52b8ecda31d0008bb3b5e7553483538cb96570663d339a7a120c79d"
+    },
+    {
+      "bytes": 1408,
+      "media_type": "text/csv",
+      "path": "data/weather_phenomena.csv",
+      "retention": "core",
+      "sha256": "ad81d2430149c80ed16fb09acf014f485c8f3d4235c5d772a3595d49fed3004b"
+    },
+    {
+      "bytes": 7170,
+      "media_type": "application/json",
+      "path": "data/weather_story.json",
+      "retention": "core",
+      "sha256": "afbc43895a70f4f180af43e846a2ecac6cd0b345ca72ce39fb979c472496bf95"
+    }
+  ],
+  "evidence": {
+    "dataset_count": 30,
+    "status": "self-contained"
+  },
+  "figures": [
+    {
+      "bytes": 5370,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "air_mass_trajectory",
+      "path": "bundle/figures/air_mass_trajectory.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "ecb42bd88bdae5148cf6962664a2fb77eeecfe0d42ed09cd359d8e3fdda41622",
+      "source_bytes": 25193,
+      "source_path": "assets/air_mass_trajectory.html",
+      "source_sha256": "e458af8314e1c086f1b586c8ace701d663a30fecab180a6e2b652e08a69bac66",
+      "spec_bytes": 22490,
+      "spec_sha256": "6196280d95e7f590be567e060a8eb56e003d2769a51882a58ce89a6f48a3eb5f"
+    },
+    {
+      "bytes": 1929,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "anomaly_bars",
+      "path": "bundle/figures/anomaly_bars.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "328015a5b404ee747415920fd733cbce7ec23a5d7d3deb59eb47487002e7bf05",
+      "source_bytes": 11172,
+      "source_path": "assets/anomaly_bars.html",
+      "source_sha256": "25f164491b6565904a85356c9f60d405df435da4de41324b6c69b04930a8e9d5",
+      "spec_bytes": 8469,
+      "spec_sha256": "00037643620c7b909cd68d5232bcfc25efc1305350aa69747b48dc3a6e682e7b"
+    },
+    {
+      "bytes": 2431,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "climate_reference",
+      "path": "bundle/figures/climate_reference.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "920e330b2188b8cf42569159a8f6118e7b58f58c29549045b4514bfa015012c8",
+      "source_bytes": 12669,
+      "source_path": "assets/climate_reference.html",
+      "source_sha256": "67e15cb634f45c6bc075fd6d21f1f951e5e42560e3195ecde9d887f4fb17507f",
+      "spec_bytes": 9966,
+      "spec_sha256": "bd68c1892375f290ee76abf66d58353290a9332353ca9e60c3b1de47f81ad6fd"
+    },
+    {
+      "bytes": 3352,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "column_diagnostics",
+      "path": "bundle/figures/column_diagnostics.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "cb5057949c3cebd1d56aeeeeddc1a2368a3f6961e80a7a95b5dab74d4d9d5cc1",
+      "source_bytes": 29219,
+      "source_path": "assets/column_diagnostics.html",
+      "source_sha256": "17d65e82ae9a65efccd16d6041fcddff0964fc190f337e3016eb830bca949e2c",
+      "spec_bytes": 26516,
+      "spec_sha256": "2ff4a7827d86460bfb182bfcd5b91ae8b7666a9170ea7981dea7a901312b6908"
+    },
+    {
+      "bytes": 2433,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "daily_climate_reference",
+      "path": "bundle/figures/daily_climate_reference.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "a88a11fc16670125d24beb2d96e8e589c20f743eac53382f36700c6a13057983",
+      "source_bytes": 12679,
+      "source_path": "assets/daily_climate_reference.html",
+      "source_sha256": "101d4848887f9e08a06dc8e05894c3de45f1e109234972fc6552cccfdb28aada",
+      "spec_bytes": 9976,
+      "spec_sha256": "f7dd32fb8a0044230908bfc5ac48db34d5a83c55dcc2fec96b260374d756c097"
+    },
+    {
+      "bytes": 2962,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "daily_meteogram",
+      "path": "bundle/figures/daily_meteogram.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "324478efef34c34e7180088e3f408d5fe97c41b0a87fc803d864f7ea6ded0d4e",
+      "source_bytes": 20893,
+      "source_path": "assets/daily_meteogram.html",
+      "source_sha256": "f79c1d6569f53a719ca3dea2094934c7f0ecc6cb0a4ee3c38c5bfde4850dff1c",
+      "spec_bytes": 18190,
+      "spec_sha256": "043c67457d84fb6203aee19196a3ca3ef2dd8d98a4f26d8aab50368e59bd985e"
+    },
+    {
+      "bytes": 3113,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "daily_physical_energy",
+      "path": "bundle/figures/daily_physical_energy.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "9b2bbb2c95ec66f1796553cf3df71acf8cf67ce25652638f59890b336528f0da",
+      "source_bytes": 17777,
+      "source_path": "assets/daily_physical_energy.html",
+      "source_sha256": "bb0accc5394f2c5f08176b30e8f891bae693f90cb87de78c77c57268d77c7b59",
+      "spec_bytes": 15074,
+      "spec_sha256": "38fe4a51348df4a91dc0953a6bdb458226b5c1f3dedc34e4e0cdb0dbd2942033"
+    },
+    {
+      "bytes": 2793,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "dewpoint_spread",
+      "path": "bundle/figures/dewpoint_spread.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "4d6905cba4ef2f45a9cbc4e1aef0eb3d387f1544459428f56f01386a1d65bbf4",
+      "source_bytes": 20109,
+      "source_path": "assets/dewpoint_spread.html",
+      "source_sha256": "830b3e97e6e5871d3678224f56d73b91e458ed9070b8f6a16612a0cee22f0871",
+      "spec_bytes": 17406,
+      "spec_sha256": "157f8fd4339d2b4269b98fc91fb483a307d633f8ca6f4919f75e86b5af3b4b7f"
+    },
+    {
+      "bytes": 9038,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "electricity_overview",
+      "path": "bundle/figures/electricity_overview.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "8e7a4b9c6e2f676bf89974bada59d72b029880bb74ebf2d7162ae030e05d1524",
+      "source_bytes": 71692,
+      "source_path": "assets/electricity_overview.html",
+      "source_sha256": "2fcb65f5f0d95738ac6372f8b7f0c6274bf2dde54e361f3c4da0db3404f80b63",
+      "spec_bytes": 68989,
+      "spec_sha256": "8d8d058729e6ff7aadd49bc83fd13e22442232a5fded08780b454d9bd136babb"
+    },
+    {
+      "bytes": 2790,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "hodograph",
+      "path": "bundle/figures/hodograph.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "55a683148e9d980f47974ac75875c1af2de6e3f8d769ddbbe026cf91c6b337be",
+      "source_bytes": 12873,
+      "source_path": "assets/hodograph.html",
+      "source_sha256": "11bbcb77975d7bca4588ef8f6bb2bca0b996aab7e088050dbe83396cd90f7e04",
+      "spec_bytes": 10170,
+      "spec_sha256": "91f571a8072e99507053e95f789196979245dd73b9c2a3170fffe8c236f96b1a"
+    },
+    {
+      "bytes": 86709,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "land_surface",
+      "path": "bundle/figures/land_surface.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "d5b3817f0ef48688efa88c7f07eab7b6edfb2da4e9c457cfebca4a9604fd6c03",
+      "source_bytes": 826671,
+      "source_path": "assets/land_surface.html",
+      "source_sha256": "5c801e99214535b3c00f05cbbf5877e34abb93b684d4e1aa0e6eda92d52fed39",
+      "spec_bytes": 823968,
+      "spec_sha256": "e91e7851128cf955ad492e2200fbfb6db0eeb54bc16e53a942af5830772292d6"
+    },
+    {
+      "bytes": 1548,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "lightning_diary",
+      "path": "bundle/figures/lightning_diary.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "cc11f5db4dec27d8e41e265f14f75b4524fcda6465a599e90004a5a887cef32d",
+      "source_bytes": 9998,
+      "source_path": "assets/lightning_diary.html",
+      "source_sha256": "6ea0c93081f764242bae3a043655e3e8fae7166ab9e1ea8d2d53025ae2380720",
+      "spec_bytes": 7295,
+      "spec_sha256": "ebf5294ab86506b81c98e1350260081de4ae68c06c39da3ec4a7c64e35763279"
+    },
+    {
+      "bytes": 4511,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "meteogram",
+      "path": "bundle/figures/meteogram.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "67ac3af6db5b93ded82ebb79bfe298287c9ee75bb4ed2023ef9856d5d521c662",
+      "source_bytes": 38851,
+      "source_path": "assets/meteogram.html",
+      "source_sha256": "ddf472c115564eb5a3e0f864084596851f17682c9fe71fff6893ec33a228fdce",
+      "spec_bytes": 36148,
+      "spec_sha256": "f22a1123e1988b245a4a8f678dba14f42b09928391877943482c96c3128f879a"
+    },
+    {
+      "bytes": 14348,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "model_profile",
+      "path": "bundle/figures/model_profile.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "f61f557d9b186c950bafa448a773efa8cee9c37b1e4a58f3e9710f3d8c68c319",
+      "source_bytes": 54362,
+      "source_path": "assets/model_profile.html",
+      "source_sha256": "690b35ecf086fc1bd71d8a0aceee7f4d26879d334657952f23d85b856e956042",
+      "spec_bytes": 51659,
+      "spec_sha256": "5092541278ed0ff7ad0dc30d4329e056502c95a6ef2985b927d7ec7ff7446415"
+    },
+    {
+      "bytes": 2080,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "phenomena_timeline",
+      "path": "bundle/figures/phenomena_timeline.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "b1a8362e3214e586aef34fdbe9b8fcd015aa5361520ae432891f43ca304e8b3a",
+      "source_bytes": 15402,
+      "source_path": "assets/phenomena_timeline.html",
+      "source_sha256": "93427553314b965300bdeb9966a7399fae4729451abe90fdf97aa45c867084d8",
+      "spec_bytes": 12699,
+      "spec_sha256": "e8c5898da0f22f11f22a34d5e80cf4a7ef6dac3d1a47b14c5199330d2e2b3f43"
+    },
+    {
+      "bytes": 5203,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "physical_energy",
+      "path": "bundle/figures/physical_energy.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "fc9db290e3fafc59d9a21828daac3196d3ace2683cde8e66cc93513216d4dc46",
+      "source_bytes": 29436,
+      "source_path": "assets/physical_energy.html",
+      "source_sha256": "914e38b9387b804dce8584b3551284e5a7d3e139c864d50a35e132d5df86ad6d",
+      "spec_bytes": 26733,
+      "spec_sha256": "8886c5352e8fa1bde21500a798c8758c8ed81ff54e26e9ebfca8b201794f4d94"
+    },
+    {
+      "bytes": 2705,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "pressure_tendency",
+      "path": "bundle/figures/pressure_tendency.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "2ec24a258a859ef95a158ec5d2f994f98999dcced0d560dc1e41bdf8e25d4dc0",
+      "source_bytes": 17661,
+      "source_path": "assets/pressure_tendency.html",
+      "source_sha256": "f985db55f287a4d1fe17d7cdba7f81c37f353b7a5ed553e7944e9ccff8fac6db",
+      "spec_bytes": 14958,
+      "spec_sha256": "5313c0c720bc6f30fc07c9fccb9b349750bd2bbcd03f7a6192a2483be4ba6b92"
+    },
+    {
+      "bytes": 87257,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "radar_archive",
+      "path": "bundle/figures/radar_archive.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "f7bc54730bd82d573d21002778064433d076493b1377837c6612d13d05989bc5",
+      "source_bytes": 2111881,
+      "source_path": "assets/radar_archive.html",
+      "source_sha256": "d6653813f9ffd2409df7262c24b6476785af59605dd28f716bcbef2f2a9815ca",
+      "spec_bytes": 2108910,
+      "spec_sha256": "8fcd0ed6045d95b534fe1518f571a7e5a9789bddcef2e676a625990c0f8094b0"
+    },
+    {
+      "bytes": 1591,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "regime_strip",
+      "path": "bundle/figures/regime_strip.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "c5234ca00658d63a6b390b1a93c19946c976fa4c1916d9004852e03feea98ece",
+      "source_bytes": 10506,
+      "source_path": "assets/regime_strip.html",
+      "source_sha256": "7524209d19a2ec07b7f51a7b5c93248611953f0191cc568d594162d70339f7ac",
+      "spec_bytes": 7803,
+      "spec_sha256": "2c595ebe804b052499dda1933f7715f4732e3f94098557ab965888bbc0d4cc2f"
+    },
+    {
+      "bytes": 2263,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "seven_day_context",
+      "path": "bundle/figures/seven_day_context.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "5b97382ad0832dc8ff75adddc25f019948c45d7fc12c241e60e2c6fd91df9a59",
+      "source_bytes": 13255,
+      "source_path": "assets/seven_day_context.html",
+      "source_sha256": "af83c13195b9c8bb1118aee7403975f774d399f751e509df98cb77aca5109a42",
+      "spec_bytes": 10552,
+      "spec_sha256": "a5a0c3cf7d69c390a65cb4b0d4267fcc137bf2976f1f29a44e786d111c22e558"
+    },
+    {
+      "bytes": 1926,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "solar_diurnal",
+      "path": "bundle/figures/solar_diurnal.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "25920eeb395b17bee891a13dbacb1feba3dcbe5fb31dc0c1daa18a04a63ad449",
+      "source_bytes": 12344,
+      "source_path": "assets/solar_diurnal.html",
+      "source_sha256": "f1918240c1248c11c1065c97b88f5dca812da1a518caa19ecbe41373c6a26d99",
+      "spec_bytes": 9641,
+      "spec_sha256": "eeb014f9fdb1da17d5df59271079def1c56ca7f64cc831e146efa781ba5440e1"
+    },
+    {
+      "bytes": 4211,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "station_comparison",
+      "path": "bundle/figures/station_comparison.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "2508ea16f9e4769d67605215ea87920cca8f4e00ceb36c19eedb53aeebe628e4",
+      "source_bytes": 35253,
+      "source_path": "assets/station_comparison.html",
+      "source_sha256": "b94c0c0ecdd08d85722c3778b392810262893801bb54c8ea73e15d42d9193345",
+      "spec_bytes": 32550,
+      "spec_sha256": "32cca24338e49a4ac17fb8e1bbccd1d234a5f3ce43c5faee2346bae7cf16f80c"
+    },
+    {
+      "bytes": 93719,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "synoptic_evolution",
+      "path": "bundle/figures/synoptic_evolution.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "bd930c969d6ad923aed37afcb87c7afa20fdaaa19e3c8d284695fc1fce10010c",
+      "source_bytes": 336534,
+      "source_path": "assets/synoptic_evolution.html",
+      "source_sha256": "7ef21c649ee8afc5ccaf52d8d298587fa2ed0bc4b9f85915455285473454acfb",
+      "spec_bytes": 333563,
+      "spec_sha256": "cca0196ad2ea5c46907499e38e59d05ff96ff0ca5851bab2e9148bca7f46e315"
+    },
+    {
+      "bytes": 51054,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "time_pressure",
+      "path": "bundle/figures/time_pressure.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "e44b2ee9682f20c58625a8733fc95f3f501dcc2983c57402f56940a4662018d8",
+      "source_bytes": 196811,
+      "source_path": "assets/time_pressure.html",
+      "source_sha256": "019f2ce09cc7dcd27efc5005f8bfd8fc342f40772fe4201f75b9745723a3838d",
+      "spec_bytes": 194108,
+      "spec_sha256": "6ee581ae5b922ddcc8b7ae53b7d195c04ee8ace574893cdd543a60ff6c07a9eb"
+    },
+    {
+      "bytes": 4994,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "weather_electricity_links",
+      "path": "bundle/figures/weather_electricity_links.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "b399314c35f0752de2026ef62bc7e098c90694117451f26bdeea29e5bebc99fe",
+      "source_bytes": 20425,
+      "source_path": "assets/weather_electricity_links.html",
+      "source_sha256": "b22ea7f700440b21eac45ac7381b46248493c61c0ceef98b97ddf028ac960a30",
+      "spec_bytes": 17722,
+      "spec_sha256": "006afab58c657fb4f46746423de5732f1cb2a908ce0a4d212b9fd958fc292b39"
+    },
+    {
+      "bytes": 1799,
+      "compression": "gzip",
+      "media_type": "application/gzip",
+      "name": "wind_rose",
+      "path": "bundle/figures/wind_rose.plotly.json.gz",
+      "plotly_src": "https://cdn.plot.ly/plotly-4.1.1.min.js",
+      "retention": "core",
+      "schema": "atlas.plotly-figure/1",
+      "sha256": "e5c6bb498c2d4282b6285c352dba20eec2c182dbbf889d4ba876621a818cbaf9",
+      "source_bytes": 12362,
+      "source_path": "assets/wind_rose.html",
+      "source_sha256": "f54f37edb5b8691d7d83a6f7fde241197dffecf7b9060e777a722c560c982d0c",
+      "spec_bytes": 9659,
+      "spec_sha256": "117a63adcde5e21efe4cd376d6637356f5643e18a9c1a6060c0c6f402b7ce418"
+    }
+  ],
+  "generator": "atlas.archive-bundle/4",
+  "id": "2026-12-12_2026-12-14",
+  "immutability": {
+    "frozen": true,
+    "source_file_count": 171,
+    "source_tree_sha256": "be8087b989b2950bd6b4c078d47abb1c24eb005024a65fd04647a29d56a6dfc7"
+  },
+  "integrity": {
+    "content_sha256": "e3f7be7c15e56cfc76e67f8a694c8097fb5a250ecbd4eb3d4d164df7c5c479d9"
+  },
+  "kind": "period",
+  "legacy": {
+    "cold_candidates": [
+      {
+        "bytes": 388602,
+        "media_type": "text/csv",
+        "path": "data/land_surface_hourly.csv",
+        "retention": "cold-candidate",
+        "sha256": "01acfafc43e8936eaeae64e5b6e568f9be6a132468e475290791d1dde5999bd3"
+      },
+      {
+        "bytes": 146429,
+        "media_type": "application/json",
+        "path": "data/summary.json",
+        "retention": "cold-candidate",
+        "sha256": "5f7e741015e726783d76ab7c9516663f2065d3af2ca1e8e41c29601b2a43742f"
+      }
+    ],
+    "rendered_asset_bytes": 4001181,
+    "rendered_asset_count": 27,
+    "shared_figure_source_bytes": 3976028,
+    "source_tree_bytes": 19396107
+  },
+  "location": {
+    "latitude": 47.5316,
+    "longitude": 21.6273,
+    "name": "Debrecen"
+  },
+  "media": [
+    {
+      "bytes": 65824,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261212_0725.webp",
+      "retention": "legacy-hot",
+      "sha256": "c16216101328b5bcb35c1dc4a9d5497c93ff165c13e042b84f0cde7065212eb9"
+    },
+    {
+      "bytes": 68542,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261212_1025.webp",
+      "retention": "legacy-hot",
+      "sha256": "7f7ebc195de8e1cb3ae064e8be7f32426656ebf259188670ecd3e7dbc5c6816c"
+    },
+    {
+      "bytes": 68508,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261212_1325.webp",
+      "retention": "legacy-hot",
+      "sha256": "b60286b574904b061db0df8c1adeaae6ff8cf0774f3bac53ce012a2bddb2555a"
+    },
+    {
+      "bytes": 66178,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261212_1625.webp",
+      "retention": "legacy-hot",
+      "sha256": "2cd113df2893a101d60b502c7e483381ae1eed1319dc00e2f1d82a4dac42801b"
+    },
+    {
+      "bytes": 65116,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261212_1925.webp",
+      "retention": "legacy-hot",
+      "sha256": "db284161a62d9a3330446708c1bf049d733a8a0c8fdb7c08cc001b2a5a21dd6b"
+    },
+    {
+      "bytes": 65118,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261212_2225.webp",
+      "retention": "legacy-hot",
+      "sha256": "e13fc83b208ab6b731ac07a8af7a4341a4f0820b2bbb99f9e395e440f9da2131"
+    },
+    {
+      "bytes": 66238,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261213_0125.webp",
+      "retention": "legacy-hot",
+      "sha256": "70fe93ae16c03d10f859de52e4f055929fc50190653e8a005ed95be9f3f7483b"
+    },
+    {
+      "bytes": 67204,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261213_0425.webp",
+      "retention": "legacy-hot",
+      "sha256": "d75881f7482291d78a97bb0f5a004ef0843e7d8cd9fbd3e963e33ef10247d66c"
+    },
+    {
+      "bytes": 67318,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261213_0725.webp",
+      "retention": "legacy-hot",
+      "sha256": "3c4b7f953353623d9c345b948893d802e0ddf9d817329c403febf8c6e8bab7a8"
+    },
+    {
+      "bytes": 67450,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261213_1025.webp",
+      "retention": "legacy-hot",
+      "sha256": "d042dc1a7ec5041a19a11825c7ecb08d8f39f7882272630d174b114593e8c24d"
+    },
+    {
+      "bytes": 67810,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261213_1325.webp",
+      "retention": "legacy-hot",
+      "sha256": "87cbe5ad453a81494b7e5ec327eca830a3dc906a88d264e0ece2f0f1f525ecd0"
+    },
+    {
+      "bytes": 67644,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261213_1625.webp",
+      "retention": "legacy-hot",
+      "sha256": "0fcf77d7daa1486855eefc50ec5469a96f47bdf8169c3c860078ab8a4947be29"
+    },
+    {
+      "bytes": 67460,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261213_1925.webp",
+      "retention": "legacy-hot",
+      "sha256": "a11e249e26fa8e58b8c8c02662d450cff0fb13d8f4c0b9f453a4cb18f61a95aa"
+    },
+    {
+      "bytes": 67656,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261213_2225.webp",
+      "retention": "legacy-hot",
+      "sha256": "c33509d2826933fbfc01e282bf0be10a532e1953c65a74143e2592194f2f5d30"
+    },
+    {
+      "bytes": 66380,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261214_0125.webp",
+      "retention": "legacy-hot",
+      "sha256": "26382b84345577f2e942d9d659e9d62752591fd53b617be485410678c66de5a5"
+    },
+    {
+      "bytes": 67568,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261214_0425.webp",
+      "retention": "legacy-hot",
+      "sha256": "56df570f39b1f26b6396f0d6d9415b8b408c0a9a0fdc6d25712170c96692d197"
+    },
+    {
+      "bytes": 68078,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261214_0725.webp",
+      "retention": "legacy-hot",
+      "sha256": "f14cde1e88d3a7ceb41ce27d1326b1c86869fe772ab16fb7489762f7364d6fae"
+    },
+    {
+      "bytes": 69272,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261214_1025.webp",
+      "retention": "legacy-hot",
+      "sha256": "aa9fc6e06685dd6db5accedd2e9e6bd08f9ea0d10b967acfd05d998d44b3a2bd"
+    },
+    {
+      "bytes": 67660,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261214_1325.webp",
+      "retention": "legacy-hot",
+      "sha256": "ad2bf854281d3f48d89be47641863412a0cb23f5cd6e015df51805b732e0a015"
+    },
+    {
+      "bytes": 66670,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261214_1625.webp",
+      "retention": "legacy-hot",
+      "sha256": "837ca3f99660c775b8596d5325035163e13cf01eb2d0674c1d95241bdae346c0"
+    },
+    {
+      "bytes": 68088,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261214_1925.webp",
+      "retention": "legacy-hot",
+      "sha256": "1091f29c690ca70be5f021afada7b9369ce2762a430573a0fd526537c94b6700"
+    },
+    {
+      "bytes": 69148,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/AirmassRGB_20261214_2225.webp",
+      "retention": "legacy-hot",
+      "sha256": "42a971ff17f4b33153f47b577de17cc208898308aad2f397ad1acd1fe1c8e063"
+    },
+    {
+      "bytes": 73486,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/FogRGB_20261212_0725.webp",
+      "retention": "legacy-hot",
+      "sha256": "82d3dac38f064f520e6cd6b1b7508b8d74f05809e3b9bc6786719aa05aedcc99"
+    },
+    {
+      "bytes": 83010,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/FogRGB_20261212_1025.webp",
+      "retention": "legacy-hot",
+      "sha256": "ea819233ca3e24bc3af05244aef6b3f7b600c93d183beda5aa8a8d66d7cb6ecc"
+    },
+    {
+      "bytes": 89570,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/FogRGB_20261212_1325.webp",
+      "retention": "legacy-hot",
+      "sha256": "e7da43911abef1e9a4023b588393c3301a6911cb89cac6642b8b0861e10fdcad"
+    },
+    {
+      "bytes": 23436,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/FogRGB_20261212_1625.webp",
+      "retention": "legacy-hot",
+      "sha256": "667ecbbec1587f1ab34b86de82ac3697f80d862ddf5cefed6238cd948b0d38c2"
+    },
+    {
+      "bytes": 23442,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/FogRGB_20261213_0410.webp",
+      "retention": "legacy-hot",
+      "sha256": "463743f22e8ec7b4d1225bde69f9cad561097d19098472402179e804e9953d1e"
+    },
+    {
+      "bytes": 58060,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/FogRGB_20261213_0710.webp",
+      "retention": "legacy-hot",
+      "sha256": "6763b81f82b1b4ca656491b60dc7c09b9d0cbcfb12c054412f787b5cd3bfe14b"
+    },
+    {
+      "bytes": 74038,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/FogRGB_20261213_1010.webp",
+      "retention": "legacy-hot",
+      "sha256": "46ac0e5ea23ef8451a8b08a1a858764930d28c559b4d265019d54fe6837e42de"
+    },
+    {
+      "bytes": 68636,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/FogRGB_20261213_1310.webp",
+      "retention": "legacy-hot",
+      "sha256": "eee594e5b56cf4f3c8504db69e2b6190b75b4e673095ba71395618462040b98c"
+    },
+    {
+      "bytes": 23400,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/FogRGB_20261213_1610.webp",
+      "retention": "legacy-hot",
+      "sha256": "48eaf4f47d2939a1be1770be41c23adcc459dc60fbefd8ebab716d1ddc3bb33b"
+    },
+    {
+      "bytes": 23466,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/FogRGB_20261214_0410.webp",
+      "retention": "legacy-hot",
+      "sha256": "c8a243bf3df31ebbf98952718623f375b8d36d9996975c66eaac6d8fed062cc1"
+    },
+    {
+      "bytes": 60068,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/FogRGB_20261214_0710.webp",
+      "retention": "legacy-hot",
+      "sha256": "c00b3c1b54f6d4eee497ce9409edb153789d306e198ad68e97c6d5fd9f0e40da"
+    },
+    {
+      "bytes": 75920,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/FogRGB_20261214_1010.webp",
+      "retention": "legacy-hot",
+      "sha256": "1c646941071e6622ae595ef5bb807511beffa2f15425c2777ed799970b4d047d"
+    },
+    {
+      "bytes": 71226,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/FogRGB_20261214_1310.webp",
+      "retention": "legacy-hot",
+      "sha256": "2d4da0a04fcf663b428dfe74af9a5e2c78fecc2a431b4c8c6895b0435b04e7ea"
+    },
+    {
+      "bytes": 23406,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/FogRGB_20261214_1610.webp",
+      "retention": "legacy-hot",
+      "sha256": "f2dca5ab58d5d2bbc9366b1017f2b61b89e0ef874e781cb0b5105c70bb51869c"
+    },
+    {
+      "bytes": 104772,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261212_0725.webp",
+      "retention": "legacy-hot",
+      "sha256": "fcf5956ff51f843f9b1354e1c578f482c014e02b2ae30285ef9cd74445ecd3b9"
+    },
+    {
+      "bytes": 90058,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261212_1025.webp",
+      "retention": "legacy-hot",
+      "sha256": "fc6d21c965a521e27bca3e13fb79a393205217c8dcdc10f0b0b21ea3e7a685ba"
+    },
+    {
+      "bytes": 88826,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261212_1325.webp",
+      "retention": "legacy-hot",
+      "sha256": "8c88e4096f2612c640ea9129da8c21905ad292a974392e22d9d5a98b4224a1ac"
+    },
+    {
+      "bytes": 90710,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261212_1625.webp",
+      "retention": "legacy-hot",
+      "sha256": "158dfe729b8607668ee138710e02b57843330bd0cdb5f2c1bd97015839378c50"
+    },
+    {
+      "bytes": 93644,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261212_1925.webp",
+      "retention": "legacy-hot",
+      "sha256": "42c97e2f8b92d857dc02d00076d47311c51459a54355700444826e377b1a4501"
+    },
+    {
+      "bytes": 93124,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261212_2225.webp",
+      "retention": "legacy-hot",
+      "sha256": "508998e6dfc65bccc360136269d091a4b5703d54113a50a1cb008a091c130cd2"
+    },
+    {
+      "bytes": 96834,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261213_0125.webp",
+      "retention": "legacy-hot",
+      "sha256": "f8b59dbe237901adda812f6f8d9bad25bc09dfbaea320822c6f191e2840788ee"
+    },
+    {
+      "bytes": 98628,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261213_0425.webp",
+      "retention": "legacy-hot",
+      "sha256": "6e6e9f4d67ce5d4bd82efba23d31f01b52a3a318a15b8c7e71a4aa9a0ad1e302"
+    },
+    {
+      "bytes": 94268,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261213_0725.webp",
+      "retention": "legacy-hot",
+      "sha256": "07c66684f2cc6772379c4e32a5b2af6d49ed3dc7c58664041241c3901e376477"
+    },
+    {
+      "bytes": 84934,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261213_1025.webp",
+      "retention": "legacy-hot",
+      "sha256": "a42df430118ed517c3e1f8ffe68cef94a0a9070dcd3258b82b1336a2ef835cf2"
+    },
+    {
+      "bytes": 83514,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261213_1325.webp",
+      "retention": "legacy-hot",
+      "sha256": "e5bae1bc26f50026363cf3dd58acd35df5371c4bc9818184ee0a84d08fe4377a"
+    },
+    {
+      "bytes": 85122,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261213_1625.webp",
+      "retention": "legacy-hot",
+      "sha256": "f59cb0d32a076da7f71220ba94a8060870c7c1d41a3506e53b6886b6010fa888"
+    },
+    {
+      "bytes": 87382,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261213_1925.webp",
+      "retention": "legacy-hot",
+      "sha256": "fcd6545c765202c1cd8abb7b29d1b5a24f05610d95aa5724d6a709a4f5e10789"
+    },
+    {
+      "bytes": 96252,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261213_2225.webp",
+      "retention": "legacy-hot",
+      "sha256": "35ad5d65def1175efc9167b226004e965b8fde3fec6c31298532835966ec292b"
+    },
+    {
+      "bytes": 102926,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261214_0125.webp",
+      "retention": "legacy-hot",
+      "sha256": "af4983107b07963eb9b2d757e48f60c139f8273e32d0af1d8a2e9d4d1f56bbe5"
+    },
+    {
+      "bytes": 108408,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261214_0425.webp",
+      "retention": "legacy-hot",
+      "sha256": "5b7b8e8bfd7a1b2466a77f42945654c6688d4c9280b851589ad45c07b4a82d28"
+    },
+    {
+      "bytes": 105246,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261214_0725.webp",
+      "retention": "legacy-hot",
+      "sha256": "ccc6e24f9906524fe7dadcedc9f74d987e30b74620eaff30e8c3d3a6ebabcdfb"
+    },
+    {
+      "bytes": 98848,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261214_1025.webp",
+      "retention": "legacy-hot",
+      "sha256": "c3e06400898fd8d9c11d8b09d2ded1d3a340486673a745f000cef29bb4635584"
+    },
+    {
+      "bytes": 94888,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261214_1325.webp",
+      "retention": "legacy-hot",
+      "sha256": "f33f7b1e175946b7ffc27329446d90517950ac89b87376c4f8d8de3c42689a5b"
+    },
+    {
+      "bytes": 96246,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261214_1625.webp",
+      "retention": "legacy-hot",
+      "sha256": "20d5836da39e4f81aad5a600bb988b6f24c237f51a26a7b804ae27c90eb3a2a6"
+    },
+    {
+      "bytes": 101292,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261214_1925.webp",
+      "retention": "legacy-hot",
+      "sha256": "fb37f857a648f5c8b4fcb60b83148eb70d60a681ee52fbde5070c32e075b7c38"
+    },
+    {
+      "bytes": 112132,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/InfraCloud_20261214_2225.webp",
+      "retention": "legacy-hot",
+      "sha256": "acc69ebec11536aae189a42b132e3e14165ecd289ff45c6de9d91116ecc627d3"
+    },
+    {
+      "bytes": 70808,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NaturalRGB_20261212_0725.webp",
+      "retention": "legacy-hot",
+      "sha256": "a937793ca46eb791e2f3d4649998cb8525ee7929f3bd4295744616a3531dec7d"
+    },
+    {
+      "bytes": 102604,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NaturalRGB_20261212_1025.webp",
+      "retention": "legacy-hot",
+      "sha256": "ba1c399249b78635bd52c4d644a6a0b0c188311b4cdaa0fd4967f802c0fc31e1"
+    },
+    {
+      "bytes": 91654,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NaturalRGB_20261212_1325.webp",
+      "retention": "legacy-hot",
+      "sha256": "41aa79cc07ea8d9328f6775a786df384062c1f59407d68f3bd39ce06e993bbbd"
+    },
+    {
+      "bytes": 52806,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NaturalRGB_20261212_1625.webp",
+      "retention": "legacy-hot",
+      "sha256": "03c5b8f999bcee49d879bf16d1820a2dbb4152dd27de87e2abbe5a7216fe076d"
+    },
+    {
+      "bytes": 40814,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NaturalRGB_20261213_0410.webp",
+      "retention": "legacy-hot",
+      "sha256": "13844e6cc6eab4e5e99015c90479436681a05c69f577be298c55d69a32885cfb"
+    },
+    {
+      "bytes": 63532,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NaturalRGB_20261213_0710.webp",
+      "retention": "legacy-hot",
+      "sha256": "54ae7dcbc4baf92e23a81ad0c22dc5010b233f53298dc6f82c14394595058a77"
+    },
+    {
+      "bytes": 92414,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NaturalRGB_20261213_1010.webp",
+      "retention": "legacy-hot",
+      "sha256": "b74188228b45b953fcf2663b9509936ea75eb0b13d1c89705587180d0cbe1588"
+    },
+    {
+      "bytes": 86942,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NaturalRGB_20261213_1310.webp",
+      "retention": "legacy-hot",
+      "sha256": "c72fa944eec0a0e2fa3b45951b8387496b944eee39e5a13e014fc8490b5dd483"
+    },
+    {
+      "bytes": 54034,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NaturalRGB_20261213_1610.webp",
+      "retention": "legacy-hot",
+      "sha256": "d28e0d7ad6f1e2936727a4dc6c14448dd4bb4d99c54f624553ae918be0a4a5c2"
+    },
+    {
+      "bytes": 40770,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NaturalRGB_20261214_0410.webp",
+      "retention": "legacy-hot",
+      "sha256": "174a6faa7cdf25b233614ced636aa2a4a7954e9bff9af142dc108390b2410564"
+    },
+    {
+      "bytes": 65486,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NaturalRGB_20261214_0710.webp",
+      "retention": "legacy-hot",
+      "sha256": "d64927f8b9e5f988d2ca2fcaf3c7278f88287319a1fb00104bda6fef786632da"
+    },
+    {
+      "bytes": 98696,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NaturalRGB_20261214_1010.webp",
+      "retention": "legacy-hot",
+      "sha256": "635b7606d76df9a7acd055d9e8f265d9549b664856ec613b9a5812ef70c184ca"
+    },
+    {
+      "bytes": 90140,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NaturalRGB_20261214_1310.webp",
+      "retention": "legacy-hot",
+      "sha256": "58c1ae91c75aea5a27391b42f09860296efbb6ca32529d03b1b49ec9000342b6"
+    },
+    {
+      "bytes": 56842,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NaturalRGB_20261214_1610.webp",
+      "retention": "legacy-hot",
+      "sha256": "4a74703aad3f503c8eeea50698d932c5ec0faccc6262bb32bb8132fff515836d"
+    },
+    {
+      "bytes": 93760,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261212_0725.webp",
+      "retention": "legacy-hot",
+      "sha256": "ec915ad5e0c632804ddde41eeced9ad1a772d44ed33ec38ab27d21cfabdb5b5f"
+    },
+    {
+      "bytes": 92002,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261212_1310.webp",
+      "retention": "legacy-hot",
+      "sha256": "1751b7d59cdb9606ccb85415f3292fc880850fdad1b22f1c9608cb063b26f837"
+    },
+    {
+      "bytes": 96392,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261212_1610.webp",
+      "retention": "legacy-hot",
+      "sha256": "efdfe6f9eb4dcbf551f8e17cdf624a2ffacd4f6d9131e26727e36e36d7b34e74"
+    },
+    {
+      "bytes": 94024,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261212_1910.webp",
+      "retention": "legacy-hot",
+      "sha256": "dd5b1e4c1452c88e6944e48a493bcb69765cc9c1756ac427d87bd1b20241f31e"
+    },
+    {
+      "bytes": 92472,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261212_2210.webp",
+      "retention": "legacy-hot",
+      "sha256": "74149df4548c0ad5f90eac75ef88e719c2b0b1aada7a5a8410e079129a2bedbe"
+    },
+    {
+      "bytes": 93492,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261213_0110.webp",
+      "retention": "legacy-hot",
+      "sha256": "20a436a327483115dc1e3263306973fc4c676be9374dc998c6597b7abd5feecd"
+    },
+    {
+      "bytes": 93336,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261213_0410.webp",
+      "retention": "legacy-hot",
+      "sha256": "dec25ee98e22b4288072c5011cd442ac78120307b5fc17aefdd554cb081c33ad"
+    },
+    {
+      "bytes": 90304,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261213_0710.webp",
+      "retention": "legacy-hot",
+      "sha256": "b5ab28ce7b154e7ff92681c2ffa3137059fe23654882a6ca53229745c71f87fe"
+    },
+    {
+      "bytes": 93156,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261213_1310.webp",
+      "retention": "legacy-hot",
+      "sha256": "49fc67d47d150d7f44f968599d56218bdbf6facb367bb3d3eef7d331d1cef920"
+    },
+    {
+      "bytes": 97504,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261213_1610.webp",
+      "retention": "legacy-hot",
+      "sha256": "a32a3a865ffdc7d83b706454116a3172ad82f45d0eac46470934702c1b93b6ad"
+    },
+    {
+      "bytes": 98584,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261213_1910.webp",
+      "retention": "legacy-hot",
+      "sha256": "cdbd3261cc39310b932437173ac4de62a072577fdb9d31e10ae8aa12ec75f4c9"
+    },
+    {
+      "bytes": 99822,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261213_2210.webp",
+      "retention": "legacy-hot",
+      "sha256": "67477004e6316dc0240d941cb3790e869c8890f4b934112cc2f9d88a742c2d2f"
+    },
+    {
+      "bytes": 98768,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261214_0110.webp",
+      "retention": "legacy-hot",
+      "sha256": "798e79cbfa9feb587b3ff300d77f693143444c2fc96de639f604c6d22387dd1e"
+    },
+    {
+      "bytes": 100186,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261214_0410.webp",
+      "retention": "legacy-hot",
+      "sha256": "1b03853c0976c50a1c4efddb3b6203c8bed880c213ba7dc20032ae9971a8d4db"
+    },
+    {
+      "bytes": 93702,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261214_0710.webp",
+      "retention": "legacy-hot",
+      "sha256": "3ae38ae96953462f30691262aeae72e745edaf3bdf6d32dd2e159b198227d563"
+    },
+    {
+      "bytes": 100118,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261214_1310.webp",
+      "retention": "legacy-hot",
+      "sha256": "a512c7cb70f7b71b0bd710d5a5df98618163e3f966fde2a9a6316b97be5e82c5"
+    },
+    {
+      "bytes": 101656,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261214_1610.webp",
+      "retention": "legacy-hot",
+      "sha256": "90060f3f330edf571566b5b649666ce160600c2e005e2e5f582143b5aafb6fd3"
+    },
+    {
+      "bytes": 102448,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261214_1910.webp",
+      "retention": "legacy-hot",
+      "sha256": "8dd076a5bbbda14b9d3c242d463c2d6f71e4d9f0217da60acc7cf7eda3bab495"
+    },
+    {
+      "bytes": 100058,
+      "media_type": "image/webp",
+      "path": "assets/satellite_media/NightRGB_20261214_2210.webp",
+      "retention": "legacy-hot",
+      "sha256": "0ea46e0268786eab54732caa72ed964c49541810a24869ce68630876c9725e78"
+    },
+    {
+      "bytes": 126712,
+      "media_type": "image/jpeg",
+      "path": "assets/share-card-analysis.jpg",
+      "retention": "legacy-hot",
+      "sha256": "ead94a0d69448005960a4cffc1fb5cf0754599794712b243db58b52e68b9683a"
+    },
+    {
+      "bytes": 123378,
+      "media_type": "image/jpeg",
+      "path": "assets/share-card.jpg",
+      "retention": "legacy-hot",
+      "sha256": "58ca25a5e77a43511ee1d7ab3600764644a180ee0bb2e8bd188b4543d32e2808"
+    },
+    {
+      "bytes": 1168111,
+      "media_type": "image/png",
+      "path": "assets/share-flow-landscape.png",
+      "retention": "legacy-hot",
+      "sha256": "9c98c1b8531bfe260d230dbf68f90364ce071e7e9dfad1d4c0e545ab4612eba4"
+    },
+    {
+      "bytes": 1377689,
+      "media_type": "image/png",
+      "path": "assets/share-flow-portrait.png",
+      "retention": "legacy-hot",
+      "sha256": "a0b51c6bb92b496a261e40202d21f578ae5ffdcbf30edc8229deaabf7b3363ea"
+    },
+    {
+      "bytes": 1353788,
+      "media_type": "image/png",
+      "path": "assets/share-front-landscape.png",
+      "retention": "legacy-hot",
+      "sha256": "ac2352a636a0de0f86162ff013082bbe6657e3a9421eaa4c4c6ea4fdcf98f0ab"
+    },
+    {
+      "bytes": 1471013,
+      "media_type": "image/png",
+      "path": "assets/share-front-portrait.png",
+      "retention": "legacy-hot",
+      "sha256": "d68bae3f93f9c9954cfcf05e3afc360b4767273ae361e10e22c28af03e7897aa"
+    }
+  ],
+  "narrative": {
+    "bytes": 57027,
+    "path": "narrative.json",
+    "sha256": "0104c69c4843909051cc484fc2c5c7b75c804268c059f41c2dc3e24e3ab55b7f"
+  },
+  "renderer": "atlas-archive/v1",
+  "routes": [
+    {
+      "path": "analysis/climate.html",
+      "title": "Climate & Analogs | Atlas"
+    },
+    {
+      "path": "analysis/index.html",
+      "title": "Atlas"
+    },
+    {
+      "path": "analysis/land-energy.html",
+      "title": "Land Surface & Energy | Atlas"
+    },
+    {
+      "path": "analysis/methods.html",
+      "title": "Methods & Evidence | Atlas"
+    },
+    {
+      "path": "analysis/storms-satellite.html",
+      "title": "Storms & Satellite | Atlas"
+    },
+    {
+      "path": "analysis/story.html",
+      "title": "Weather Story | Atlas"
+    },
+    {
+      "path": "analysis/surface-synoptic.html",
+      "title": "Surface & Synoptic | Atlas"
+    },
+    {
+      "path": "analysis/upper-air.html",
+      "title": "Upper Air & Dynamics | Atlas"
+    },
+    {
+      "path": "context.html",
+      "title": "Climate Context | Atlas"
+    },
+    {
+      "path": "energy.html",
+      "title": "Daily Energy | Atlas"
+    },
+    {
+      "path": "events.html",
+      "title": "Daily Events | Atlas"
+    },
+    {
+      "path": "index.html",
+      "title": "Atlas"
+    },
+    {
+      "path": "methods.html",
+      "title": "About | Atlas"
+    },
+    {
+      "path": "records.html",
+      "title": "All-Time Record Book | Atlas"
+    },
+    {
+      "path": "report.html",
+      "title": "Daily Overview | Atlas"
+    },
+    {
+      "path": "summary.html",
+      "title": "Season & Month Summary | Atlas"
+    },
+    {
+      "path": "weather.html",
+      "title": "Daily Weather | Atlas"
+    }
+  ],
+  "schema": "atlas.edition/2",
+  "window": {
+    "end": "2026-12-14",
+    "start": "2026-12-12",
+    "timezone": "Europe/Budapest"
+  }
+}
