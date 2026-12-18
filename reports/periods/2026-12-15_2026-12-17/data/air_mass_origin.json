@@ -1,0 +1,601 @@
+{
+  "level_hpa": 850,
+  "hours_traced": 72.0,
+  "hours_requested": 72,
+  "points": [
+    {
+      "time": "2026-12-17T23:00:00+00:00",
+      "hours_before_arrival": 0.0,
+      "latitude": 47.5316,
+      "longitude": 21.6273,
+      "distance_from_city_km": 0.0,
+      "temperature_c": 3.330218482222225
+    },
+    {
+      "time": "2026-12-17T22:00:00+00:00",
+      "hours_before_arrival": 1.0,
+      "latitude": 47.367566112361956,
+      "longitude": 21.340989306795088,
+      "distance_from_city_km": 28.216720057273598,
+      "temperature_c": 3.9572422763718897
+    },
+    {
+      "time": "2026-12-17T21:00:00+00:00",
+      "hours_before_arrival": 2.0,
+      "latitude": 47.23882573407081,
+      "longitude": 21.063928950242545,
+      "distance_from_city_km": 53.46745415186524,
+      "temperature_c": 4.403756504236688
+    },
+    {
+      "time": "2026-12-17T20:00:00+00:00",
+      "hours_before_arrival": 3.0,
+      "latitude": 47.135965798888904,
+      "longitude": 20.780363518370002,
+      "distance_from_city_km": 77.51684847538287,
+      "temperature_c": 4.5517928470441555
+    },
+    {
+      "time": "2026-12-17T19:00:00+00:00",
+      "hours_before_arrival": 4.0,
+      "latitude": 47.05165084417666,
+      "longitude": 20.482062628306597,
+      "distance_from_city_km": 101.52948737429321,
+      "temperature_c": 4.773241916695799
+    },
+    {
+      "time": "2026-12-17T18:00:00+00:00",
+      "hours_before_arrival": 5.0,
+      "latitude": 46.98224240654636,
+      "longitude": 20.16113099646929,
+      "distance_from_city_km": 126.38960476229937,
+      "temperature_c": 4.894699269995222
+    },
+    {
+      "time": "2026-12-17T17:00:00+00:00",
+      "hours_before_arrival": 6.0,
+      "latitude": 46.92349825589688,
+      "longitude": 19.805496741222615,
+      "distance_from_city_km": 153.28119935859036,
+      "temperature_c": 5.026246455858885
+    },
+    {
+      "time": "2026-12-17T16:00:00+00:00",
+      "hours_before_arrival": 7.0,
+      "latitude": 46.87488249222148,
+      "longitude": 19.404461686635027,
+      "distance_from_city_km": 183.1077163549697,
+      "temperature_c": 5.228419028317321
+    },
+    {
+      "time": "2026-12-17T15:00:00+00:00",
+      "hours_before_arrival": 8.0,
+      "latitude": 46.83367650297421,
+      "longitude": 18.954500515987416,
+      "distance_from_city_km": 216.3778508138703,
+      "temperature_c": 5.4399892425908
+    },
+    {
+      "time": "2026-12-17T14:00:00+00:00",
+      "hours_before_arrival": 9.0,
+      "latitude": 46.79811259595517,
+      "longitude": 18.43386306393656,
+      "distance_from_city_km": 254.80719288613395,
+      "temperature_c": 5.8825101822739665
+    },
+    {
+      "time": "2026-12-17T13:00:00+00:00",
+      "hours_before_arrival": 10.0,
+      "latitude": 46.761025626631586,
+      "longitude": 17.824996120977833,
+      "distance_from_city_km": 300.0144580729525,
+      "temperature_c": 6.288695917847839
+    },
+    {
+      "time": "2026-12-17T12:00:00+00:00",
+      "hours_before_arrival": 11.0,
+      "latitude": 46.72511681995171,
+      "longitude": 17.13431490102551,
+      "distance_from_city_km": 351.4788036644061,
+      "temperature_c": 6.899386420176742
+    },
+    {
+      "time": "2026-12-17T11:00:00+00:00",
+      "hours_before_arrival": 12.0,
+      "latitude": 46.679005116373155,
+      "longitude": 16.391468683365687,
+      "distance_from_city_km": 407.3700578328035,
+      "temperature_c": 6.250211771266344
+    },
+    {
+      "time": "2026-12-17T10:00:00+00:00",
+      "hours_before_arrival": 13.0,
+      "latitude": 46.61052994630539,
+      "longitude": 15.680832304793816,
+      "distance_from_city_km": 461.72177444736695,
+      "temperature_c": 5.150744405647643
+    },
+    {
+      "time": "2026-12-17T09:00:00+00:00",
+      "hours_before_arrival": 14.0,
+      "latitude": 46.52437804374312,
+      "longitude": 15.005086547581312,
+      "distance_from_city_km": 514.1008702248012,
+      "temperature_c": 4.2038331066503245
+    },
+    {
+      "time": "2026-12-17T08:00:00+00:00",
+      "hours_before_arrival": 15.0,
+      "latitude": 46.419376541301595,
+      "longitude": 14.352251257028819,
+      "distance_from_city_km": 565.410092800046,
+      "temperature_c": 2.349837973542323
+    },
+    {
+      "time": "2026-12-17T07:00:00+00:00",
+      "hours_before_arrival": 16.0,
+      "latitude": 46.3055310774551,
+      "longitude": 13.719226901398669,
+      "distance_from_city_km": 615.6018783954996,
+      "temperature_c": 1.8041933964355619
+    },
+    {
+      "time": "2026-12-17T06:00:00+00:00",
+      "hours_before_arrival": 17.0,
+      "latitude": 46.19467208538586,
+      "longitude": 13.150384238040902,
+      "distance_from_city_km": 661.0453489086283,
+      "temperature_c": 1.5737857690695338
+    },
+    {
+      "time": "2026-12-17T05:00:00+00:00",
+      "hours_before_arrival": 18.0,
+      "latitude": 46.08697601394154,
+      "longitude": 12.663236846166575,
+      "distance_from_city_km": 700.4299989529666,
+      "temperature_c": 1.4043241449401669
+    },
+    {
+      "time": "2026-12-17T04:00:00+00:00",
+      "hours_before_arrival": 19.0,
+      "latitude": 45.98139324996215,
+      "longitude": 12.264547357072738,
+      "distance_from_city_km": 733.2837478599657,
+      "temperature_c": 1.3439592821037079
+    },
+    {
+      "time": "2026-12-17T03:00:00+00:00",
+      "hours_before_arrival": 20.0,
+      "latitude": 45.87023870209669,
+      "longitude": 11.935742980898219,
+      "distance_from_city_km": 761.2369787806554,
+      "temperature_c": 1.6339977668255512
+    },
+    {
+      "time": "2026-12-17T02:00:00+00:00",
+      "hours_before_arrival": 21.0,
+      "latitude": 45.754980036003005,
+      "longitude": 11.665268459818579,
+      "distance_from_city_km": 785.118557057523,
+      "temperature_c": 1.954697136270029
+    },
+    {
+      "time": "2026-12-17T01:00:00+00:00",
+      "hours_before_arrival": 22.0,
+      "latitude": 45.64508711675782,
+      "longitude": 11.449189218352926,
+      "distance_from_city_km": 804.904680027608,
+      "temperature_c": 2.2503936861493052
+    },
+    {
+      "time": "2026-12-17T00:00:00+00:00",
+      "hours_before_arrival": 23.0,
+      "latitude": 45.53306705579704,
+      "longitude": 11.26234500078823,
+      "distance_from_city_km": 822.7157376994252,
+      "temperature_c": 2.3946148759208583
+    },
+    {
+      "time": "2026-12-16T23:00:00+00:00",
+      "hours_before_arrival": 24.0,
+      "latitude": 45.422916349007615,
+      "longitude": 11.103311939660367,
+      "distance_from_city_km": 838.5173524492953,
+      "temperature_c": 2.800148749075235
+    },
+    {
+      "time": "2026-12-16T22:00:00+00:00",
+      "hours_before_arrival": 25.0,
+      "latitude": 45.319427055665244,
+      "longitude": 10.971516390748315,
+      "distance_from_city_km": 852.1644848876617,
+      "temperature_c": 3.137175304238911
+    },
+    {
+      "time": "2026-12-16T21:00:00+00:00",
+      "hours_before_arrival": 26.0,
+      "latitude": 45.224287544764174,
+      "longitude": 10.848120124503785,
+      "distance_from_city_km": 864.9523764997855,
+      "temperature_c": 3.7994091944704893
+    },
+    {
+      "time": "2026-12-16T20:00:00+00:00",
+      "hours_before_arrival": 27.0,
+      "latitude": 45.13658903537765,
+      "longitude": 10.727445749860596,
+      "distance_from_city_km": 877.3092813763127,
+      "temperature_c": 4.471205705910883
+    },
+    {
+      "time": "2026-12-16T19:00:00+00:00",
+      "hours_before_arrival": 28.0,
+      "latitude": 45.050392439099255,
+      "longitude": 10.603635545648904,
+      "distance_from_city_km": 889.889419298684,
+      "temperature_c": 5.379142149978896
+    },
+    {
+      "time": "2026-12-16T18:00:00+00:00",
+      "hours_before_arrival": 29.0,
+      "latitude": 44.96624910816544,
+      "longitude": 10.476067618680483,
+      "distance_from_city_km": 902.7083175015051,
+      "temperature_c": 6.319568900967552
+    },
+    {
+      "time": "2026-12-16T17:00:00+00:00",
+      "hours_before_arrival": 30.0,
+      "latitude": 44.88281752020487,
+      "longitude": 10.35115912465995,
+      "distance_from_city_km": 915.3502774000515,
+      "temperature_c": 7.03907647431162
+    },
+    {
+      "time": "2026-12-16T16:00:00+00:00",
+      "hours_before_arrival": 31.0,
+      "latitude": 44.78883854991304,
+      "longitude": 10.226145557376976,
+      "distance_from_city_km": 928.5063916653162,
+      "temperature_c": 7.804431183871045
+    },
+    {
+      "time": "2026-12-16T15:00:00+00:00",
+      "hours_before_arrival": 32.0,
+      "latitude": 44.67941993433426,
+      "longitude": 10.091987267392557,
+      "distance_from_city_km": 943.0727315834987,
+      "temperature_c": 8.152447682755362
+    },
+    {
+      "time": "2026-12-16T14:00:00+00:00",
+      "hours_before_arrival": 33.0,
+      "latitude": 44.55831293098659,
+      "longitude": 9.948899776453585,
+      "distance_from_city_km": 958.8973416420488,
+      "temperature_c": 8.74163913563265
+    },
+    {
+      "time": "2026-12-16T13:00:00+00:00",
+      "hours_before_arrival": 34.0,
+      "latitude": 44.43127977199618,
+      "longitude": 9.801161894588665,
+      "distance_from_city_km": 975.4287202653654,
+      "temperature_c": 8.644316075873805
+    },
+    {
+      "time": "2026-12-16T12:00:00+00:00",
+      "hours_before_arrival": 35.0,
+      "latitude": 44.30856655973625,
+      "longitude": 9.640141951584097,
+      "distance_from_city_km": 992.8094935078487,
+      "temperature_c": 8.71098774603509
+    },
+    {
+      "time": "2026-12-16T11:00:00+00:00",
+      "hours_before_arrival": 36.0,
+      "latitude": 44.19777295260704,
+      "longitude": 9.461664205098113,
+      "distance_from_city_km": 1010.9501304506983,
+      "temperature_c": 8.699456876646732
+    },
+    {
+      "time": "2026-12-16T10:00:00+00:00",
+      "hours_before_arrival": 37.0,
+      "latitude": 44.10664557741819,
+      "longitude": 9.265688598281667,
+      "distance_from_city_km": 1029.441496135214,
+      "temperature_c": 9.060761775540978
+    },
+    {
+      "time": "2026-12-16T09:00:00+00:00",
+      "hours_before_arrival": 38.0,
+      "latitude": 44.03365476389995,
+      "longitude": 9.05256010274929,
+      "distance_from_city_km": 1048.303116526719,
+      "temperature_c": 9.11764796750389
+    },
+    {
+      "time": "2026-12-16T08:00:00+00:00",
+      "hours_before_arrival": 39.0,
+      "latitude": 43.965713782456156,
+      "longitude": 8.826621581546465,
+      "distance_from_city_km": 1067.8534691786822,
+      "temperature_c": 9.25247122897102
+    },
+    {
+      "time": "2026-12-16T07:00:00+00:00",
+      "hours_before_arrival": 40.0,
+      "latitude": 43.90002752703958,
+      "longitude": 8.582726903143607,
+      "distance_from_city_km": 1088.5983828355593,
+      "temperature_c": 9.48835629459389
+    },
+    {
+      "time": "2026-12-16T06:00:00+00:00",
+      "hours_before_arrival": 41.0,
+      "latitude": 43.80827875026047,
+      "longitude": 8.337969020872798,
+      "distance_from_city_km": 1110.7135416458455,
+      "temperature_c": 9.404010253066815
+    },
+    {
+      "time": "2026-12-16T05:00:00+00:00",
+      "hours_before_arrival": 42.0,
+      "latitude": 43.68720007190231,
+      "longitude": 8.110044718505028,
+      "distance_from_city_km": 1133.1188038237494,
+      "temperature_c": 9.042412143139613
+    },
+    {
+      "time": "2026-12-16T04:00:00+00:00",
+      "hours_before_arrival": 43.0,
+      "latitude": 43.54341513487094,
+      "longitude": 7.900816528433002,
+      "distance_from_city_km": 1155.3973542101496,
+      "temperature_c": 9.703592171833858
+    },
+    {
+      "time": "2026-12-16T03:00:00+00:00",
+      "hours_before_arrival": 44.0,
+      "latitude": 43.32582002427313,
+      "longitude": 7.730900905456167,
+      "distance_from_city_km": 1178.8090774309414,
+      "temperature_c": 9.86761553638111
+    },
+    {
+      "time": "2026-12-16T02:00:00+00:00",
+      "hours_before_arrival": 45.0,
+      "latitude": 43.028372955170646,
+      "longitude": 7.631560119307651,
+      "distance_from_city_km": 1201.8107543876904,
+      "temperature_c": 10.305608073157314
+    },
+    {
+      "time": "2026-12-16T01:00:00+00:00",
+      "hours_before_arrival": 46.0,
+      "latitude": 42.70944468681388,
+      "longitude": 7.568906149013293,
+      "distance_from_city_km": 1224.027491692995,
+      "temperature_c": 10.839733341423694
+    },
+    {
+      "time": "2026-12-16T00:00:00+00:00",
+      "hours_before_arrival": 47.0,
+      "latitude": 42.43757913636175,
+      "longitude": 7.477388646710548,
+      "distance_from_city_km": 1246.1504524569361,
+      "temperature_c": 10.442267824546597
+    },
+    {
+      "time": "2026-12-15T23:00:00+00:00",
+      "hours_before_arrival": 48.0,
+      "latitude": 42.225402321824376,
+      "longitude": 7.3714032273877566,
+      "distance_from_city_km": 1266.108343690556,
+      "temperature_c": 10.243395194038822
+    },
+    {
+      "time": "2026-12-15T22:00:00+00:00",
+      "hours_before_arrival": 49.0,
+      "latitude": 42.068414645726264,
+      "longitude": 7.282187251491534,
+      "distance_from_city_km": 1281.7650964387003,
+      "temperature_c": 10.14608316018963
+    },
+    {
+      "time": "2026-12-15T21:00:00+00:00",
+      "hours_before_arrival": 50.0,
+      "latitude": 41.95137425397994,
+      "longitude": 7.215140517642057,
+      "distance_from_city_km": 1293.547964541283,
+      "temperature_c": 9.924620082406136
+    },
+    {
+      "time": "2026-12-15T20:00:00+00:00",
+      "hours_before_arrival": 51.0,
+      "latitude": 41.86626856055449,
+      "longitude": 7.172819067969042,
+      "distance_from_city_km": 1301.7116987553868,
+      "temperature_c": 9.751464956454033
+    },
+    {
+      "time": "2026-12-15T19:00:00+00:00",
+      "hours_before_arrival": 52.0,
+      "latitude": 41.79206737121396,
+      "longitude": 7.143225393440348,
+      "distance_from_city_km": 1308.3550066182536,
+      "temperature_c": 9.500460601703459
+    },
+    {
+      "time": "2026-12-15T18:00:00+00:00",
+      "hours_before_arrival": 53.0,
+      "latitude": 41.72140825011114,
+      "longitude": 7.114216370695636,
+      "distance_from_city_km": 1314.7627374363772,
+      "temperature_c": 9.442756580228362
+    },
+    {
+      "time": "2026-12-15T17:00:00+00:00",
+      "hours_before_arrival": 54.0,
+      "latitude": 41.66877890438357,
+      "longitude": 7.084436741589576,
+      "distance_from_city_km": 1320.1102297335333,
+      "temperature_c": 9.373158512906429
+    },
+    {
+      "time": "2026-12-15T16:00:00+00:00",
+      "hours_before_arrival": 55.0,
+      "latitude": 41.62916750534646,
+      "longitude": 7.038967031206508,
+      "distance_from_city_km": 1325.7198242498353,
+      "temperature_c": 9.282081060613027
+    },
+    {
+      "time": "2026-12-15T15:00:00+00:00",
+      "hours_before_arrival": 56.0,
+      "latitude": 41.604838696359955,
+      "longitude": 6.978326743724199,
+      "distance_from_city_km": 1331.4053913505104,
+      "temperature_c": 9.186273529704405
+    },
+    {
+      "time": "2026-12-15T14:00:00+00:00",
+      "hours_before_arrival": 57.0,
+      "latitude": 41.59339445170372,
+      "longitude": 6.918917719615663,
+      "distance_from_city_km": 1336.1945835903562,
+      "temperature_c": 9.086345284772914
+    },
+    {
+      "time": "2026-12-15T13:00:00+00:00",
+      "hours_before_arrival": 58.0,
+      "latitude": 41.58466615406619,
+      "longitude": 6.861300572732982,
+      "distance_from_city_km": 1340.6915827483674,
+      "temperature_c": 9.153154859715439
+    },
+    {
+      "time": "2026-12-15T12:00:00+00:00",
+      "hours_before_arrival": 59.0,
+      "latitude": 41.57862932298349,
+      "longitude": 6.795564970112356,
+      "distance_from_city_km": 1345.5777964752037,
+      "temperature_c": 8.974228411351543
+    },
+    {
+      "time": "2026-12-15T11:00:00+00:00",
+      "hours_before_arrival": 60.0,
+      "latitude": 41.57201289523682,
+      "longitude": 6.729667607087752,
+      "distance_from_city_km": 1350.5147427251645,
+      "temperature_c": 9.000192993479295
+    },
+    {
+      "time": "2026-12-15T10:00:00+00:00",
+      "hours_before_arrival": 61.0,
+      "latitude": 41.561476126283154,
+      "longitude": 6.665175345823234,
+      "distance_from_city_km": 1355.6042668529774,
+      "temperature_c": 9.251971707595585
+    },
+    {
+      "time": "2026-12-15T09:00:00+00:00",
+      "hours_before_arrival": 62.0,
+      "latitude": 41.53570196903663,
+      "longitude": 6.605407677657379,
+      "distance_from_city_km": 1361.3275278485166,
+      "temperature_c": 9.266569298357542
+    },
+    {
+      "time": "2026-12-15T08:00:00+00:00",
+      "hours_before_arrival": 63.0,
+      "latitude": 41.501325910707415,
+      "longitude": 6.547295115366344,
+      "distance_from_city_km": 1367.4792770289835,
+      "temperature_c": 9.086090304225898
+    },
+    {
+      "time": "2026-12-15T07:00:00+00:00",
+      "hours_before_arrival": 64.0,
+      "latitude": 41.47332736104455,
+      "longitude": 6.486510485479496,
+      "distance_from_city_km": 1373.4155780622702,
+      "temperature_c": 9.02982385046991
+    },
+    {
+      "time": "2026-12-15T06:00:00+00:00",
+      "hours_before_arrival": 65.0,
+      "latitude": 41.457959936503535,
+      "longitude": 6.431758198554082,
+      "distance_from_city_km": 1378.1440328162028,
+      "temperature_c": 8.983301397423421
+    },
+    {
+      "time": "2026-12-15T05:00:00+00:00",
+      "hours_before_arrival": 66.0,
+      "latitude": 41.46001760709528,
+      "longitude": 6.379855043016306,
+      "distance_from_city_km": 1381.582651215183,
+      "temperature_c": 8.830994683749175
+    },
+    {
+      "time": "2026-12-15T04:00:00+00:00",
+      "hours_before_arrival": 67.0,
+      "latitude": 41.479309041399574,
+      "longitude": 6.325791910960426,
+      "distance_from_city_km": 1384.0939585841293,
+      "temperature_c": 8.88963922861847
+    },
+    {
+      "time": "2026-12-15T03:00:00+00:00",
+      "hours_before_arrival": 68.0,
+      "latitude": 41.510801092789364,
+      "longitude": 6.2797569069924535,
+      "distance_from_city_km": 1385.3006607566806,
+      "temperature_c": 9.007779456103908
+    },
+    {
+      "time": "2026-12-15T02:00:00+00:00",
+      "hours_before_arrival": 69.0,
+      "latitude": 41.56733586560774,
+      "longitude": 6.23991098467605,
+      "distance_from_city_km": 1384.542424923351,
+      "temperature_c": 9.256683566894036
+    },
+    {
+      "time": "2026-12-15T01:00:00+00:00",
+      "hours_before_arrival": 70.0,
+      "latitude": 41.66159384076324,
+      "longitude": 6.18882602729317,
+      "distance_from_city_km": 1382.2799146346501,
+      "temperature_c": 9.319444512628579
+    },
+    {
+      "time": "2026-12-15T00:00:00+00:00",
+      "hours_before_arrival": 71.0,
+      "latitude": 41.789014207947695,
+      "longitude": 6.127512466452856,
+      "distance_from_city_km": 1378.8023461458295,
+      "temperature_c": 9.275642216527991
+    },
+    {
+      "time": "2026-12-14T23:00:00+00:00",
+      "hours_before_arrival": 72.0,
+      "latitude": 41.959758254715815,
+      "longitude": 6.056451425640788,
+      "distance_from_city_km": 1373.5758429473776,
+      "temperature_c": 9.116366537746304
+    }
+  ],
+  "origin_sector": "west-south-west",
+  "origin_distance_km": 1373.5758429473776,
+  "path_length_km": 1537.8860085039278,
+  "mean_speed_ms": 5.933202193302191,
+  "temperature_change_c": -5.7861480555240785,
+  "left_domain": false,
+  "notes": [
+    "Back-trajectory wind field at 850 hPa on a 3-degree grid from Open-Meteo.",
+    "A kinematic trajectory at one pressure level: it follows the horizontal wind and does not track vertical motion, so it indicates origin rather than parcel history."
+  ]
+}
